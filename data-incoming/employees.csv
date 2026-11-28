@@ -1,0 +1,1819 @@
+employee_id,department,job_level,hire_date,annual_salary,work_location,manager_id,skills,employment_status
+1,Consulting,L3,2021-07-18,57000,Remote,1487,airflow | gcp | sql,Left
+2,Data Engineering,L1,28 Jan 2026,85500,New York,1071,"powerbi,python",Left
+3,Marketing,L1,2014-07-11,30800,Paris,629,gcp,Active
+4,Data Science,L2,05-11-2021,74300,New York,485,,Active
+5,Sales,L1,2012-06-26,76700,Algiers,1321,,Active
+6,HR,L2,2014-12-07,50800,Algiers,808,"tableau, sql",active
+7,HR,L1,2020-10-13,69400,Remote,986,,active
+8,Consulting,L3,2021/08/23,126500,New York,650,"powerbi,aws",active
+9,Data Science,L1,04/10/2020,"130,200",Paris,627,"powerbi,dbt,r",Active
+10,Product,L2,02/09/2018,65300,Remote,484,,active
+11,Product,L4,,99600,Algiers,1635,"azure,sql",ACTIVE
+12,Data Engineering,L5,2023-10-16,"44,400",Remote,1594,"python, r, dbt, spark",Active
+13,data engineering,L3,2016/10/01,,Remote,291,"tableau, spark",Active
+14,Consulting,L1,2022-07-01,88600,Remote,245,"spark, dbt, sql",Left
+15,Data Science,L3,2017-03-21,148900,New York,1450,pytorch;spark;tableau;aws,Active
+16,Product,L2,2019-08-16,130200,Dubai,647,spark/airflow,active
+17,Engineering,L3,,"87,900",Berlin,383,azure;gcp;statistics;tableau,ACTIVE
+18,Data Engineering,Manager,11-09-2017,"56,100",Berlin,387,"pytorch,aws,airflow",Active
+19,Engineering,L3,2024-10-10,139200,Dubai,1607,tableau,Active
+20,Product,Director,,70500,London,,"sql, pytorch, statistics, python, dbt",Active
+21,support,L2,10-12-2019,96700,Berlin,1299,python | r | pytorch | airflow | statistics,Active
+22,Marketing,L2,07-21-2019,77000,Berlin,820,,Active
+23,Data Engineering,L1,18/03/2026,179300,Algiers,837,pytorch,Left
+24,Engineering,L1,2015-11-25,"63,300",Dubai,607,pytorch | python,Active
+25,Data Science,L1,2020-07-30,116600,New York,140,nlp/pytorch/spark/python,On Leave
+26,Consulting,Manager,27/08/2020,78100,Berlin,158,,Active
+27,Sales,L3,2013-06-30,101500,Paris,325,"azure,gcp",active
+28,Data Sci.,Director,03/09/2026,154500,Dubai,518,azure | dbt | python,Active
+29,Finance,Manager,2019-03-09,36200,London,297,"dbt,nlp,spark,gcp",active
+30,Consulting,L4,08/06/2018,78700,Dubai,503,r/gcp/powerbi/nlp,Active
+31,Consulting,Manager,11 Mar 2025,56500,Dubai,1371,"aws,tensorflow,airflow,azure,spark",active
+32,Sales,L2,2012-12-31,96600,Dubai,19,gcp,Active
+33,Data Science,Manager,2021-10-09,106600,New York,,tableau | r | statistics,Active
+34,Data Science,L4,2012-04-15,"67,000",Remote,939,tableau;spark;azure;pytorch,Active
+35,data science,L3,2026-01-19,65600,Remote,392,,Active
+36,Marketing,L3,2023-12-14,87700,New York,517,"tableau, tensorflow, azure, dbt",Active
+37,HR,Manager,2019-10-30,"48,600",Paris,662,"azure, pytorch",Active
+38,Consulting,Manager,2017-10-14,"92,300",Paris,489,azure;statistics,Active
+39,Support,L1,2025-06-13,58300,New York,557,tableau/statistics/spark/pytorch/nlp,active
+40,Customer Support,L1,??,108400,London,758,gcp | airflow | dbt | pytorch | tensorflow,Active
+41,Data Eng,L2,2023-04-22,47700,London,1175,,Active
+42, Data Science,L5,2018-02-06,64400,Berlin,1156,n/a,Left
+43,Sales,L1,02-18-2024,59800,Paris,595,azure;pytorch;nlp;sql;powerbi,Active
+44,Data Engineering,L4,2023-01-13,71700,Algiers,523,tableau;gcp;dbt,Active
+45,Product ,L2,29/11/2020,140200,Remote,1384,airflow | pytorch,Active
+46,Data Engineering,Manager,06-16-2016,"113,400",Berlin,1377,"spark,python,aws,nlp",Left
+47,Sales,L5,31/01/2025,66700,Remote,1251,"airflow, tensorflow, azure",Active
+48,Consulting ,L3,2021-04-06,66700,Paris,1240,statistics,Active
+49,Finance,L2,2022-05-18,"115,200",Paris,437,tableau | python | airflow,active
+50,Marketing,Manager,,"50,700",Berlin,1196,,ACTIVE
+51,Consulting,L2,2019/10/29,81500,London,583,,Active
+52,Data Science,L3,08-04-2024,"63,400",Remote,957,spark | tensorflow,Active
+53,Support,Director,2017-05-31,75500,Algiers,990,pytorch;tableau;nlp,Active
+54,Data Science,L3,2020-08-22,111700,London,1432,nlp;tableau;pytorch;powerbi,Active
+55,Data Science,Director,01-17-2015,61800,New York,1635,-,Active
+56, Customer Support,L2,2014-08-05,119300,Remote,756,powerbi;sql;gcp;pytorch,active
+57,Data Science,L3,,194800,New York,201,,Active
+58,Data Science,Director,,102900,Algiers,34,powerbi | r | spark | sql,Active
+59,Consulting,L4,2015-01-12,78100,Algiers,646,,Active
+60,Consulting,Manager,2014-09-06,128400,Remote,775,azure;dbt;gcp,Active
+61,Engineering,Manager,2013-11-03,51900,Algiers,1079,tableau,Active
+62,Data Engineering,L1,2018-10-02,"148,500",Dubai,639,azure;pytorch;dbt;tensorflow,Active
+63,Consulting,L2,2016-07-31,0,Berlin,585,sql/tensorflow/statistics/aws/tableau,Active
+64,Support,L4,21/02/2013,192400,Remote,1322,python | gcp | sql | dbt | r,Terminated
+65,Product,Manager,2019-02-06,60700,Berlin,522,,active
+66,Data Engineering,L5,2026-03-27,105300,Algiers,82,"powerbi,spark,statistics,nlp,gcp",Active
+67,Customer Support,L2,2026-06-09,43300,Berlin,778,nlp/r,Active
+68,Sales,L3,2020-10-18,"74,200",New York,1113,"python, dbt, powerbi, tensorflow",Active
+69,Data Engineering,L4,2020-07-10,52500,Dubai,347,tableau | pytorch,Active
+70,Data Science,L2,20260811,45400,London,20,tensorflow/airflow/nlp/azure/aws,Left
+71,Support,L3,2023-03-03,130900,Berlin,1087,python | statistics | sql | azure,Active
+72,data engineering,VP,25 Jul 2014,49500,London,342,nlp | tensorflow,On Leave
+73,Data Engineering,L3,2019-10-03,60200,Algiers,1581,statistics/spark/gcp/sql,ACTIVE
+74,Sales,L1,09-01-2017,57500,Paris,604,powerbi/sql/nlp,Active
+75,DS,L3,2014-02-21,"127,500",Algiers,1640,"statistics,airflow,tableau,r,tensorflow",Active
+76,DE,L1,2025-09-25,"121,400",Algiers,158,gcp;r,Active
+77,Consulting,L4,2020-09-07,"134,300",Remote,849,aws/pytorch,Active
+78,Product,Manager,09-05-2023,59000,London,744,statistics,Active
+79,HR,L4,2013-01-12,138700,London,529,"powerbi, pytorch, dbt, python",Active
+80,de,Manager,2016-08-29,"58,800",London,651,,Left
+81,Data Engineering,L4,2025-01-09,"59,800",Algiers,689,tableau | spark | powerbi | dbt,Active
+82,Marketing,L2,30/12/2014,"61,100",Algiers,106,dbt | aws,Active
+83,support,L3,2014-10-14,62000,London,412,pytorch;airflow;r,Active
+84,Customer Support,L3,2021-02-01,77900,Paris,497,,Active
+85,Data Science,L2,11-11-2015,57800,Remote,1078,"tensorflow, spark, aws, powerbi",Active
+86,Data Science,L1,2024-04-03,88700,New York,526,spark,Active
+87,data engineering,L4,2022-10-16,28500,London,243,tensorflow/statistics/airflow/r,Active
+88,Product,L1,2023-05-07,"88,500",Algiers,1239,,Left
+89,Engineering,L2,25/06/2022,52300,Berlin,573,N/A,Active
+90,Data Science,L3,,61800,Algiers,37,tableau | airflow | r,Left
+91,Support ,VP,09-28-2021,62400,New York,308,N/A,Active
+92,Product,L2,13 Jul 2014,117900,Remote,995,"r,sql,dbt,tableau",Left
+93,Product,L5,30/01/2012,"98,900",Paris,370,,ACTIVE
+94,Consulting ,L2,2026-05-27,75600,Algiers,1668,aws | pytorch | python | tensorflow,Active
+95,data engineering,L2,,60700,Remote,1209,aws;pytorch,Active
+96,Marketing,L1,2022-04-13,110500,London,538,,Left
+97,Data Eng,L1,31 Jan 2017,165700,Algiers,1787,tableau,Left
+98,data engineering,L2,2022-05-02,79900,Algiers,1289,"sql,airflow,powerbi,tensorflow",ACTIVE
+99,data science,L2,26/11/2017,42600,London,1216,r/spark/pytorch,active
+100,Consulting,L3,,61000,Berlin,NULL,,Left
+101,Data Science,L1,02 Feb 2013,"101,100",Algiers,440,airflow,Active
+102,Sales,L2,2018/11/05,67700,Algiers,1091,sql/azure/aws/nlp/tableau,Active
+103,Engineering,L1,17 Dec 2021,57300,New York,734,n/a,On Leave
+104,Consulting,Manager,2022-07-11,56300,Paris,1533,powerbi | r | spark | tensorflow,Active
+105,Marketing,L2,2025-02-22,"83,800",Berlin,1131,"sql, nlp",Active
+106,Engineering,L3,2020-09-11,43800,Dubai,144,"tensorflow, sql, r, statistics, nlp",Active
+107,HR,L4,2026-08-06,"79,700",Algiers,1562,"powerbi,tensorflow",Active
+108,Sales,L2,2021-04-02,83700,New York,1682,pytorch,Active
+109,Engineering,L1,2023-10-08,67500,Remote,1286,dbt,Left
+110,Sales,L3,2014/03/10,53300,London,1383,"gcp, statistics, sql",Active
+111,data science,Manager,12-27-2014,"121,500",Remote,262,powerbi,Active
+112,Engineering,Manager,2020-09-01,47400,New York,1329,tensorflow/dbt/nlp/tableau,Active
+113,Consulting,L2,17/07/2019,86600,New York,1088,python,Active
+114,Engineering,L2,04-13-2019,108100,Berlin,227,gcp;tableau;pytorch;azure,Active
+115,Consulting,L2,2025/07/04,86100,Remote,355,r/gcp/python/nlp/dbt,Active
+116,Data Engineering,L2,2019-01-11,"132,300",New York,989,powerbi;aws;statistics;tensorflow,Active
+117,Finance,Director,24/12/2012,51300,New York,674,nlp;pytorch,Active
+118,Customer Support,L1,2019-09-21,,New York,1040,,Active
+119,Consulting,L1,15 May 2015,67200,Paris,1737,sql;azure;spark,Left
+120,Product,L1,2012/07/03,301400,Dubai,1132,tensorflow;nlp;python;r;pytorch,Active
+121,Consulting,Manager,2015-11-27,"99,000",Paris,1606,pytorch/python,Active
+122,Data Science,L3,2012-01-04,"106,700",Dubai,53,statistics | pytorch | python,left
+123,Support,L2,2020-12-27,105000,New York,,spark | dbt | gcp | pytorch,Active
+124,DS,L2,2018-11-08,83400,Paris,1604,NULL,ACTIVE
+125,Consulting,L1,2026-01-12,"123,000",Paris,1312,"python, powerbi, azure",Active
+126,Data Science,L1,03 Dec 2012,38200,Berlin,645,python,Active
+127,Data Engineering,Director,2019-02-12,90300,New York,594,tensorflow/aws/spark/statistics,Active
+128,Marketing,L4,2025-06-30,NULL,Remote,1342,dbt;r;powerbi;airflow,Active
+129,Data Science,L3,04-25-2020,"121,500",Remote,15,tensorflow/sql,active
+130,Finance,L3,04-25-2017,50900,New York,145,sql/gcp/powerbi/python/r,Active
+131,Support,L3,2021-06-08,52400,New York,1531,gcp/r/pytorch/sql/azure,Active
+132,Data Science ,L5,03 Jan 2016,"53,800",Algiers,1355,gcp | nlp | aws | tensorflow | sql,Active
+133,Engineering,L1,23/07/2024,99600,Berlin,1481,aws,Active
+134,Data Science,L4,2021-10-21,100200,Remote,860,,Active
+135,Consulting,L3,2016-03-22,55300,Algiers,-999,airflow,Active
+136,HR,L2,02-12-2013,173800,London,707,tableau | sql | python | gcp,Active
+137,Finance,L2,2021-03-27,"90,600",London,1390,pytorch;statistics;powerbi;aws;tableau,On Leave
+138,DE,Manager,2025-03-28,84900,Algiers,432,,Active
+139,Product,Director,2025-08-24,74400,Dubai,-999,,Active
+140,Marketing,L1,20211017,"117,300",New York,895,"r,gcp",Active
+141,Consulting,L1,11-06-2025,94400,Remote,972,,Active
+142,Support,L4,11 Jan 2024,"172,100",New York,755,"azure, airflow, pytorch, spark",Active
+143,Data Engineering,L5,2017-08-23,49700,London,1767,r/airflow/tensorflow,Active
+144,Data Engineering,L3,27 Jun 2024,43600,Berlin,1092,"r, statistics",Active
+145,Consulting,Manager,2013-08-25,60100,Algiers,1420,sql;airflow;statistics;spark,Active
+146,Data Science,Manager,,100800,Dubai,423,,Left
+147,support,L1,19/08/2025,68100,New York,1037,python,Active
+148,Data Science,L1,24/04/2020,"134,400",Paris,642,"azure,nlp",Active
+149,Data Science,L1,20250801,69000,London,659,"airflow, aws, pytorch, powerbi",Active
+150,Consulting,Manager,N/A,"124,600",New York,184,r/aws/pytorch,Active
+151,Data Science,L3,2013-06-07,"58,000",Paris,1324,gcp,Active
+152,Sales,Director,2017-01-21,129700,Dubai,827,n/a,Active
+153,Consulting,L4,14/03/2013,139800,New York,1756,aws;nlp,Active
+154,data science,L4,2015-07-09,"64,500",Algiers,1054,airflow,Active
+155,Data Engineering,L1,2014-09-24,98300,New York,346,"spark, nlp, tableau, aws, r",Left
+156,Data Science,L1,2018-09-26,90000,Dubai,1295,"tensorflow,sql,r,pytorch,azure",Terminated
+157,Sales,Director,2021-07-16,99400,Algiers,90,"statistics,sql,tensorflow,r",Active
+158,data engineering,L3,10/12/2014,135100,New York,1345,,Left
+159,Support,VP,2016-06-18,119300,Remote,680,nlp,Active
+160,Sales,L2,2022-11-18,99300,Dubai,71,powerbi;sql;azure;spark;tensorflow,Active
+161,Consulting,L3,2015-07-17,105400,Algiers,931,,On Leave
+162,DS,L3,,"48,600",Dubai,867,,Active
+163,Data Eng,L1,2023-10-17,"79,500",Berlin,442,gcp/pytorch/sql,ACTIVE
+164,data engineering,L3,31 Oct 2017,52000,Dubai,193,"azure,tableau,dbt,aws,r",Active
+165,Data Engineering,Manager,,80200,Paris,1110,"pytorch,spark,airflow",Active
+166,Marketing,L3,2023-10-31,126300,Dubai,818,"python,pytorch,statistics,r",Active
+167,Data Science,L3,01/03/2026,80600,Algiers,551,azure;tableau;pytorch,Active
+168,DE,L4,2025-04-21,29700,Remote,1009,unknown,Active
+169,Product,L5,2018-06-19,53200,Paris,NA,gcp,Active
+170,Engineering,L5,2012-05-02,102000,Dubai,1566,"statistics,aws,dbt,python,nlp",ACTIVE
+171,Consulting,L3,26/03/2018,"65,100",Paris,478,"sql, azure",Active
+172,Consulting,L2,1970-01-01,110600,Remote,663,tensorflow/tableau/aws/sql,Active
+173,Data Science,L3,2025-12-01,,London,1446,-,ACTIVE
+174,Product,Director,2013-01-05,94200,Berlin,235,"dbt,gcp,airflow,azure,nlp",On Leave
+175,Sales,Manager,10-09-2013,96100,London,1737,aws,Active
+176,Consulting,L3,2016-03-27,110900,London,742,sql;r;dbt;airflow,Active
+177,Data Eng,L2,2013-09-11,62200,Paris,900,pytorch/tensorflow/aws,active
+178,Consulting,Manager,2014-08-11,110400,London,1750,tensorflow/gcp/python,Terminated
+179,Finance,L1,24/05/2018,147700,Paris,359,,Active
+180,data science,L1,2015-09-20,32600,Berlin,299,,Terminated
+181,Consulting,L2,2020-08-28,82500,New York,1603,powerbi;tensorflow;aws;sql;python,Left
+182,Data Science,L4,2019-06-29,39200,Dubai,1303,dbt | azure | python | gcp | pytorch,Active
+183,HR,L1,2019-06-25,57300,Dubai,725,tensorflow | r | pytorch,Active
+184,Data Science,L2,2026-01-31,59200,Paris,191,gcp,ACTIVE
+185,Engineering,L5,2020-12-08,"78,700",Dubai,980,sql,Active
+186,Consulting,L4,25/08/2026,94000,Berlin,1376,unknown,Left
+187,Consulting,L1,17/08/2025,116100,Algiers,89,python,Active
+188,Data Engineering,L2,2012-08-08,"89,800",Berlin,390,"azure, nlp, python",Left
+189,Consulting,L4,02 Nov 2025,105800,Berlin,627,sql/nlp/gcp/airflow,Active
+190,Data Engineering,L1,2014-06-10,52500,Remote,506,tableau/azure/aws/dbt,Active
+191,Data Engineering,L1,2015-12-17,123300,Remote,1001,r/tableau/statistics,Active
+192,DS,VP,2020-03-01,21600,London,1776,statistics/powerbi/python/tensorflow/nlp,Active
+193,Data Engineering,L3,2023-05-21,148800,Dubai,1248,aws,Active
+194,Product,L2,05 Jan 2026,138500,London,927,"python, statistics, powerbi, pytorch",Active
+195,Data Engineering,L3,10-18-2018,109100,New York,1713,powerbi,Active
+196,Product,L4,2016-02-16,197100,New York,1473,statistics | powerbi,Active
+197,Product,L3,2017-09-06,39300,Algiers,1051,"powerbi,dbt,airflow",Active
+198,Support,L4,2017-05-31,"110,400",London,95,sql/powerbi/airflow/pytorch/spark,Active
+199,Data Science,L4,04-27-2016,85300,Remote,489,,Left
+200,Sales,L1,,89100,Remote,1666,powerbi,Active
+201, Product,L2,14/06/2022,"50,700",New York,1003,"tensorflow,sql,aws,spark",active
+202,Data Engineering,L2,2026-04-08,94600,Berlin,1667,sql | r,Active
+203,Data Engineering,L5,2020-10-16,"92,900",London,128,,active
+204,data engineering,L4,2014-04-08,"61,300",New York,325,powerbi/tableau/r/sql/aws,Active
+205,Consulting,L5,2021-11-09,"78,600",Berlin,,"pytorch,spark,r,tensorflow",ACTIVE
+206,Data Science,L2,2020/04/29,47800,Remote,176,airflow/sql,Active
+207,Data Engineering,L3,2017-11-29,"69,000",New York,634,azure | powerbi | python | tensorflow,Active
+208,support,L4,,118700,Dubai,1799,powerbi,active
+209,Consulting,L2,2023-06-11,NA,Berlin,-1,"nlp, tableau, powerbi, statistics",Active
+210,Data Engineering,Director,2020-11-15,109900,Paris,1682,"gcp, tensorflow, nlp, dbt, statistics",Active
+211,Engineering,L2,18/06/2015,118700,Dubai,136,python,Active
+212,Data Eng,L3,2017-10-15,119300,New York,29,statistics;gcp;powerbi;dbt,Active
+213,Data Science,L5,2019-10-13,,London,14,sql | nlp | tableau | aws | python,Active
+214,Data Sci.,L4,2020-05-05,NA,Algiers,1391,powerbi/aws/tableau/python/sql,Active
+215,data engineering,L3,2021-09-07,124800,Berlin,328,airflow | azure | gcp,Active
+216,Consulting,L2,2013-03-08,"46,500",Algiers,199,"powerbi, tableau, airflow, gcp, r",Active
+217,Data Science,L3,,"46,400",New York,1486,"statistics, aws, python, powerbi",Active
+218,Product,L2,05 May 2013,45400,New York,1154,"powerbi, spark, r, tableau, statistics",Active
+219,Product,L3,06-07-2014,"39,600",Remote,,statistics/pytorch/tensorflow,Left
+220,Data Engineering,L5,2013-05-11,53100,Paris,1380,tableau,Active
+221,HR,L1,2021-02-27,"65,500",Dubai,1625,,active
+222,Sales,L4,26/04/2024,"148,000",Remote,964,statistics/tableau/spark/gcp/pytorch,On Leave
+223,Product,L1,2026-04-08,67800,Algiers,1593,tableau/python/dbt/gcp,ACTIVE
+224,Data Engineering,L4,2022-09-06,"44,100",Paris,621,,active
+225,Sales,L2,2023-07-16,86400,Berlin,1555,azure;aws;nlp;r,active
+226,Data Sci.,L3,22/11/2013,"74,900",Paris,1156,,Active
+227,Data Science,L2,02/02/2012,59100,Dubai,382,,Active
+228,Product,L2,2016-08-29,63900,Dubai,1131,tableau/powerbi,Active
+229,data engineering,L3,05-04-2017,123900,London,617,sql,Active
+230,Consulting,L2,2018-06-09,46000,Remote,127,aws,Active
+231,Data Engineering,L3,2013-06-15,41500,Berlin,843,"sql,gcp,tableau",Active
+232,Product,VP,2013-07-14,"97,400",London,113,dbt | spark | powerbi | nlp,Active
+233,Consulting,L1,05-21-2024,,Paris,777,,Left
+234,Data Science,L2,2020-07-16,150400,London,1613,azure/sql/airflow/gcp,Active
+235,Sales,L3,2017/05/09,76000,London,144,gcp,Active
+236,data science,L5,2024-04-15,"77,600",Berlin,1219,"python, aws, pytorch, nlp",On Leave
+237,Data Engineering,L2,2021-11-20,110700,Paris,,gcp/airflow/tensorflow/aws,Active
+238,Customer Support,L2,09/05/2024,41400,Berlin,1072,statistics,Active
+239,Marketing,L5,2021-06-20,92500,Remote,1117,NULL,Active
+240,Finance,L3,2019-06-12,69800,Algiers,1367,r,Active
+241,Data Science,Manager,2025-06-26,121900,Algiers,1218,"aws, dbt, tableau, sql, gcp",Active
+242,Data Engineering,L1,2026-08-10,,Berlin,450,python,Active
+243,HR,L2,2022-12-10,86700,Dubai,657,,Active
+244,Data Engineering,L3,2021-04-13,70000,London,1032,"dbt, tensorflow, python, gcp, powerbi",Active
+245,Finance,L1,2012-07-04,95300,Remote,535,,Active
+246,Consulting,L3,10-29-2024,73100,Algiers,,tensorflow;airflow,Active
+247,Engineering,L1,04-15-2014,89800,Berlin,1055,-,Active
+248,Data Engineering,L3,2012-06-23,"163,000",Berlin,1232,,Active
+249,Engineering,Manager,,72100,Paris,1195,"pytorch, sql, powerbi",Active
+250,Consulting,Director,2013-02-19,94900,Dubai,637,dbt,Active
+251,support,L2,2013/05/16,201700,Paris,1280,"nlp,tensorflow,sql",Active
+252, DS,L1,,"94,500",Berlin,1167,"azure,pytorch,dbt,r",Active
+253,Consulting,Manager,11/10/2017,30500,Remote,1460,,Active
+254,Data Engineering,L3,2013-11-18,,Remote,611,"python,dbt",Active
+255,Data Science,L3,20260601,49900,Paris,1051,,active
+256,Consulting,L5,2015-01-19,"116,900",Algiers,1615,,Active
+257,Data Science,L2,2015-01-11,77800,Dubai,682,statistics;r,Left
+258,Marketing,L2,2023/11/25,123700,Berlin,1512,python | spark | sql,Left
+259,Product,Manager,2022-05-24,103200,Berlin,627,tableau | azure,active
+260,Finance,L3,2017-03-30,103000,Berlin,234,azure,Left
+261,Consulting,L4,01/11/2015,"49,500",Algiers,62,"nlp,r,powerbi",Active
+262,Data Engineering,Manager,20250620,,Remote,886,"sql, dbt, python, azure, pytorch",Active
+263,Data Engineering,L2,2012-07-03,139600,Algiers,750,N/A,Active
+264,Data Science,Manager,2021/06/11,45300,New York,455,"statistics, dbt, aws",Active
+265,Sales,L2,2013-06-14,71200,Remote,1564,r;spark,Active
+266,Product,Manager,21/01/2012,"93,100",Dubai,1504,,Active
+267,Data Science,L2,2013-07-13,84100,Dubai,1130,gcp,Left
+268,Data Science,L2,2020-04-17,143600,New York,1386,"powerbi, tableau, dbt, gcp, tensorflow",Active
+269,Data Sci.,L4,2022-03-12,108200,Remote,1068,NULL,Active
+270,Consulting,Manager,2026-03-02,95100,London,1161,airflow | pytorch | tensorflow,ACTIVE
+271,Data Sci.,L4,2012-07-31,112100,Remote,403,tensorflow,Active
+272,Consulting,L4,25/02/2021,109700,Remote,32,,Active
+273,Data Science,Director,2025-06-06,"82,200",New York,1073,tensorflow | tableau | sql | aws,Active
+274,Data Science,L3,10-24-2013,70100,London,208,"gcp, tableau",Active
+275,Support,Manager,2018/03/04,120100,New York,325,"tensorflow, nlp, gcp, aws, spark",ACTIVE
+276,Marketing,L1,13/01/2013,,Remote,935,airflow;dbt,Active
+277,Data Science,L1,03 Aug 2013,78500,Paris,614,spark,Active
+278,Data Engineering,L2,26/04/2026,50900,Remote,709,"statistics, gcp, tensorflow, tableau, python",Active
+279,DE,Director,??,108300,Dubai,,sql;powerbi;tensorflow,ACTIVE
+280,HR,L1,07-12-2014,132300,London,1525,,Active
+281,Consulting,L2,2025-03-13,55600,New York,82,,ACTIVE
+282,Sales,L1,12-27-2015,"76,000",Remote,499,pytorch;r,Active
+283,Consulting,L1,08/02/2016,66700,Remote,561,,Active
+284,Engineering,L3,05-31-2024,124300,New York,444,n/a,Active
+285,data science,L1,2023-03-08,142500,Dubai,160,dbt,Left
+286,Data Sci.,Manager,2020-03-08,"66,700",Remote,482,"r,nlp,statistics,azure,aws",Active
+287,Consulting,Manager,2024/07/04,23500,Paris,296,aws/pytorch/r/azure,On Leave
+288,Consulting,L3,,128200,Paris,1582,"gcp,nlp,pytorch,tensorflow",Active
+289,Data Science,L2,2023-10-02,82300,Paris,634,tensorflow | powerbi | statistics | python,Active
+290,Engineering,Manager,2021-10-19,"82,400",New York,620,airflow/gcp/powerbi,Active
+291,Support,L3,2020-06-03,118800,Paris,1248,,Left
+292, Engineering,L1,06-24-2017,69900,Dubai,1075,tableau | airflow | azure,Left
+293,Engineering,L2,2013-10-09,62800,New York,482,gcp,Active
+294,Consulting,L2,,70100,Remote,537,"statistics, azure, powerbi, aws, sql",Active
+295,Product,L3,2023-11-04,98300,London,37,,Active
+296,Finance,L2,2013-06-05,114900,Algiers,396,airflow | sql | aws | nlp | azure,Active
+297,Data Engineering,L5,2014-05-14,155300,New York,719,"tableau, spark",ACTIVE
+298,Support,L3,24/12/2024,95000,Remote,768,statistics/pytorch,Active
+299,Marketing,L2,27/09/2024,"76,300",Paris,398,gcp | powerbi | dbt | tableau | tensorflow,active
+300,Finance,L2,12/10/2020,"115,200",Dubai,1561,powerbi,Active
+301,support,L4,2018-10-05,54800,London,1401,tableau | sql | nlp | python,Left
+302,Data Engineering,L2,2012-01-24,142600,Remote,790,tableau;sql;spark,Active
+303,Product,L1,2025-06-12,"88,000",Berlin,1480,spark | python | aws | tableau | statistics,Active
+304,Consulting,L4,2020-03-30,73800,Remote,564,dbt,Active
+305,Sales,L2,2013-03-06,54900,London,1208,aws/spark,ACTIVE
+306,Support,L1,2017-05-04,103900,Remote,1420,aws,Active
+307,Consulting,L3,04-24-2024,72200,Dubai,1104,"pytorch, powerbi, gcp",Active
+308,Data Science,L3,2025-05-10,77800,Paris,564,azure | sql | nlp | spark | r,Active
+309,support,L1,23/05/2021,"41,400",Dubai,1316,,Active
+310,data engineering,L5,2014-01-16,"67,900",Dubai,193,airflow,Active
+311,Data Engineering,L3,2014-05-13,"64,400",Berlin,677,"tensorflow, nlp",Active
+312,Data Science,L1,2016-12-02,,Remote,1530,,Active
+313,Sales,Manager,2023-03-31,72600,Dubai,1173,pytorch | r,active
+314,Data Science,L3,2023-04-11,"28,000",Paris,641,powerbi;pytorch;tensorflow;dbt,Active
+315,Data Engineering,Director,2023/01/17,68500,Dubai,756,"statistics,sql,tableau",Left
+316,Engineering,L2,2015-04-28,45200,Berlin,731,gcp/dbt/spark,ACTIVE
+317,Consulting,L2,2016-08-08,"53,300",New York,774,r,Active
+318,Engineering,L4,,120800,Berlin,415,pytorch;tableau;tensorflow;statistics;azure,active
+319,Consulting,Manager,2022-09-30,41100,Berlin,1420,airflow | python | powerbi | spark,Left
+320,Data Science,L5,17/05/2023,90900,New York,163,"dbt,gcp",Active
+321,Finance,L3,06-09-2012,66000,Berlin,1424,azure/spark/nlp,active
+322,Data Engineering,L5,2022-07-04,61100,Dubai,993,airflow/r/nlp/spark,Active
+323,Marketing,L1,2017-09-23,"54,600",Remote,,tensorflow/tableau/r,Active
+324,Data Engineering,L4,21 Apr 2017,91800,Berlin,1431,tensorflow/sql/spark/tableau/aws,active
+325,Product,L3,2019-06-30,"96,100",Dubai,1687,tensorflow;r,ACTIVE
+326,Consulting,L2,2018-11-22,"40,500",Berlin,765,"spark, sql, nlp",active
+327,Product,L2,2026-06-12,128100,Paris,975,,Active
+328,Data Science,L2,2020-02-23,"50,300",Dubai,797,,Active
+329,Support,L1,2024/03/04,94400,Paris,877,pytorch/azure/powerbi/tensorflow/sql,left
+330,Data Science,L2,2025/02/04,50400,Remote,639,"sql, powerbi, spark, dbt",Active
+331,Product,L1,2026/06/27,"67,300",Dubai,903,,Active
+332,Data Eng,L4,2021-10-03,48500,Paris,43,"r,pytorch,aws,powerbi,statistics",Active
+333,Consulting,L3,,65400,Algiers,1403,airflow/sql/tensorflow/dbt,Active
+334,Support,L1,26/09/2020,74600,Algiers,166,azure;gcp;sql,Left
+335,Consulting,L4,12/06/2017,"51,000",Dubai,1742,"dbt,nlp",Active
+336,HR,L1,12-17-2023,"91,700",Dubai,704,"pytorch,airflow,dbt,python,nlp",ACTIVE
+337,Customer Support,L3,01-03-2025,,Paris,1243,airflow/statistics/spark/tensorflow/python,Active
+338,Data Science,Manager,2016-06-27,238600,Paris,56,pytorch;statistics,Left
+339,HR,L4,14/03/2026,,New York,615,"airflow, sql, statistics, spark, python",active
+340,Consulting,L3,19/07/2018,129400,London,1710,"sql, tableau, spark, dbt",active
+341,Sales,L3,2015-05-25,39800,Paris,931,powerbi/r/airflow,Active
+342,Data Science,L1,2022-02-16,"36,900",New York,,nan,ACTIVE
+343,Consulting,L2,2015-08-03,71800,Remote,553,,Left
+344,Product,L2,15/12/2017,"165,200",Dubai,1240,sql,Active
+345,Engineering,L3,11-14-2019,"217,500",Dubai,1177,"tableau,python",Active
+346,Engineering,Director,01-24-2019,"61,400",Paris,944,"dbt,pytorch,airflow,tensorflow,nlp",Active
+347,support,L5,18/09/2013,63900,New York,1799,"dbt, gcp, powerbi, r",Left
+348,Data Science ,L3,2014-05-13,100500,Algiers,995,"tableau, dbt, nlp, r, aws",Active
+349,Consulting,L4,06/03/2013,74700,Dubai,1557,"powerbi,azure,statistics,sql,aws",Active
+350,Data Sci.,L4,2020-12-30,"75,500",Algiers,851,"aws,tensorflow,dbt",Terminated
+351,support,L3,19 Aug 2026,"104,200",New York,851,,Left
+352,Data Science,Manager,2021-06-10,"239,500",Paris,1059,"pytorch,azure,spark,dbt",ACTIVE
+353,Marketing,L3,2020/03/28,136200,New York,616,"statistics,aws",active
+354,Data Sci.,L4,2024-08-17,170700,Dubai,1421,azure | tensorflow | nlp | sql | statistics,Left
+355,Data Science,L1,05-13-2012,"38,700",Remote,815,powerbi,Active
+356,Product,L3,2013-04-05,124200,Dubai,482,"powerbi, airflow",active
+357,Data Science,L2,2025-04-08,55300,Remote,570,tensorflow | dbt | azure | statistics | sql,Left
+358,DS,L1,09/03/2020,158000,New York,593,,Active
+359,Consulting,L3,2013-04-07,139100,Algiers,NA,,Active
+360,Marketing,Manager,2014-10-19,102900,Berlin,576,azure | tableau | aws,Active
+361,Data Eng,L4,2022-12-28,"60,000",Algiers,364,pytorch;sql;azure,active
+362,Consulting,L1,2015-05-27,66600,London,1233,tableau/python/nlp,active
+363,Data Engineering,L1,2020-09-08,"68,800",London,1458,aws,Active
+364,Sales,L2,2023-03-04,109600,Remote,760,"python, tensorflow, statistics, aws",Active
+365,Data Engineering,L2,2017-12-27,95000,Algiers,746,"nlp, airflow, tableau",Active
+366,Sales,L1,2025-08-14,142600,Berlin,1092,n/a,Active
+367,Consulting,L1,2026-06-17,153900,Paris,1174,,Active
+368,Engineering,L2,25/09/2018,57600,New York,196,tensorflow/azure/aws,Active
+369,Customer Support,L1,2015-01-04,"97,700",London,1662,gcp;sql;powerbi;azure,Active
+370,Support,L1,2012-05-13,,Algiers,,,Active
+371,Consulting,Manager,29/08/2014,77800,Dubai,,"gcp, spark",Active
+372,Data Engineering ,VP,2019-09-05,"117,800",Remote,95,"azure,gcp,spark,powerbi",Active
+373,Data Engineering,L5,2026-06-13,"98,400",Berlin,1111,powerbi | gcp | tableau | spark,Active
+374,Consulting,L2,02/07/2026,64200,Dubai,190,powerbi/statistics/spark/r,Active
+375,Data Science ,L1,23/12/2022,76400,Dubai,65,gcp/tableau/sql,Active
+376,Data Science,L3,2013-03-11,70300,Remote,1722,aws | azure | dbt | spark,active
+377,Consulting,L5,2017-04-13,60400,Algiers,232,"nlp, powerbi, r, gcp, azure",Left
+378,Data Sci.,L4,2020-07-29,78100,Paris,1345,"azure,tensorflow,powerbi,gcp,dbt",Active
+379,data engineering,L5,2013-02-02,48100,Paris,973,"airflow, tensorflow, azure, r, nlp",Active
+380,Consulting,L3,13/04/2012,0,Remote,437,"gcp,dbt,pytorch",ACTIVE
+381,HR,VP,02-25-2017,141700,Remote,668,sql | tensorflow | powerbi,active
+382,Data Engineering,L5,2025-03-08,"82,500",Dubai,255,python;azure;gcp,Active
+383,HR,L1,11-20-2020,118000,Paris,1097,,Active
+384,Data Science,L2,2019/09/19,86000,Algiers,1499,,Active
+385,Marketing,L3,20200113,53700,Dubai,692,,Active
+386,Consulting,L2,2020-01-16,180400,Berlin,1679,,active
+387,Consulting,L2,2024/06/28,30700,Berlin,315,"airflow, statistics, azure, python",Left
+388,support,L3,2016-09-17,"81,200",Berlin,,aws,Active
+389,Consulting,L3,2015-12-26,"59,400",Algiers,1435,gcp,Active
+390,Consulting,Manager,2016-03-06,152200,Algiers,120,"aws, spark, gcp, nlp",Active
+391,Consulting,L2,2020-05-24,88100,Algiers,1522,,ACTIVE
+392,Marketing,Manager,2015-12-15,"224,600",Paris,,,On Leave
+393,Product,L2,2026-05-22,82000,Remote,1743,gcp/python/r,Active
+394,Consulting,Manager,04/03/2022,59600,Paris,1222,"aws,azure,r,dbt",Terminated
+395,Product,L2,16/08/2016,40800,Dubai,362,"airflow,powerbi,dbt",Left
+396,Data Science,L3,04/11/2015,125800,Algiers,1642,azure;python,Active
+397,Consulting,Director,2018-06-07,57900,Berlin,561,"dbt,pytorch,r",Active
+398,Consulting,L2,2024-09-06,68300,New York,215,,Active
+399,Data Engineering,Manager,30/08/2026,"132,100",Paris,506,aws,Active
+400,Engineering,L3,07/11/2019,123200,Paris,1554,,Active
+401,Product,L2,2014-02-16,63300,London,1675,powerbi;sql;aws;gcp;dbt,Terminated
+402,Engineering,L4,,67400,Paris,1666,dbt,Active
+403,Support,L1,16/06/2020,40000,Remote,1076,aws | gcp | sql | spark | nlp,Active
+404,Consulting,L4,09/03/2021,"35,500",Paris,331,,Active
+405,Finance,L1,18/06/2017,109700,London,1661,sql,Active
+406,Data Science,L4,11/02/2025,"114,600",Algiers,937,gcp,On Leave
+407,Product,L3,05/09/2012,93200,Algiers,1603,azure;spark;statistics;aws;powerbi,active
+408,Data Science,L1,12 Jul 2016,87100,London,176,"gcp, aws, tableau, powerbi, sql",active
+409,Product,L1,2023-03-22,60900,Remote,442,r,Active
+410,Support,L3,2015-08-05,145400,New York,412,"aws, dbt, tableau, pytorch, python",Active
+411,Data Science,L1,2014-12-07,"39,600",Dubai,0,,Active
+412,Data Science,L3,,67000,Berlin,1531,,Active
+413,Consulting,VP,2025-02-26,"86,200",Algiers,745,nan,Active
+414,Data Engineering,L1,2014-09-20,80800,New York,1095,"sql,statistics",Active
+415,Product,L3,2026-05-18,"80,800",Remote,877,,Active
+416,Data Sci.,Manager,2014-02-18,65700,New York,1721,aws/powerbi/python/tensorflow,Active
+417,Consulting,Director,20140116,"100,300",Algiers,1796,"tableau, gcp",Active
+418,Data Eng,L1,18/08/2015,"49,700",New York,1564,,Active
+419,Data Science,L5,2019-01-27,76300,Remote,313,"gcp, tensorflow",Active
+420,Data Engineering,L2,13 Apr 2024,,New York,1537,tableau;python;gcp;airflow;powerbi,active
+421,Product,L4,N/A,"70,800",Dubai,NULL,nlp,Active
+422,Support,L2,07-07-2017,81000,Remote,636,,Active
+423,Engineering,L2,11/07/2024,88100,Algiers,410,spark,Active
+424,Consulting,L3,12/10/2015,40000,London,1780,n/a,Active
+425,data engineering,L1,05-26-2017,41500,Dubai,1331,,Active
+426,Data Science,L2,2015/09/03,"85,300",New York,465,pytorch,Active
+427,Consulting,L2,16/08/2013,"63,400",London,365,"tensorflow, pytorch, spark, dbt, gcp",Active
+428,Data Science,Director,2020-08-07,"64,900",Dubai,1069,aws,Left
+429,Data Science,L3,2026-04-15,101500,Paris,949,"python,spark,tensorflow,powerbi",Left
+430,Sales,L4,2015-10-15,"54,400",Paris,1493,python,Active
+431,Data Sci.,L1,2013-01-23,"30,800",Algiers,1202,N/A,Active
+432,Sales,VP,10-17-2025,"156,800",Dubai,1459,spark | dbt,Active
+433,Sales,L3,,131100,Dubai,778,tableau,Active
+434,Customer Support,L1,2012-09-22,130500,Berlin,1746,,active
+435,Consulting,L3,2022-11-12,51600,London,1740,"airflow, statistics",Active
+436,Support,L2,04-19-2014,78400,Dubai,1701,powerbi,Active
+437,Data Engineering,L2,2026-09-09,48700,New York,1270,,Left
+438,Data Science,L2,2018-04-29,78900,Berlin,677,unknown,ACTIVE
+439,Data Eng,L3,18 Nov 2021,70300,London,284,airflow;powerbi;azure;spark,Active
+440,Data Science,L2,2015-01-26,52500,New York,1008,,Active
+441,Consulting,L5,14/02/2015,98800,New York,670,,Active
+442,Finance,L1,26/06/2023,"72,900",Dubai,305,"spark, nlp",ACTIVE
+443,HR,L1,07-10-2019,161000,London,566,,ACTIVE
+444,Data Engineering,L1,2025-07-08,83600,Dubai,1443,,Active
+445,DS,L2,2025-08-03,29200,New York,532,,Active
+446,Data Science,L1,2020-11-07,39100,London,178,powerbi,ACTIVE
+447,Marketing,L1,2023-07-08,186900,London,382,"powerbi,sql,r",Active
+448,Data Engineering,L2,2024-08-05,"70,000",Algiers,322,"gcp,tableau,spark,dbt",Active
+449,Consulting,VP,01/08/2020,89000,Berlin,335,sql | statistics | azure,Left
+450,Data Science,L1,2023-10-22,"81,100",Remote,774,nlp,Active
+451,HR,L1,22 May 2012,142400,New York,,aws;airflow;powerbi,Active
+452,Consulting,L3,04 May 2014,"37,700",Paris,673,pytorch | azure,Active
+453,Data Science,L3,2018-12-30,137500,Algiers,1781,nan,Left
+454,Consulting,L1,2013-02-24,133800,Algiers,1561,unknown,ACTIVE
+455,Support,Manager,2018-10-23,"81,000",New York,289,"aws,r,nlp,airflow",ACTIVE
+456,Consulting,L4,04-11-2021,95400,Paris,1087,,Active
+457,Marketing,L3,2017-06-04,69700,Remote,1425,r;python;gcp;pytorch,On Leave
+458,Product,L3,2026-06-28,"41,200",London,1281,azure;aws,On Leave
+459,Consulting,L5,11-13-2024,101900,Berlin,410,statistics/tableau/dbt,ACTIVE
+460,Engineering,L1,2024-04-08,"89,200",Berlin,1280,"sql, pytorch",Active
+461,Product,Director,2022-07-04,"89,900",Paris,940,tensorflow;gcp,Active
+462,Data Engineering,L1,2021-02-02,98000,Dubai,421,gcp,Active
+463,HR,L3,2021-10-03,"63,500",London,355,tableau/nlp/sql/pytorch/r,Active
+464,Consulting,L2,20 Aug 2013,146900,Paris,672,,Left
+465,Consulting,L4,10-30-2025,"81,100",Remote,488,sql | gcp | pytorch,ACTIVE
+466,Consulting,Manager,2023-07-02,"100,400",Algiers,976,r/azure/aws/pytorch,Active
+467,product,L3,09/04/2016,72500,Berlin,740,gcp | sql,Active
+468,Engineering,L2,2022-01-27,123000,Berlin,,"pytorch,tensorflow",Active
+469,Data Engineering,L5,2018-02-04,84300,Berlin,1270,dbt;azure,Active
+470,Support,Director,09/10/2025,"78,100",Berlin,112,"tableau,dbt,statistics",Active
+471,Sales,L1,2019-11-23,131000,London,854,,Active
+472,Engineering,L2,06-18-2022,40600,Remote,98,tensorflow;sql;r,Active
+473,Consulting,L3,2014-10-15,72300,Algiers,0,"tableau,python",Active
+474,Data Science,L4,2013-07-11,63300,New York,582,,Left
+475,data science,L1,2025-04-12,"93,900",Dubai,174,"dbt,spark",Left
+476,Data Science,L1,12-25-2020,91700,Berlin,445,dbt,ACTIVE
+477,Data Science,L3,2021-10-18,80400,Paris,1030,gcp | tensorflow | tableau | nlp,Active
+478,Data Engineering,L5,15 Dec 2017,60700,Paris,1410,"powerbi,aws,r,dbt",Active
+479,Data Science,L2,2021-04-21,"80,000",Berlin,193,,Active
+480,Product,L3,2018-03-19,,Berlin,575,airflow | sql | python | aws | gcp,Active
+481,Data Eng,L5,21 May 2021,75300,Paris,213,,Active
+482,Data Eng,L1,2021-05-02,125900,Berlin,439,airflow;gcp;tensorflow;pytorch,Active
+483,Finance,L2,2015-04-05,"103,200",Dubai,557,"airflow, tensorflow, pytorch, gcp, tableau",ACTIVE
+484,DE,L2,2025-04-08,,Berlin,1061,,Active
+485,Support,L4,2025-12-09,"31,600",Remote,189,,Active
+486,Product,L4,16/03/2023,"74,100",Dubai,1098,,Active
+487,Data Engineering,L5,19/04/2012,"104,000",Berlin,1396,r,active
+488,Consulting,L3,2012-04-30,72300,Berlin,1702,statistics;tensorflow;nlp;dbt,Left
+489,Data Engineering,L2,11-11-2023,91200,Dubai,914,python;statistics;spark;tensorflow,Active
+490,Consulting,L2,2014-03-02,73900,Remote,871,aws,ACTIVE
+491,Sales,L2,06-02-2026,"88,700",Berlin,1161,"tableau, pytorch, airflow, statistics",Left
+492,Data Engineering,L4,05-10-2017,141500,Algiers,1796,"azure,aws,dbt",Active
+493,Consulting,Director,20140806,110700,Paris,102,"tableau,r,gcp",Active
+494,Consulting,L3,05 Feb 2022,48100,Berlin,327,spark | statistics | gcp,Active
+495,Data Sci.,L3,11 Feb 2022,"41,600",London,405,tableau,Left
+496,Data Sci.,L1,,"96,500",Algiers,336,statistics;airflow;nlp;tensorflow,Left
+497,Consulting,L3,01 May 2023,128900,Remote,942,tensorflow,Active
+498,Data Science,L4,06 Jun 2019,41600,Algiers,88,airflow | nlp | tensorflow | tableau | spark,Active
+499,Support,L4,2016-08-23,"74,300",New York,148,gcp,Active
+500,Engineering,Director,05-06-2018,208800,New York,1204,"statistics,sql,python",Active
+501,Finance,VP,16/04/2021,"72,600",Algiers,290,tableau/aws/airflow,active
+502,Data Eng ,L3,,"222,000",Berlin,596,gcp | powerbi | dbt | nlp,Active
+503,Consulting,Manager,05-16-2018,58100,Paris,40,gcp,Active
+504,Support,L4,2013-05-30,62400,Dubai,1378,pytorch;airflow;gcp;azure;nlp,Left
+505,Support,L3,2017-12-03,,Dubai,1641,aws,Active
+506,Marketing,L1,2020-10-10,48500,Remote,1239,N/A,active
+507,Consulting,Director,2023-05-29,"41,100",Remote,777,airflow,Active
+508,Data Engineering,Director,04/12/2023,74000,Dubai,717,,Active
+509,Data Engineering,L3,2023-08-25,"85,600",New York,82,"dbt, tensorflow, r",Active
+510,Engineering,L2,2016-01-07,"60,700",Berlin,459,"tableau, python, dbt, spark, airflow",Active
+511,support,L1,2012-05-04,"66,800",New York,829,,Active
+512,Product,L1,25 Dec 2014,144100,Dubai,91,sql/azure/spark,left
+513,Support,L5,2013-10-07,119200,London,1598,,Active
+514,Marketing,L2,2021-12-06,"72,900",Paris,1122,sql;airflow;tensorflow;azure;gcp,Active
+515,Consulting,L3,2015-12-29,"96,000",Dubai,342,,Left
+516,Engineering,L2,2014-08-04,42000,Berlin,1591,,Active
+517,Engineering,L3,14/12/2019,90000,Remote,429,"azure, spark, gcp",Left
+518,Product,L4,15 Mar 2019,78800,London,1187,"azure,sql",Active
+519,Engineering,Manager,2025-08-11,"69,600",London,1769,azure/powerbi/tableau/python,Active
+520, Consulting,L3,28 Mar 2013,81900,Paris,658,spark;airflow;gcp;powerbi,Left
+521,Finance,L2,22/11/2012,76800,New York,1538,,Active
+522,Sales,L1,2024-01-18,47800,London,1665,,Left
+523,HR,Manager,2025-05-29,158200,Remote,988,python/r/tensorflow/sql/spark,Active
+524,Finance,Manager,2016-12-11,"118,200",Dubai,1171,"dbt, airflow, sql, tensorflow, tableau",Active
+525,finance,L2,2014-10-22,"69,200",Berlin,335,"dbt,r,python,gcp,aws",Active
+526,Consulting,L2,2016-05-29,40000,Algiers,1514,dbt | gcp | airflow | r,Active
+527,HR,L4,20190211,30300,London,396,,Active
+528,Product,L4,2012-03-05,180200,Algiers,530,tableau/tensorflow/dbt,Active
+529,Support,L4,20131213,,Remote,1551,aws;python;sql;nlp;gcp,Active
+530,Consulting,L1,2012-07-06,"109,700",London,-1,pytorch | nlp | sql,ACTIVE
+531,Product,VP,2022-06-21,55300,Paris,1216,spark,Active
+532,HR,L3,24/07/2018,"71,500",Berlin,660,python,Active
+533,Consulting,L3,19 Sep 2026,72900,London,632,"nlp, aws, pytorch, tensorflow",Active
+534,Sales,L1,,89000,Dubai,1644,,Active
+535,Support,L1,2016-06-15,"83,800",Berlin,47,dbt,Active
+536,Support,L1,2016-07-08,55900,London,1350,,Active
+537,Data Engineering,L2,2025-08-21,"55,700",Dubai,245,pytorch;statistics,Active
+538,Data Engineering,Director,2014-10-10,78200,London,1443,dbt/airflow/spark/tensorflow,Active
+539,Engineering,L4,2022-10-07,40100,Dubai,1313,,Active
+540,Engineering,VP,12-21-2024,-1,Algiers,,sql;gcp,ACTIVE
+541,Consulting,L4,2026-03-28,76000,Berlin,1168,"tensorflow,spark,statistics,airflow,sql",Active
+542,Engineering,L1,31 Mar 2013,"94,800",Paris,34,"azure,pytorch,python,aws",Active
+543,Consulting,L4,11-27-2021,"147,500",Paris,646,tableau | gcp,Active
+544,Data Science,L3,2023-12-17,"66,800",Paris,1313,,Active
+545,Finance,Manager,2022-01-21,82000,Paris,1066,pytorch | python | powerbi | sql,Left
+546,Data Science ,L3,27/05/2024,NULL,Paris,356,sql;airflow;gcp,ACTIVE
+547,Data Science,L2,2025-12-01,92400,New York,1360,"nlp,pytorch,spark,python",active
+548,Engineering,L4,2024-12-27,56200,New York,531,,Active
+549,Consulting,L4,2022-09-23,71400,Dubai,1159,"sql,python",Left
+550,DE,L3,2014-11-11,"97,800",Paris,1145,sql | tableau | python | statistics | azure,Active
+551,Consulting,L1,01/07/2024,99400,Algiers,432,gcp;aws,Active
+552,Sales,L2,2022-02-05,45200,Dubai,89,azure | aws,Active
+553,Support,Manager,2016-03-12,111400,New York,1713,"powerbi,aws",Left
+554,DE,L2,07-14-2021,79600,Paris,1359,,Active
+555,Consulting,L4,28/06/2014,134200,Algiers,43,python/tensorflow/airflow/r/statistics,Active
+556,Consulting,L2,2024-04-18,145000,London,350,statistics,Active
+557,Sales,L2,2021-06-09,153700,London,1002,nlp | powerbi | airflow,Active
+558,Engineering,L2,2021-07-01,"45,700",Remote,1594,aws/powerbi/pytorch,Active
+559,Consulting,L1,2015-09-22,"94,900",New York,402,dbt,Active
+560,Product,L2,2014-03-27,43000,New York,948,pytorch,Left
+561,Marketing,L4,04 May 2018,-1,Algiers,1274,dbt,ACTIVE
+562,Data Engineering,L2,2017-02-28,144000,New York,1579,tableau;dbt;gcp,active
+563,Data Science,L2,14 Aug 2024,119500,New York,1012,powerbi/r/tableau,Left
+564,Sales,L4,2026-07-09,68200,London,752,r,Active
+565,Engineering,L3,2021-04-22,100500,Berlin,353,azure | pytorch,Active
+566,Data Science,L2,2023/10/05,"64,800",Algiers,990,"statistics, azure, aws, tableau, r",ACTIVE
+567,DS,L5,02 Dec 2025,81300,Paris,911,azure;r;tableau;statistics;airflow,Active
+568,Support ,L2,2022-11-01,77900,Berlin,1599,airflow | pytorch,ACTIVE
+569,Product,L3,2017-03-25,"36,300",Algiers,936,,Active
+570,Data Science,L1,06/06/2015,58500,New York,1388,aws | tensorflow | pytorch | sql | nlp,Left
+571,Data Engineering,L2,02-20-2016,200500,Berlin,757,spark/azure/python/sql,Active
+572,Data Engineering,L2,2016-08-20,78100,Paris,900,powerbi;sql;tableau;spark,Active
+573,Marketing,Manager,2015-02-25,86200,London,76,"airflow,aws,r",Terminated
+574,Support,L1,2021-12-19,"80,500",Berlin,892,"tableau,powerbi",Left
+575,Consulting,L4,05-26-2026,68600,Paris,373,statistics;gcp;dbt;spark;pytorch,Left
+576,Product,L4,2015-10-23,82000,Paris,584,"tensorflow, azure",Left
+577,Consulting,L2,2018-05-03,68700,Remote,1744,"powerbi, azure",active
+578,Engineering,L2,2025/11/19,"32,400",Paris,1221,"dbt, sql, r, statistics, python",Active
+579,Data Engineering,L1,2025/07/27,110700,Algiers,340,,ACTIVE
+580,data science,L2,19/05/2012,"154,100",Algiers,1003,tensorflow | azure | aws,Active
+581,Consulting,Manager,2017-02-01,50700,London,826,"nlp, airflow, r, aws, python",Active
+582,Data Science,L1,2017-02-23,68500,New York,1357,"tensorflow, tableau, pytorch",Active
+583,Product,L3,29/03/2016,147300,New York,530,nlp/statistics/powerbi/aws,Active
+584,Consulting,L2,21 Nov 2025,59400,Paris,1157,,Active
+585,Data Engineering,L4,2023-05-15,"94,400",London,1363,"gcp,tensorflow,nlp,airflow",Active
+586,HR,L2,2012-12-13,456200,Remote,1297,pytorch,Active
+587,Consulting,L2,2021/02/11,104100,Algiers,1041,python | gcp | powerbi | spark,Active
+588,Consulting,L1,2020-07-03,"83,100",Paris,35,gcp | sql | tableau | aws,Active
+589,data science,Manager,20190927,115000,Berlin,1288,"gcp, azure",Active
+590,Marketing,L3,2022-08-25,110300,New York,1731,spark,Active
+591,Support,L1,29/06/2018,"62,000",Paris,1147,,Active
+592,Product,L4,2022-07-01,40400,Algiers,1061,nan,ACTIVE
+593,Finance,L5,2018-11-17,"102,500",Algiers,907,,Active
+594,Consulting,L3,,108800,London,158,spark | sql,On Leave
+595,DS ,Director,04-22-2024,"71,800",Berlin,1730,nlp | aws,active
+596,Support,L2,2012-10-13,156100,Dubai,,spark/sql,Left
+597,Data Science,Manager,2014-04-04,144000,Paris,1266,,Active
+598,Marketing,Manager,2017-11-22,"110,200",New York,985,,Active
+599,Data Engineering,L3,01 Oct 2012,72300,London,1240,aws;statistics;pytorch;azure;airflow,Left
+600,Data Engineering,L3,2013-01-07,"35,000",Algiers,146,,active
+601,Sales,L1,2012-02-02,"75,400",New York,1243,azure/pytorch/gcp,Active
+602,Consulting,L1,2025-04-08,38800,Berlin,996,tensorflow/aws/spark,Active
+603,Support,L2,10/07/2023,31500,Paris,841,aws;tableau;airflow;statistics;spark,Active
+604,HR,Manager,2024-01-24,104700,Berlin,1345,pytorch | spark | tableau,Active
+605,Finance,L2,,129200,London,-999,"python,aws",active
+606,Engineering,L3,23 Nov 2021,"37,000",Algiers,1361,spark;sql;nlp;dbt,Active
+607,Consulting,L1,,72900,Berlin,1089,"azure,r,tensorflow,tableau",Active
+608,Consulting,L2,2026-08-10,80300,Remote,1412,spark/airflow/statistics,Active
+609,Product,L2,2024-11-17,71900,Algiers,1599,,Left
+610,Data Eng,Director,,46600,Paris,1465,sql | tensorflow,Active
+611,Data Engineering,L1,2021-12-23,137600,Berlin,1762,,Active
+612,Data Science,L1,20190705,47100,Berlin,970,"sql, azure, r",Active
+613,Finance,L1,2020-08-13,"37,100",Algiers,870,azure/sql/tableau/powerbi,On Leave
+614,Support,L3,30 Jul 2020,46600,Remote,126,spark,Active
+615,Data Engineering,L3,01-16-2025,"98,000",New York,1082,r,Active
+616,Data Science,L1,04/01/2025,72600,London,1228,"sql,tableau,statistics",Terminated
+617,DS,L2,07 Apr 2015,"59,400",Paris,523,,Active
+618,Consulting,L2,2012-03-19,99800,Remote,74,nlp | dbt | airflow | pytorch | tensorflow,Active
+619,Data Science,L1,2015-11-04,92300,London,1522,airflow | dbt | nlp | spark,Active
+620,HR ,L5,2018-11-18,32100,Remote,228,,Active
+621,Marketing,L5,,99400,London,1280,N/A,Active
+622,HR,L2,2018-01-23,129600,Algiers,1755,gcp,active
+623,Product,L3,2018-05-26,"76,900",Algiers,1664,tableau,On Leave
+624, Marketing,L2,2026-01-22,73600,Remote,392,,Left
+625,FINANCE,L1,25 Jun 2018,"172,400",Algiers,1090,python;powerbi;airflow;tableau;tensorflow,active
+626,Sales,L3,2014/10/05,"60,800",Dubai,1694,dbt,ACTIVE
+627,Product,L4,20180112,75600,Dubai,1276,tableau/azure/dbt/r/nlp,Active
+628,Sales,L2,2012-05-17,"92,300",London,518,pytorch | tableau | gcp,Left
+629,Consulting ,L2,08/06/2012,82400,New York,172,,Active
+630,data science,L2,2021-04-25,72500,Berlin,932,,Active
+631,support,L2,09-18-2015,"83,800",Remote,1093,"powerbi, spark",On Leave
+632,Engineering,L3,20 Mar 2021,151400,Algiers,340,azure,Left
+633,Support,L4,2012-07-18,"111,600",New York,679,powerbi;tableau;dbt;sql,active
+634,Consulting,L1,2016-09-16,78400,Dubai,-999,sql/powerbi/spark/aws,Active
+635,Sales,L4,2020-06-16,"57,200",Paris,915,,left
+636,Product,Director,2019-12-17,60300,Dubai,97,"dbt,sql,airflow,spark,python",Active
+637,Finance,L1,2020-09-30,"118,200",Dubai,588,N/A,left
+638,Consulting,L3,2020-10-19,"42,700",Dubai,,r,Active
+639,DATA ENGINEERING,L2,2016-09-27,211400,London,518,powerbi,Active
+640,Consulting,L3,2017-03-16,79800,Remote,1444,sql | spark | nlp | aws | tensorflow,Left
+641,Engineering,Manager,05/01/2018,46600,New York,1478,"aws,azure",Left
+642,data science,Manager,15/03/2018,86900,Algiers,,gcp;python;sql;airflow,Active
+643,Product,L2,20230807,"58,700",London,1004,"dbt,tensorflow,powerbi",Left
+644,Data Science,L4,2014-02-02,68400,London,651,"pytorch,powerbi,airflow",Active
+645,Marketing,L3,10/04/2020,44200,Remote,456,"python, gcp",Left
+646, Consulting,L5,,"73,500",Paris,964,sql,ACTIVE
+647,Finance,Manager,2017-01-12,34600,Algiers,1381,python;r,On Leave
+648,Support,L4,09-27-2017,63600,Algiers,1490,statistics;nlp;gcp,Active
+649,HR,L1,,58100,Paris,135,gcp,Active
+650,HR,L2,09 Jul 2021,"66,100",Paris,1672,tableau,Active
+651,Data Science,L5,2020-03-02,"59,500",Dubai,528,"aws,airflow,statistics,tableau",Active
+652,Data Engineering,L1,2018-04-17,81900,Remote,457,,Active
+653,DE,L3,2012-09-05,115300,Algiers,606,r | gcp | python | dbt,Active
+654,Support,L3,24/05/2014,"93,400",London,659,statistics;azure;aws;airflow;tableau,Left
+655,Support,L5,09/03/2019,135900,Paris,320,,ACTIVE
+656,data engineering,L5,2022-05-02,66200,Paris,585,sql;tableau;nlp;spark;gcp,Active
+657,HR,L1,2014-12-27,92000,Remote,1517,,Active
+658,data engineering,L4,2018-02-26,93500,Algiers,47,pytorch;dbt;powerbi,active
+659,Data Engineering,L5,23/08/2015,128100,Paris,1214,airflow,active
+660,Consulting,L1,2014-09-25,60300,Remote,1580,dbt;python;tensorflow,ACTIVE
+661,Finance,L3,2025-04-08,110800,London,1207,spark/nlp/gcp/r/airflow,Active
+662,Data Science ,L3,07/10/2025,57400,Remote,855,airflow;sql;statistics;azure,Active
+663,Engineering,L2,2026-07-10,"64,300",Berlin,1067,aws | statistics | dbt | python | tableau,Active
+664,Support,L2,05/03/2025,70000,Remote,971,"sql,tensorflow",Active
+665,Sales,L1,2017-12-16,96900,Algiers,681,"tableau, sql, powerbi, spark, nlp",Active
+666,Data Engineering,L5,2022-09-22,52300,London,1525,"python, tableau, statistics, gcp",Active
+667,HR,L2,08 Mar 2016,55300,Remote,1187,r | nlp | tensorflow,Active
+668,Product,L2,2020-06-30,62400,Dubai,101,pytorch;gcp;airflow;powerbi,Active
+669,Consulting,L3,2015-09-22,82400,Paris,1326,"tensorflow,dbt,aws",Left
+670,Data Engineering,L1,20210321,55600,Remote,438,N/A,Active
+671, Consulting,L2,03-23-2018,89800,Dubai,970,,Active
+672,Consulting,L1,2017-04-24,70000,Remote,307,spark;sql;python;statistics;nlp,Active
+673,Data Engineering,L2,04-11-2013,"105,200",Dubai,848,airflow | azure | r,Active
+674,support,L2,2015-11-17,82900,Dubai,261,r,Active
+675,Data Engineering,L3,30/06/2018,,Paris,403,"airflow,pytorch,aws,statistics",Active
+676,Product,L2,24 Sep 2020,84800,Dubai,1562,python | gcp | powerbi | aws | spark,Active
+677,Consulting,L1,2024-04-29,49600,Remote,152,spark | aws | azure,Active
+678,Sales,L2,30/11/2022,74200,Berlin,551,"r, statistics",Active
+679,Engineering,L1,2020-01-17,81500,Berlin,75,,Active
+680,Consulting,L2,2019-04-21,56200,Algiers,340,"spark,tableau,gcp,sql,nlp",Active
+681,DS,L1,2018-11-28,"148,300",London,1286,sql;python,ACTIVE
+682,Consulting,L1,1970-01-01,"71,400",Paris,992,azure,Active
+683,Consulting,L3,08/05/2024,"62,500",New York,628,azure,Active
+684,HR,Manager,23 Sep 2017,"86,900",Algiers,162,"dbt, tableau",ACTIVE
+685,Product,L1,2020-04-29,56200,Paris,1276,,Active
+686, Support,L4,2017-07-21,119000,Paris,461,"sql,tableau,tensorflow",Active
+687,Marketing,L1,10 May 2020,"109,800",New York,915,r,Active
+688,Data Engineering,L2,2018-04-11,85200,London,230,tableau/azure/dbt,Active
+689,Data Engineering,L2,,,New York,805,,ACTIVE
+690,Data Engineering,L1,21/05/2022,66200,Remote,1573,"nlp,aws,r,python,powerbi",active
+691,Customer Support,L3,2014/07/29,44300,Remote,1133,powerbi/statistics/pytorch/tableau,On Leave
+692,Data Engineering,L1,2012-05-27,71000,Berlin,856,tensorflow | airflow | tableau | statistics,Active
+693,Data Science,L5,2026-03-01,"66,100",Remote,330,,Active
+694,Marketing ,L3,2017-03-20,35800,Dubai,477,,Active
+695,Data Eng,L4,,52900,Algiers,1764,r;python,Left
+696,Data Eng,L1,2022-12-16,"49,400",London,1687,nlp,active
+697,DATA ENGINEERING,L2,12-27-2018,53000,New York,595,statistics/azure/python,Active
+698,Data Science,L4,07/03/2020,,London,1157,airflow;tensorflow,Active
+699,Data Science,L3,2021/05/22,99200,Algiers,1385,airflow,Left
+700,Data Engineering,L3,,"118,900",Algiers,740,airflow,Active
+701,Data Engineering,L2,15 May 2020,99100,Paris,447,gcp/statistics/tensorflow,Active
+702,Product,L4,2021-09-07,"124,600",Berlin,602,spark,Active
+703,Consulting,L3,20 Jan 2021,81700,Dubai,843,airflow;pytorch,Active
+704,Finance,L2,2025-04-16,148200,London,649,airflow | tensorflow,Active
+705,Finance,Manager,08/10/2017,49400,Dubai,899,tensorflow | dbt | spark | statistics,Active
+706,HR,L4,2019-06-14,78700,London,277,azure/airflow/dbt/gcp,Active
+707,Engineering,L1,25 Jan 2023,"53,600",Paris,552,,Active
+708,Consulting,L1,2022-11-26,132800,Algiers,322,"python,pytorch",active
+709,Data Science,L4,11 Sep 2026,"95,600",London,628,"nlp,statistics,azure,gcp,aws",Left
+710,Data Science,L3,2014-12-04,129900,Algiers,505,,active
+711,data science,Manager,29/07/2025,"46,100",Paris,784,statistics | gcp,Active
+712,Product,L4,2018-12-23,"63,500",Paris,1799,nlp/pytorch/sql/gcp/tensorflow,Active
+713,Sales,L2,2015-03-04,"39,600",Remote,1506,pytorch,Active
+714,Data Science,L1,,93400,London,1113,airflow;azure,Active
+715,Data Science,L3,03-10-2017,68100,Algiers,901,python/pytorch/tensorflow,Active
+716,Engineering,L3,2026-08-23,109300,Paris,600,nlp,Active
+717,Consulting,Director,13/08/2013,"81,900",Berlin,160,,On Leave
+718,Data Science,L4,24 Mar 2015,34500,New York,1115,"azure, powerbi, r, airflow, dbt",Active
+719,Engineering,Manager,21/12/2025,41600,Berlin,391,pytorch,Active
+720,Support,L4,2013-03-02,83500,Algiers,70,"nlp, aws, dbt, gcp",Terminated
+721,Consulting,L4,10 Jan 2018,97400,New York,1775,,Active
+722,Consulting,L3,2018-01-12,,New York,377,,Active
+723,support,L3,08/05/2019,78200,Paris,162,tensorflow;spark;sql;pytorch;airflow,Active
+724,Data Engineering,L3,2023-04-06,53800,Paris,1069,,Active
+725,Marketing,Manager,23/09/2019,"51,800",Algiers,1166,,Active
+726,HR,L2,2014-01-16,62200,Berlin,493,"spark,statistics,aws,python",Active
+727,Support,Manager,2015-07-26,-1,London,381,tableau;dbt;python,active
+728,Support,L3,,NA,Paris,252,NULL,Active
+729,Marketing,L2,2015/07/11,36500,Remote,778,python | statistics | pytorch | azure,Active
+730,Data Science,L2,20190430,84600,London,731,,ACTIVE
+731,Data Science,L2,07-18-2017,70200,Berlin,643,tableau;dbt;python;gcp;pytorch,Active
+732,HR,L3,2018-06-22,55500,Paris,1664,,Active
+733,Data Science,L1,28/12/2022,71500,New York,1759,"azure, gcp, r",Left
+734,Customer Support,L1,2015-08-03,70300,Paris,1574,,On Leave
+735,Consulting,L2,2022-05-03,82300,Berlin,993,,Active
+736,Data Engineering,L2,2026-09-18,73200,Dubai,1733,"spark,azure",On Leave
+737,Data Engineering,Director,2013-04-21,86300,New York,450,"powerbi, tensorflow, statistics",On Leave
+738,HR,L3,2021-11-02,79300,Dubai,1335,"tableau,pytorch,gcp,r,aws",Active
+739,data science,L2,2023-03-14,112200,Paris,,dbt | nlp,Left
+740,Data Science,VP,06-17-2012,152300,Remote,1108,airflow/python/pytorch/powerbi,active
+741,Consulting,L2,TBD,80300,Paris,129,statistics;gcp;tableau;r;pytorch,left
+742,Data Sci.,Director,2017-01-23,63000,Algiers,260,statistics | spark | pytorch | r | airflow,Active
+743,support,Director,2019-07-15,45500,New York,1668,spark,Active
+744,Marketing,L4,2019-08-04,"104,700",London,484,sql,Active
+745,Finance,L3,11-23-2014,56300,Dubai,620,airflow | nlp | dbt | spark | pytorch,ACTIVE
+746,Sales,L5,2014-12-12,"206,700",Berlin,1235,unknown,Active
+747,Consulting ,L2,21/10/2025,245700,Berlin,1591,,Active
+748,Marketing,L2,2022-08-08,74200,Dubai,714,spark/airflow/dbt/pytorch,Left
+749, Product,L2,06-25-2019,41500,Paris,1457,powerbi | sql | dbt,Active
+750,Product,L2,19/11/2016,105000,Remote,1106,"tableau, spark, sql",Active
+751,Data Engineering,L1,2018-12-04,187100,London,337,r/tableau/powerbi,Active
+752,Data Sci.,Manager,N/A,47800,Berlin,1008,"dbt, gcp, aws, spark, tensorflow",active
+753,Data Science,L1,2016-07-13,172700,London,1733,tensorflow/aws/airflow/tableau/statistics,On Leave
+754,Data Engineering,L2,2016-11-14,38600,Berlin,1772,nlp/sql/spark/aws,Active
+755,Data Science,L2,15/08/2018,45200,Algiers,1786,,active
+756,Engineering,L2,2014-10-11,"91,500",Remote,132,statistics;aws;dbt;gcp;nlp,Active
+757,DS,Manager,20130819,121400,London,1450,aws,Active
+758,Data Engineering,L5,2025-03-02,78700,Paris,855,spark | dbt | airflow | python | sql,active
+759,Engineering,L4,2022/02/02,96700,Remote,813,pytorch | nlp,active
+760,Marketing,L4,12-17-2016,125700,Berlin,NA,,Active
+761,Data Eng,L5,01/06/2020,131700,Paris,1211,tensorflow,Active
+762,data engineering,L2,2019-04-26,63000,Algiers,907,"dbt, python, pytorch, r, statistics",Left
+763,Product,L3,2013-06-20,57200,London,146,tensorflow/spark/pytorch/r/gcp,Active
+764,Marketing,L2,2023/02/17,123200,New York,708,azure | sql | aws | statistics,active
+765,Support,L2,05/07/2013,96900,Algiers,1659,python;aws;r,Active
+766,Consulting,Director,,102300,Paris,244,"nlp,powerbi",Active
+767,support,L4,2016-04-27,62000,New York,400,"python, azure, spark, nlp",Active
+768,HR,L3,09/06/2018,104300,Dubai,199,n/a,Active
+769,Data Science,L1,,52200,Algiers,1291,spark,Active
+770,CONSULTING,L4,06-02-2018,89200,Remote,1459,"python,pytorch,r,sql",Active
+771,Product,Director,2015-04-14,"84,500",New York,1443,statistics | tableau | azure,Active
+772,Support,Manager,24 Mar 2013,84800,Algiers,NULL,nan,Active
+773,Data Sci.,L4,2013-12-08,110500,Remote,1746,"powerbi, sql, nlp, tensorflow",Active
+774, Finance,L3,2022-09-22,"53,700",Berlin,1606,"nlp,dbt,statistics,aws",Left
+775,Support,L1,2013-06-02,106000,Dubai,1483,r;gcp;dbt;airflow;sql,Left
+776,Data Engineering,L1,,"81,500",London,1554,,Active
+777,Data Eng,L2,1970-01-01,58900,Paris,-1,gcp | tableau | nlp | azure,Active
+778,Data Engineering ,L3,2022/04/06,47600,Berlin,66,r | powerbi,Left
+779,Marketing,Manager,2021-04-14,172000,New York,1270,statistics;gcp;azure,Active
+780,data science,Manager,09-17-2014,"78,600",London,1641,,Active
+781,Product,L2,2022-01-02,70100,London,1038,sql/airflow,Active
+782,Consulting,L2,2021-09-16,"51,200",London,1639,r;gcp;dbt;sql;airflow,Active
+783,Engineering,L2,03 Mar 2016,"124,900",Paris,76,pytorch/azure/tensorflow,Left
+784,Marketing,L3,2024-05-31,121100,London,1078,sql/python/r/tableau/airflow,ACTIVE
+785,Marketing,L5,2018-07-01,"112,100",Dubai,1751,,Active
+786,Product,L5,03/07/2012,"78,900",Dubai,1012,tableau | tensorflow,Active
+787,Consulting,Manager,04-08-2021,"109,200",Paris,809,,Active
+788,Data Engineering,L3,2018-08-23,58100,New York,517,pytorch;gcp;dbt,active
+789,Data Engineering,L4,23/04/2017,"88,200",Paris,1435,pytorch;sql;aws,ACTIVE
+790,Customer Support,Director,20180825,79100,New York,1703,,Terminated
+791,Data Engineering,L4,2026-06-07,89900,Paris,680,,active
+792,Consulting,L1,21 Sep 2017,-999,Berlin,893,unknown,Active
+793,Data Science,L2,20/03/2022,"170,700",Dubai,821,statistics;powerbi,Active
+794,HR,L1,2024-07-16,154400,New York,1140,azure | gcp | python | nlp,Active
+795,Data Science,L1,2020-07-12,51000,Dubai,833,,Active
+796,Data Engineering,L3,2019-05-06,"101,800",Algiers,1311,tensorflow/powerbi,Active
+797,Sales,L4,28 Apr 2015,44600,Berlin,1783,dbt | powerbi | statistics | python | tableau,Active
+798,Consulting ,L1,2019-04-04,83600,Dubai,553,pytorch | gcp | python,Active
+799,Engineering,L2,2013-10-25,"33,600",Remote,381,"python,gcp,statistics,nlp,airflow",Active
+800,Support,L2,2016-04-20,71900,Paris,1000,nlp | aws | python | airflow,On Leave
+801,HR,Manager,12 Jan 2015,66500,Algiers,904,,Active
+802,Data Eng,L1,2013-02-20,128400,Remote,766,,Active
+803,Data Science,L1,2014-04-07,"157,500",London,279,"statistics,tensorflow,sql,nlp,airflow",Active
+804,Finance,L3,,159000,New York,205,tensorflow/dbt,active
+805,Data Science,L3,2024-08-27,128500,Dubai,890,statistics,Active
+806,Product,L1,09 May 2025,83500,Berlin,1302,aws,Terminated
+807,Engineering,L4,2012-05-14,94400,Remote,983,spark,Active
+808,Data Engineering ,L2,2026-05-16,94200,Dubai,1401,"tableau,aws",Active
+809,Finance,L3,2017-01-19,50400,Paris,,spark;tensorflow;dbt;aws;sql,Active
+810,Consulting,L4,2017/12/16,127800,Remote,1703,nlp;dbt;tensorflow,Active
+811,Data Engineering,L1,08-29-2014,106500,Berlin,1257,gcp/pytorch/powerbi,Active
+812,Consulting,L1,2025-12-16,108500,Remote,1198,pytorch | airflow | python,Active
+813,Support,L3,23 Sep 2026,"32,400",Paris,1491,"pytorch,spark,dbt,statistics",Active
+814,Marketing,L1,11 May 2022,96900,London,1699,aws;azure;gcp;tensorflow,Active
+815,Data Engineering,L1,2013-02-09,"120,800",Paris,1469,"r, statistics, gcp, nlp, powerbi",Active
+816,Support,L2,2018-03-23,80300,Algiers,867,tensorflow,Active
+817, Data Engineering,L2,2016-02-09,,Algiers,1313,n/a,ACTIVE
+818,Data Engineering,Manager,2025-07-19,-1,Dubai,759,azure,ACTIVE
+819,Support,L3,10 Aug 2021,45500,Remote,254,"sql,pytorch",Active
+820,Finance,Manager,04-14-2026,86000,Remote,1773,,Terminated
+821,Support,L3,22 Apr 2024,73600,Algiers,1119,python/dbt,active
+822,Engineering,L3,16 Nov 2019,73200,Berlin,1419,"statistics,sql,aws",Active
+823,Data Science,L2,02 Mar 2016,149000,Algiers,1258,azure | airflow | tableau,Active
+824,Consulting,L1,01 Jul 2023,"48,900",Dubai,612,-,Active
+825,Data Engineering,L1,N/A,"70,400",Paris,1367,gcp/nlp/tensorflow/pytorch,Terminated
+826,Product,L1,15/06/2023,159200,London,589,airflow | tableau | spark | gcp,Active
+827,DS,L4,01 Oct 2025,71300,Algiers,1277,tableau/nlp/sql,Active
+828,Data Science,L2,23 Dec 2020,83000,Berlin,1475,"r, gcp, sql",active
+829,HR,L1,2021-11-02,"75,400",Paris,1132,,Active
+830,Data Engineering,L4,27/03/2018,"107,200",Remote,-1,spark;powerbi;nlp;r,active
+831,Support,L2,04-04-2019,"35,500",Algiers,1310,tensorflow | r | azure | airflow | python,Active
+832,Marketing,Manager,2013-12-24,74500,Paris,129,,Active
+833,Consulting,L5,2014-10-29,82600,Berlin,1535,aws,Active
+834, Consulting,L2,2026-09-19,54200,Remote,902,airflow/aws/tableau/pytorch,Active
+835,Marketing,L2,2014-08-19,92700,Paris,1025,spark/statistics,Left
+836,Finance,VP,2013-01-21,110700,Algiers,365,"powerbi, statistics",Active
+837,Data Science,L5,2023-10-12,96800,Algiers,262,"azure, powerbi, nlp, airflow, tensorflow",Active
+838,Product,Manager,12-27-2013,"164,700",Berlin,655,tensorflow | dbt,Active
+839,Consulting,L1,22/10/2018,68000,New York,1469,"nlp,gcp",Active
+840,HR ,L3,2017-07-11,98700,Berlin,26,,Active
+841,Sales,L2,2018-02-21,"97,800",New York,1190,"aws,azure,r,powerbi",Active
+842,Data Engineering,L2,2017-11-16,"73,600",Berlin,1783,sql,On Leave
+843,Product,L1,2012-07-13,127200,London,1236,python | spark,Active
+844,Data Science,L4,12-10-2015,90700,London,531,azure;statistics;python,ACTIVE
+845,Engineering,L3,16/06/2021,50000,Paris,530,,Active
+846,Product,L5,2013-02-24,"109,100",Remote,601,,Terminated
+847,Marketing,L1,2015-12-01,66200,New York,270,"spark,airflow,azure,sql,nlp",Active
+848,Data Science,VP,,71000,Paris,1077,,active
+849, Consulting,L2,20210827,73200,Dubai,1406,,Active
+850,Data Science,Director,07-27-2019,"108,500",Berlin,930,nlp,active
+851,Consulting,L4,2020-01-20,124400,Paris,89,tableau | dbt,ACTIVE
+852,DE,L1,2026-04-21,75800,Remote,1558,r;azure;aws;tensorflow,Active
+853,Sales,L5,2012-09-22,74100,Paris,725,airflow;nlp;pytorch;powerbi;statistics,ACTIVE
+854,Consulting,L3,2024-12-12,"35,600",Berlin,919,powerbi;airflow;nlp;sql;spark,Left
+855,Marketing,L1,19/01/2019,"60,800",Remote,916,"sql, powerbi, airflow, r, tensorflow",Active
+856,DE,L1,2019-04-15,55300,Algiers,1142,,Active
+857,Consulting,Director,20150518,91500,Remote,32,nlp | tensorflow | aws | spark,active
+858,Support,VP,09-22-2017,77400,New York,439,tensorflow,ACTIVE
+859,Data Engineering,L3,,56200,Remote,1075,n/a,Active
+860,Support,L1,2015/10/05,85900,Algiers,700,,ACTIVE
+861,support,L2,2017-02-27,78700,Algiers,216,aws;azure;nlp;python;spark,ACTIVE
+862,Customer Support,L2,24/08/2026,29300,Remote,1654,"gcp, powerbi, statistics, dbt",Left
+863,Support,L3,15 Jan 2024,"125,900",Berlin,435,"spark, r, azure, aws",active
+864,Product,L2,2020-12-03,"121,100",Paris,400,azure | sql | powerbi | pytorch,Active
+865,Marketing,L2,2016-04-26,73500,New York,1789,NULL,ACTIVE
+866,data science,L5,2024-05-25,93100,London,414,,On Leave
+867,Consulting,Director,2024-08-27,"71,000",Remote,1009,"azure,r,tableau,tensorflow",Active
+868,Product,L1,10/07/2026,42500,Algiers,931,python | nlp | tensorflow | r | tableau,Active
+869,Data Science,L2,2021-11-08,192000,Remote,1743,-,Left
+870,Consulting,L3,2015-04-21,109100,Algiers,1718,azure/spark/nlp/powerbi/pytorch,Active
+871,Support,L2,22/07/2017,117700,Dubai,-1,"nlp, dbt, spark, airflow",Active
+872,Data Science,L2,22 Aug 2025,"72,100",Remote,81,powerbi | airflow | aws | statistics,Active
+873,Consulting,L1,2013-07-10,"126,800",Paris,1447,spark | aws | python | pytorch | sql,Active
+874,HR,L1,19 Sep 2023,46700,Remote,1154,"tensorflow, spark, statistics, dbt, airflow",Active
+875,Data Science,L5,1970-01-01,73300,New York,69,sql;gcp;airflow;statistics;dbt,Active
+876,Data Science,L2,2018-09-15,108700,Paris,255,spark,Active
+877,Product,L4,13/05/2014,62900,Berlin,525,,Left
+878,Product,L1,2025-12-29,116300,Paris,1526,"spark,aws,python,tableau",Active
+879,Sales,L4,01-31-2015,91300,London,510,pytorch,Active
+880,Consulting,L4,2020/09/12,87900,London,1597,spark;aws;pytorch;python;azure,Active
+881,DS,L5,2020-02-14,"60,600",Algiers,126,nlp | gcp | azure | pytorch | spark,Active
+882,Product,L2,21 Oct 2017,"95,000",New York,921,nlp | pytorch | powerbi,active
+883,DE,L3,2014-02-23,175100,Berlin,1714,"statistics,pytorch,gcp,azure",Terminated
+884,Engineering,Manager,11 May 2014,"86,700",Berlin,1170,r;pytorch,Active
+885,HR,L2,2021-05-27,"101,000",Paris,909,"powerbi, pytorch, tableau, spark, r",Left
+886,Data Science,L1,2022-09-26,107100,New York,700,,Left
+887,Customer Support,L2,N/A,51100,Paris,,,Active
+888,Engineering,Director,01/06/2023,"76,600",Algiers,458,gcp;spark;nlp;pytorch;sql,Active
+889,Product,L1,2022-02-01,75700,Dubai,937,"pytorch,tensorflow",ACTIVE
+890,Sales,L1,01-19-2015,34500,Paris,102,python | azure | dbt | tableau | tensorflow,Active
+891,Data Science,VP,2017-08-31,110800,Paris,448,"r,tableau",Active
+892,support,L2,20170626,55700,Remote,1316,powerbi;spark,Active
+893,Customer Support,L1,2020-03-06,106100,Algiers,1664,airflow,Left
+894,Sales,L3,2012-10-23,59700,Paris,767,"tableau,r",Active
+895,DE,L1,2026-01-12,182900,New York,1205,,Active
+896,Engineering,L2,20/03/2020,72300,Paris,818,powerbi,On Leave
+897,Consulting,L1,2022-02-12,"174,300",Algiers,223,,active
+898,Data Engineering,L3,2020-11-06,75400,Paris,1730,"sql,powerbi",Active
+899,Data Engineering,L3,11-24-2017,"79,100",Remote,832,powerbi,Left
+900,Data Engineering,L1,2024-07-05,151200,London,204,"airflow,pytorch",On Leave
+901,Consulting,L3,09 Oct 2016,56000,London,3,python | powerbi | tensorflow | sql,Active
+902,DE,Director,2012-05-20,82500,Dubai,367,r | python | pytorch,Active
+903,Consulting,L2,09 Apr 2020,"100,300",Remote,1215,"aws,pytorch,gcp",Active
+904,Data Science,Director,10-06-2013,95000,Dubai,592,"gcp, sql, r, spark, aws",Terminated
+905,Data Engineering,Director,09 Feb 2024,"82,200",New York,943,dbt;airflow;python;azure,Left
+906,Data Science,L2,2012-06-19,77800,New York,297,airflow/python,Active
+907,Data Engineering,L3,01 Feb 2015,"113,400",Berlin,1628,r;spark,Active
+908,Consulting,Manager,05/12/2025,86700,Dubai,1751,tableau,ACTIVE
+909,Consulting,L4,,119000,Berlin,1706,aws/sql,Active
+910,Support,L4,2019-07-25,94500,Paris,1121,powerbi | azure | statistics | python | gcp,ACTIVE
+911,Consulting,L2,20 Nov 2024,104800,Algiers,177,python;statistics,Active
+912, Support,Manager,18/08/2015,"127,200",Remote,215,statistics,Active
+913,Data Science,L2,,71400,Berlin,162,tableau | nlp | airflow,active
+914,Consulting,L3,2012-04-12,"125,800",Remote,893,sql,Terminated
+915,Data Science,Manager,2023-11-01,75900,Remote,1619,spark | aws | gcp,Active
+916,Consulting,L2,2013/06/03,46200,New York,1435,gcp | azure | powerbi,Left
+917,Sales,L3,2026-06-03,"70,900",Paris,922,,Active
+918,HR,L4,08-15-2022,60500,London,1350,tensorflow,Left
+919,Sales,Manager,2016-08-16,93900,Remote,846,"statistics,python,tensorflow,nlp",Active
+920,Consulting,L2,??,72100,Paris,,"pytorch,tensorflow",Active
+921,Data Engineering,L3,2022-10-31,85100,New York,1028,,Active
+922,Marketing,L1,2017-06-19,-1,Dubai,1088,"pytorch, azure, nlp",ACTIVE
+923,Data Science,L1,29 Nov 2015,146400,Algiers,840,powerbi | pytorch,Active
+924,Data Science,L1,2013-12-13,90900,Algiers,1337,"r,sql,airflow,pytorch,tensorflow",Active
+925,Data Science,L3,2019-02-05,124800,Dubai,,azure/sql/tensorflow/spark/dbt,Active
+926,Marketing,L3,18 Apr 2024,"75,300",Dubai,490,sql/r/nlp/dbt,Left
+927,Engineering,L1,2015-02-17,43200,New York,1709,"pytorch, azure, sql, gcp, statistics",Active
+928,data engineering,L1,2015-04-15,"50,400",Remote,887,"python,r,tensorflow",Active
+929,Data Science,L2,28/03/2016,74700,Paris,1091,aws/tensorflow/r/pytorch,Active
+930,Finance,Manager,2014-05-31,"111,100",Remote,955,tableau;nlp;powerbi;tensorflow;pytorch,Active
+931,Data Engineering,L1,,74800,New York,578,nan,Active
+932,Data Science,L3,17 Oct 2023,129900,Algiers,146,"gcp,spark",Active
+933,Consulting,L5,2022/07/01,168200,Paris,385,gcp;nlp;aws;dbt,Active
+934,Consulting,Manager,27 Mar 2024,56700,London,1724,,Active
+935,Data Engineering,L4,2020/08/02,"189,100",Algiers,1740,sql;powerbi,Active
+936,support,L2,2024-01-18,42000,New York,293,airflow;sql,Active
+937,Customer Support,L1,23/07/2018,169300,London,1043,"aws,powerbi,azure,nlp,spark",Active
+938,Sales,L1,20241227,79700,London,464,"statistics,nlp,spark,airflow,python",active
+939,Data Science,L5,14/05/2020,73600,Dubai,1021,python,Left
+940,Data Science,L2,,"80,600",Dubai,1180,,Left
+941,Engineering,L2,2014/07/03,NA,Remote,60,python,Active
+942,Data Science,L1,2019-08-14,"147,400",Remote,1711,aws/sql/azure/r/dbt,active
+943,Consulting,L2,2023-12-28,,New York,1654,"sql, azure, python, spark",Active
+944,DS,L2,2014-03-02,64500,Berlin,,"pytorch,azure,sql",ACTIVE
+945,Data Engineering,L2,2023/02/21,46600,Algiers,846,spark/gcp/sql/powerbi,Active
+946,Consulting,L1,0000-00-00,60300,Remote,1293,tensorflow/airflow/r,Active
+947,Data Eng,L3,07/09/2014,"61,100",Dubai,1800,"statistics, pytorch, r, spark",ACTIVE
+948,Support,L1,2020-03-04,59500,Berlin,345,"pytorch, spark, gcp",left
+949,Data Engineering,L3,2025-01-23,NA,Remote,303,,ACTIVE
+950,HR,L4,2016-07-20,51700,Remote,,tableau;spark;powerbi,Active
+951,Sales,L3,2017-10-23,,Paris,588,dbt;tensorflow;r;airflow,Left
+952,Data Engineering,L1,,76000,Dubai,327,,active
+953,Product,L3,2018-11-02,93900,London,379,r/gcp/tensorflow/dbt/powerbi,Active
+954,Engineering,L2,11-25-2016,"114,100",London,1239,"powerbi, pytorch, python, gcp, dbt",Active
+955,data science,L2,01 Nov 2019,181700,London,683,,ACTIVE
+956,Support,L1,25 Dec 2015,116300,Berlin,553,gcp | tensorflow | pytorch,ACTIVE
+957,support,VP,2023-09-11,73200,Algiers,1758,"gcp, r, sql, tableau",Active
+958,Customer Support,L2,2022-01-25,52600,Remote,1760,pytorch;powerbi;python;dbt;spark,Active
+959,DS,L3,2014-06-02,"92,500",London,747,sql | spark | nlp,Active
+960,Data Science ,L1,2024-07-19,123600,London,416,"airflow,azure,nlp,statistics,sql",ACTIVE
+961,Data Engineering,L4,2019-10-20,85500,Algiers,1489,"r,tensorflow,spark,azure,statistics",Left
+962,Data Science,L2,2025-10-23,83000,Berlin,1352,gcp;nlp;azure;sql;python,Active
+963,Data Engineering,L4,01-20-2022,"88,000",Algiers,1360,unknown,Active
+964,Product,L1,2025-10-30,"38,300",Remote,389,pytorch | azure | tableau | sql,Active
+965,Data Engineering,L2,21/11/2020,"85,700",Remote,537,"r, tensorflow",Active
+966,Consulting,L4,2023-12-06,108300,Berlin,145,azure,Left
+967,Data Engineering,L2,2018-11-03,"79,400",Berlin,1044,nlp | python | spark,Left
+968,Consulting,L1,2014-06-26,126700,Berlin,82,nlp | r,Active
+969,HR,L5,2014-08-13,128400,Remote,1534,python,Active
+970,Product,Director,2020-10-10,66100,Remote,-999,r,Left
+971,Consulting,L2,14/02/2014,96400,Paris,1101,,Active
+972,Consulting,L3,2018-07-30,82200,London,293,"r,sql,statistics,python",Left
+973,Data Science,L2,2018-10-31,35900,Algiers,477,tableau | gcp | pytorch,Active
+974,Marketing,L3,2013-03-10,75000,Dubai,487,python | spark | pytorch | tensorflow,ACTIVE
+975,Data Engineering,L4,2024-06-27,53500,Dubai,1554,spark/python,Active
+976,Data Engineering,L3,02-10-2013,85300,Dubai,1763,"powerbi,r",Active
+977,Consulting,L2,22/08/2016,106200,Paris,1002,"powerbi,r,spark,aws,dbt",Left
+978,Data Science,L1,20/08/2024,74100,Remote,188,,Active
+979,DE ,L3,21/07/2012,56400,Paris,1765,,Active
+980,Engineering,L4,2013-05-02,88800,Algiers,-1,"dbt, tensorflow, spark, sql, aws",Active
+981,Data Science,L3,2024-06-11,"214,800",Berlin,,nlp,Active
+982,Data Engineering,L1,01/01/2016,33900,New York,410,"gcp,sql,nlp,azure",On Leave
+983,Data Science,L2,06-07-2025,88700,Berlin,808,powerbi,active
+984,data engineering,L4,22 Mar 2014,65000,New York,67,,active
+985,Marketing,L1,06-01-2014,"68,200",Remote,785,statistics,Active
+986,SUPPORT,Manager,25/06/2020,77500,London,1215,airflow/sql/gcp,Active
+987,Engineering,L3,23 Jan 2026,70400,Dubai,1585,gcp,Active
+988,Product,L5,03-18-2023,102800,Remote,1712,"pytorch,tensorflow,python,airflow,tableau",Active
+989,Sales,L2,31/02/2023,"73,400",Berlin,1766,"python, nlp",ACTIVE
+990,Sales,L2,2015-11-29,34000,New York,1744,tensorflow,ACTIVE
+991,Consulting,Director,2013-01-07,"134,800",Berlin,739,,Active
+992,Support,L3,14/07/2023,127000,Paris,471,airflow/tensorflow/aws/tableau/r,Active
+993,Customer Support,L1,2013-09-25,"63,400",Paris,294,powerbi/nlp,Active
+994,Sales,Director,2018-07-02,"82,400",Dubai,296,tableau,Active
+995,Consulting ,L2,04-05-2017,"131,500",New York,72,"gcp,aws",Active
+996,Support,L4,2024-10-12,122200,Algiers,1277,,Active
+997,DS,L1,2015-08-01,139100,Paris,581,,Left
+998,Sales,Manager,2021-08-13,"93,900",Paris,915,"r, gcp",Terminated
+999,Consulting,Director,2018-09-13,110000,Dubai,616,,Active
+1000,Consulting,L2,10/07/2015,142000,Remote,970,"sql, azure, aws",Active
+1001,Consulting,L1,2023-09-21,70500,London,767,tensorflow | statistics | airflow | tableau,Active
+1002,Finance,L3,2022-11-13,96400,Algiers,1055,,active
+1003,Finance,L1,08/10/2018,34200,Dubai,262,"python, sql, airflow",Active
+1004,Data Engineering,L2,20150113,43000,New York,1628,dbt,Active
+1005,Data Engineering,L3,2021-07-12,98700,Berlin,887,,Active
+1006, DS,L1,2026-04-03,"104,900",Paris,1254,,ACTIVE
+1007,Data Science,Director,2015-12-04,69200,Remote,1699,r;tableau;pytorch;python,Active
+1008,Data Engineering,L4,2022-01-18,63400,Algiers,161,r,Active
+1009,Finance,L2,29/08/2024,"70,100",Algiers,419,,Active
+1010,HR,L2,2018-09-12,"87,300",Remote,976,powerbi | pytorch,Active
+1011,Data Engineering,Manager,2013-03-06,32000,Dubai,1233,"python,r,dbt",Active
+1012,Product,L3,31/02/2023,"97,400",Dubai,854,r,Active
+1013,Consulting,VP,2013-07-27,81900,Paris,69,nlp;gcp,Active
+1014,HR,L1,2023-04-02,"89,200",Algiers,1246,"powerbi, tableau, r",ACTIVE
+1015,Consulting,L2,TBD,"76,900",London,0,"python,gcp,sql,nlp",Active
+1016,Customer Support,L3,2022-10-03,"46,500",Algiers,29,azure | pytorch | gcp | airflow,Active
+1017,Data Engineering,L1,2022-05-27,52100,New York,1688,"spark, airflow, aws",Active
+1018,Data Science,L2,2014-12-18,148700,Algiers,1601,statistics;nlp,Active
+1019,Data Engineering,L3,2013/06/09,62500,Dubai,509,powerbi | nlp | pytorch | dbt | sql,Left
+1020,support,L2,2013/11/20,"111,700",Dubai,1100,"r, python",Active
+1021,Engineering,L1,2014-12-14,52400,New York,1470,,Active
+1022,Sales,L2,07/10/2024,80300,London,808,airflow/nlp,Left
+1023,Finance,L1,2013-04-15,"67,800",Algiers,149,"azure,tableau,nlp,powerbi",Active
+1024,Data Science,L1,2022-01-11,"72,000",Remote,728,,active
+1025,Finance,L1,20170826,70500,Remote,645,,Active
+1026,Product,Director,2024-01-20,144000,Remote,1465,,active
+1027,Consulting,L1,2020-10-30,174700,Berlin,13,tensorflow,Active
+1028,Consulting,L1,2023-04-18,"88,900",Remote,1710,spark | r | aws,Active
+1029,Data Science,Director,2024/03/12,68500,London,640,aws/azure/sql/r,Active
+1030,Data Science,L4,27 Apr 2025,47500,London,694,"pytorch,tensorflow,dbt",Active
+1031,data science,L2,27/10/2023,"46,200",Dubai,558,powerbi/tensorflow/airflow/dbt/tableau,Active
+1032,Finance,Manager,15 Jul 2017,144300,Remote,41,pytorch;spark;gcp;powerbi;tableau,Left
+1033,HR,Manager,07-24-2025,44900,Remote,NULL,"spark,r",active
+1034,Data Science,L4,,67800,New York,1335,pytorch;r;aws,Active
+1035,Engineering,L3,29/06/2015,86000,Dubai,531,sql | python | r,Active
+1036,Product,L3,24/12/2023,"28,500",Dubai,224,python;gcp;dbt;aws;tensorflow,ACTIVE
+1037,Sales,Director,20130721,49000,Remote,,pytorch/airflow/powerbi/dbt/sql,ACTIVE
+1038,Marketing,L3,2026-03-08,47300,Dubai,1246,r | dbt | sql | spark | nlp,Active
+1039,Engineering,L5,2019-02-14,61900,New York,525,"powerbi,r,airflow,pytorch",On Leave
+1040,Data Engineering,L1,2024/07/05,"89,600",New York,1206,,Active
+1041,Marketing,L4,,121900,Remote,402,powerbi | tableau | gcp | tensorflow,On Leave
+1042,Consulting,VP,2014-01-24,62000,London,1143,"sql,tableau,dbt",active
+1043,DS,L1,08/09/2013,67200,Remote,891,statistics;dbt,Active
+1044,Data Science,L2,11 Jan 2025,77000,Paris,343,,Left
+1045,Support,L5,2020-11-25,58600,Paris,1182,r | tensorflow | powerbi | pytorch | airflow,Left
+1046,Marketing,L4,2014-02-01,95500,Remote,327,"airflow, tensorflow, powerbi",Active
+1047,Consulting,L4,2017-05-11,96700,Algiers,1600,,Active
+1048,Sales,VP,2020-06-08,"27,200",Berlin,184,"gcp, r, nlp",Active
+1049,Data Engineering,L1,2018-09-23,104400,Berlin,1465,,Active
+1050, Product,L4,2013-02-03,85000,London,518,powerbi | dbt,Left
+1051,Data Sci.,L3,07-10-2019,89600,London,945,python/nlp/r/sql/tensorflow,Active
+1052,Sales,L2,2014-07-26,129600,Berlin,1536,dbt,Active
+1053,Sales,L2,2016-07-30,"39,600",London,1761,dbt,ACTIVE
+1054,Data Science,L4,02/11/2021,48900,London,900,r;python,ACTIVE
+1055,Engineering,L4,2022-02-07,78600,Remote,534,aws,Active
+1056,Marketing,L3,0000-00-00,31900,Remote,1342,,Active
+1057,Consulting,L3,2019-07-09,"74,300",London,1800,pytorch/spark/dbt,Active
+1058,Support,L4,10 Oct 2015,113400,Paris,,python | nlp | pytorch | aws,Active
+1059,Product,L2,2018-07-05,94700,Remote,694,python;spark;nlp;pytorch;dbt,Active
+1060,Data Science,L2,,83400,New York,1494,dbt,Active
+1061,Data Science,L3,2018-01-15,73600,Dubai,473,,Active
+1062,support,L3,,68100,Remote,1016,spark;python;tableau;aws;tensorflow,Active
+1063,Sales,L5,2012-05-07,66600,Berlin,690,tableau/spark,Active
+1064,support,L2,04-06-2019,88600,Algiers,917,tableau/gcp,Left
+1065,Sales,L4,2023-05-17,43500,Paris,1055,azure,ACTIVE
+1066,Support,Manager,2021-07-26,"145,100",Algiers,929,gcp;spark,Active
+1067,Data Science,L2,2026-04-03,"60,200",New York,854,r | tableau | pytorch,Active
+1068,DS,L3,30 Jul 2023,101000,Berlin,689,,Active
+1069,Data Engineering,Manager,2013-12-06,,Berlin,91,,active
+1070,Consulting,L2,22/11/2012,50900,Remote,1408,tableau,ACTIVE
+1071,Finance,L4,2016-04-08,135500,Berlin,641,sql/tableau/python/tensorflow,On Leave
+1072,product,L3,2023-12-29,124600,Remote,132,"python,gcp",Active
+1073,Consulting,L2,28/06/2024,"43,100",New York,886,,Active
+1074,Sales,Manager,2022-09-12,78500,Dubai,1479,,Active
+1075,data engineering,L1,2022-06-14,87800,Berlin,1194,"statistics, dbt, airflow, gcp, spark",ACTIVE
+1076,Consulting,L1,,35300,London,1072,"statistics, airflow, sql, tableau",ACTIVE
+1077,Engineering,L2,2016-08-09,"34,600",Paris,1716,"tensorflow,spark",left
+1078,data engineering,Manager,14/01/2022,57900,Dubai,1211,,On Leave
+1079,HR,L2,2021-07-31,47800,Dubai,1721,python/statistics/spark/tensorflow/sql,Active
+1080,Data Science,L4,19/03/2013,53200,Algiers,1611,"gcp, statistics, r",On Leave
+1081,data engineering,L2,12/07/2025,47800,Dubai,926,dbt/pytorch/airflow/tensorflow/spark,Active
+1082,Customer Support,L3,03-29-2015,77000,Dubai,128,r;pytorch;powerbi;airflow;tensorflow,Active
+1083,HR,L3,03-29-2016,56600,Algiers,1025,sql | nlp | airflow,On Leave
+1084,Sales ,L2,2022-01-09,126200,Dubai,1705,spark;gcp;tableau;airflow;nlp,On Leave
+1085,Product,L2,2015-08-06,86900,Paris,1257,python;gcp,Active
+1086,Product,L2,2023-12-23,"111,000",London,400,"nlp,dbt,statistics,aws,pytorch",Active
+1087,Sales,L1,07/12/2018,"41,100",Paris,1504,,active
+1088,Data Engineering,L2,2013-05-28,62900,Dubai,1511,,active
+1089,Data Engineering,L3,2022-03-13,85300,Remote,1342,"airflow, pytorch, python",Active
+1090,Sales,L1,2025-10-13,96900,Algiers,283,"azure,tableau,pytorch,powerbi,statistics",Left
+1091,Support,L2,23/11/2016,62400,London,1297,gcp,Active
+1092,Consulting,L3,2026-02-23,66100,Dubai,1558,tableau/nlp,Active
+1093,Consulting,Director,20220817,69100,New York,806,tableau,Active
+1094,data science,L3,,"71,700",Algiers,1234,NULL,Active
+1095,Data Science,Director,2017-04-25,"192,100",Dubai,1565,"aws, powerbi, airflow, nlp",Active
+1096,Consulting,L3,20190809,91600,Berlin,1321,gcp,Left
+1097,Product,L5,11 Apr 2015,82100,Dubai,1193,,Active
+1098,Finance,L1,2020-11-27,48800,Remote,750,"dbt, airflow, r",Active
+1099,Marketing,L3,04/09/2024,49300,Dubai,287,nlp/azure/spark/pytorch,active
+1100,Support,L2,2021-07-25,74200,Paris,487,spark;sql;r;gcp;statistics,Active
+1101,Data Engineering,L4,20 Nov 2024,127000,Remote,1078,"statistics, sql, dbt",Active
+1102,Support ,Manager,2014/04/10,74600,Paris,1326,"gcp, tableau, powerbi, spark",ACTIVE
+1103,Product,L4,16/12/2020,"75,900",Remote,560,,ACTIVE
+1104,SUPPORT,L1,07/05/2016,"60,000",Remote,687,airflow,Active
+1105,Consulting,L3,04-25-2020,40300,Algiers,366,python;statistics;nlp;azure;pytorch,Active
+1106,Sales,L4,2013-06-27,"96,300",Algiers,631,powerbi/nlp,Active
+1107,Data Science,L1,2017-08-26,73000,Berlin,1168,"spark, nlp",Left
+1108,Data Engineering,L1,18/06/2017,"96,600",Algiers,2,,Left
+1109,Data Science,L4,13 Oct 2019,86000,New York,1157,statistics | azure | python,Active
+1110,Consulting,L2,27/12/2022,55000,Algiers,113,,Active
+1111,Engineering,L1,2020-06-17,88400,Dubai,1719,python,Active
+1112,DS,Manager,2025-01-22,"48,200",Paris,1331,powerbi;gcp;airflow,Active
+1113,data science,Director,2016-03-11,,Paris,1758,tensorflow/aws/airflow/spark/sql,Left
+1114,HR,L2,23/06/2017,78800,London,665,nlp | gcp | statistics,Active
+1115,Product,VP,2018-12-18,"149,700",Berlin,736,"gcp,dbt,sql,azure",active
+1116,Consulting,Manager,2021-01-31,"57,100",Dubai,865,"azure,gcp",Left
+1117,Consulting,L3,2024/07/14,47500,Remote,322,dbt | aws,Active
+1118,Consulting,L4,2020/10/09,68500,Berlin,1295,sql | r | tableau | powerbi | nlp,Active
+1119,Support,Director,2026-02-21,103100,Remote,253,,active
+1120,Product,L4,12-20-2018,"26,400",London,1522,airflow;statistics;python;tableau,Active
+1121,Data Science,L2,2019-10-23,114700,Dubai,1754,,Active
+1122,Engineering,L1,28/03/2022,74400,London,465,,active
+1123,Support,L2,2014-03-01,"51,200",London,713,nan,Active
+1124,Finance,L1,2014-03-23,69800,Dubai,62,sql | dbt | powerbi,Active
+1125,Data Science,L1,02/12/2016,60100,Berlin,618,"statistics,airflow,r,tableau",On Leave
+1126,Engineering,L3,2013-02-07,49500,Algiers,379,tableau | sql,ACTIVE
+1127,Consulting,L2,02-12-2018,"37,200",New York,1119,,Active
+1128,Data Engineering,L1,2017-02-17,108200,Remote,1418,r/powerbi/tensorflow/dbt,ACTIVE
+1129,Consulting,Manager,2021-02-10,0,Berlin,104,,Left
+1130,Data Engineering,L1,20200505,69100,Paris,311,aws | pytorch | tensorflow | dbt,Active
+1131,DS,L3,2026-01-21,"113,300",New York,1165,gcp,ACTIVE
+1132,Data Science,L3,2020-11-29,82600,Algiers,824,,active
+1133,Data Engineering,Director,2021-05-03,43300,Berlin,1577,,Active
+1134,Consulting,L2,2024-05-04,"105,800",London,1419,,left
+1135,Support,L2,07-14-2020,146300,Dubai,1304,"dbt, gcp, powerbi, aws, sql",Active
+1136,Finance,L3,2026-04-16,"98,800",Algiers,1749,"python, r",Active
+1137,Sales,L3,,57200,London,752,airflow/tableau/azure/spark/gcp,active
+1138,data science,L5,2016-12-11,44800,New York,1181,"tableau, dbt, spark, azure, airflow",Active
+1139,Consulting,L1,2018-05-02,56400,Dubai,210,"aws, nlp, azure, dbt, airflow",Terminated
+1140,Support,L2,2021-07-16,"84,200",Algiers,175,"statistics,python,dbt,pytorch,powerbi",ACTIVE
+1141,Finance,L1,2016-04-02,143000,Berlin,435,"pytorch, statistics, powerbi",Left
+1142,Data Engineering,L4,2022-10-24,59700,Algiers,534,"azure,tableau,pytorch,tensorflow",Active
+1143,Engineering,L2,2022-10-04,62300,Remote,478,azure,Active
+1144,HR,L2,2012-04-13,"121,600",Dubai,1209,azure/statistics/nlp,Active
+1145,Product,L3,05-30-2014,"67,900",London,693,powerbi,Active
+1146,Customer Support,L2,2026/05/04,160400,London,1263,r/tableau/powerbi/pytorch,Active
+1147,Consulting,L1,2024-03-28,76200,Paris,241,dbt/powerbi/r/gcp/statistics,On Leave
+1148,Engineering,L2,2022-12-25,NULL,Remote,637,,Active
+1149,Engineering,Manager,10/09/2025,94200,Dubai,1037,nlp,Left
+1150,Product,L3,2022-03-06,"107,200",Algiers,1788,,Active
+1151,Engineering,L3,2013-07-25,75300,Dubai,660,airflow;spark;powerbi;aws;tableau,Active
+1152,Engineering,L3,,77300,Berlin,1024,"sql,powerbi",Left
+1153,Finance,VP,2015-06-27,95600,Paris,894,,Active
+1154,Data Science,L1,2020-12-13,111200,London,23,,Active
+1155,Consulting,L1,2025-02-26,99800,Dubai,514,nlp/gcp/airflow/python,Left
+1156,Sales,Manager,2021-11-05,39900,Dubai,518,nlp | aws | pytorch | statistics,Active
+1157,HR,L3,2012/07/19,"89,600",London,817,"aws,sql,gcp,airflow",Active
+1158,Consulting,VP,2023-08-27,62200,London,334,,Active
+1159,Consulting,L4,2023-10-22,65000,Algiers,1283,"statistics, powerbi, pytorch",Active
+1160,Marketing,L4,2013-11-05,97100,Dubai,855,python;r;sql;tensorflow;powerbi,Active
+1161,Consulting,L3,22 Nov 2025,159400,Dubai,159,,Active
+1162, Data Science,L1,2014-10-07,"73,700",Paris,642,spark,Active
+1163,Customer Support,Manager,2012-10-15,177900,Remote,919,dbt;gcp;tableau;azure;tensorflow,Active
+1164,DE,L3,2020-03-13,52100,Remote,393,python;sql,Active
+1165,Data Engineering,L1,2021-12-23,132300,New York,1113,"python, r, spark, gcp",Active
+1166,Sales,L2,,,Remote,1371,airflow/aws/powerbi/gcp/sql,Active
+1167,Marketing,L2,2014-04-17,0,Berlin,1202,"airflow, pytorch, sql",Active
+1168,Data Engineering,L2,2021-09-22,140500,Remote,1208,python/aws/tensorflow,Active
+1169,Consulting,L1,20130316,62700,Remote,1662,,On Leave
+1170,Consulting,L2,,"134,700",Algiers,945,"spark, aws, gcp",Active
+1171,Customer Support,Manager,2016-01-07,74400,Algiers,1407,r;aws;tableau;python;gcp,Left
+1172,Consulting,L3,2024-05-09,62500,Paris,618,aws | tensorflow,Left
+1173,Consulting,L2,,"47,500",Remote,1331,tensorflow | airflow | dbt,Active
+1174,Support,L1,2016-10-07,"152,400",Remote,1047,"tableau, powerbi, dbt, pytorch, azure",Active
+1175,Marketing,L4,2023-10-09,127600,New York,1563,"powerbi, nlp, azure, python",Active
+1176,Data Engineering,L4,2014-12-27,,Berlin,139,airflow/powerbi,Active
+1177,Sales,L1,02-12-2019,100500,Remote,1646,pytorch,Active
+1178,HR,VP,2026-02-20,85000,Dubai,417,tableau | pytorch | nlp,Active
+1179,data science,L2,2025-02-11,70200,London,1511,NULL,Active
+1180,Product,L2,03-15-2014,"118,900",Dubai,684,aws | spark | tensorflow | azure | tableau,Left
+1181,Data Engineering,L2,15 Aug 2016,"62,900",Paris,1106,tableau;azure,ACTIVE
+1182,Data Science,Director,2013-02-12,33600,Algiers,602,,Active
+1183,Data Science,Manager,2025-03-09,89700,New York,1518,tensorflow,Terminated
+1184,Data Science,L3,31/07/2023,"83,000",Dubai,1307,sql;python;powerbi,Active
+1185,HR,L3,2024-12-28,63700,Dubai,588,statistics;tableau;azure;python,Active
+1186,Support,L2,11/09/2013,56600,Algiers,240,sql | pytorch,Active
+1187,HR,L2,2016-12-25,43300,London,1714,tensorflow | airflow,On Leave
+1188,Finance,L2,22 Jul 2022,69900,Berlin,1753,airflow | r | sql | pytorch,Left
+1189,Consulting,Manager,2017-05-10,56900,London,313,"nlp,aws,statistics,powerbi,gcp",Active
+1190,Engineering,L4,2016-04-26,"118,900",Berlin,572,tableau | airflow,Left
+1191,Product,L2,2025-09-29,99400,New York,413,"pytorch,aws,tensorflow",Active
+1192,Data Eng,VP,2019-11-20,66600,Paris,410,"aws,dbt,airflow,tableau,gcp",Active
+1193,HR,L1,10/12/2022,99600,London,286,"spark, nlp, sql",ACTIVE
+1194,Product,L1,20/05/2023,"77,400",Paris,1314,aws,active
+1195,Consulting,L2,08 Feb 2021,72600,Paris,1399,"pytorch,powerbi,aws,dbt",Active
+1196,DS,VP,28/11/2022,"79,100",Algiers,1092,tensorflow/airflow/aws/dbt/statistics,Active
+1197,Data Engineering,L1,2026-01-20,"164,100",Remote,783,spark/tableau/r,Active
+1198,Marketing,L1,12 May 2019,104600,New York,1763,statistics | sql | pytorch,ACTIVE
+1199,Support,L2,2024-10-03,"71,700",Algiers,1329,"powerbi, tensorflow, sql, dbt, gcp",On Leave
+1200,HR,VP,12-27-2012,NA,Berlin,NA,powerbi;r;gcp;tableau,Active
+1201,Engineering,L2,2013-02-06,113900,Paris,919,"spark,azure,airflow,tensorflow",Active
+1202,Data Science,L4,2017-10-12,"89,700",Dubai,307,aws;pytorch;nlp;tensorflow;sql,Active
+1203,Marketing,Manager,11/05/2019,70900,Dubai,726,tensorflow,Active
+1204,Consulting,L4,,"69,000",Algiers,710,statistics,Active
+1205,Finance,L1,2025-03-18,52600,Dubai,NULL,"tableau, python, pytorch, aws",Active
+1206,Data Engineering,L1,02/05/2012,86900,London,1477,python | azure | aws | sql,Terminated
+1207,Data Engineering,L2,2013-08-21,63300,Berlin,778,aws/powerbi/dbt/pytorch/python,Active
+1208,Data Engineering,L5,2021-04-11,67900,Paris,1388,dbt/gcp/powerbi/r,Active
+1209,Data Engineering,L5,2013-01-24,103700,Algiers,1114,"tensorflow, pytorch",Active
+1210,Data Science,L1,2014-11-18,158700,Remote,998,aws;tableau,Active
+1211,data engineering,L2,2024-09-01,"93,900",London,1546,python,Active
+1212,Support,L1,01-13-2024,77500,London,1122,,Active
+1213,Engineering,L3,2023-06-19,80200,New York,383,"spark, dbt, nlp",Left
+1214,DS,L2,2017-01-28,"127,400",Algiers,712,tensorflow,Active
+1215,Data Science,VP,2014-06-19,"94,400",Paris,725,aws,Active
+1216,Sales,L2,2016-09-09,-999,Algiers,1519,nlp;gcp,active
+1217,Support,L1,02/09/2014,"89,800",London,261,"statistics,gcp,aws,pytorch",Active
+1218,Sales,L3,07/07/2015,45600,Algiers,859,"tableau, azure, powerbi, airflow, dbt",active
+1219,Marketing,Manager,2024-04-12,94500,Paris,977,,Active
+1220,Data Engineering,L2,10/08/2015,56900,Berlin,1717,"sql, statistics, airflow, dbt, r",Active
+1221,Consulting,L5,31/01/2015,94600,Paris,1422,nlp/python/airflow/sql/azure,Active
+1222,Engineering,L2,2015-10-08,"60,200",Berlin,470,statistics;airflow,Active
+1223,Sales,L3,2014-02-14,102400,Remote,100,spark;python;pytorch;azure,Active
+1224,Sales,L3,2024-09-30,76000,London,229,dbt,Active
+1225,Engineering ,Manager,2025-05-21,51100,Remote,109,nlp;python,Terminated
+1226,Data Engineering,L3,2023-11-15,72000,London,732,"pytorch,azure,sql,spark",active
+1227,Data Science,L2,2015-12-26,195300,Paris,1335,azure/tensorflow,active
+1228,Data Science,L4,2017-12-15,32600,Algiers,1183,,Active
+1229,Product,L1,2026-09-27,"86,400",Berlin,1278,"airflow,azure",Active
+1230,Product,L2,2021-03-26,53900,Dubai,956,nlp,Left
+1231,Data Engineering,L2,,140200,Algiers,724,,Active
+1232,Consulting,L3,2018/05/07,112000,Dubai,1484,,Active
+1233,Sales ,Manager,,87100,Remote,650,nlp;azure;python;powerbi;tensorflow,Active
+1234,Data Science,L3,18/01/2016,"116,700",London,1052,dbt;r;tableau;python,Active
+1235,Product,L3,,"89,100",Dubai,NULL,"aws, sql",Active
+1236,Consulting,L1,2026-07-21,81000,Remote,658,aws/spark/dbt,Active
+1237,Product,Director,2014-04-23,63600,Berlin,112,nlp,Active
+1238,Finance,L2,01-18-2020,"70,000",Remote,1095,,Active
+1239,data engineering,L1,2015-12-18,67100,Remote,NULL,"tensorflow,aws,powerbi,python,nlp",Active
+1240,Support,Manager,2021-05-27,"81,200",London,569,spark | airflow,Active
+1241,Finance,Manager,23/09/2018,37900,New York,1109,,Active
+1242,Data Engineering,L2,,122000,London,235,nlp;statistics;dbt,Active
+1243,DE,L3,2017-09-26,176100,Remote,1558,aws | nlp | python | sql,Active
+1244,Product,L5,2019-05-21,68000,Remote,59,"airflow, statistics, pytorch, gcp",Active
+1245,Support,L1,2015-01-16,"129,300",Remote,976,r/statistics/airflow,Active
+1246,Finance,VP,2016-03-29,76600,Berlin,482,python | r | tensorflow | spark | dbt,Active
+1247,Data Eng,L2,01-12-2013,63500,Berlin,274,r,Left
+1248,Support,L3,2018-05-01,69400,Remote,309,pytorch;spark;statistics;sql;r,Active
+1249,support,L1,2021-01-09,,Dubai,555,,Active
+1250,DE,L1,2021/04/05,,New York,1140,"statistics,gcp,r",active
+1251,Data Engineering,L1,2015-02-05,103000,London,1414,,Active
+1252, Consulting,L2,23 Dec 2023,"65,700",Algiers,1679,,ACTIVE
+1253,Finance,Manager,18 Feb 2018,52600,Algiers,1113,nlp,Active
+1254,Data Science,L3,11-01-2023,"80,200",Dubai,894,airflow | pytorch | aws | gcp,active
+1255,Product,L2,,"61,200",London,1389,sql/spark/r/dbt/tableau,Active
+1256,Data Engineering,L3,2012/03/02,70900,Algiers,1462,spark,Active
+1257,Product,L2,2012-09-09,79100,Remote,745,,active
+1258,Data Science,L3,2019-11-21,47300,London,753,tensorflow,On Leave
+1259,Finance,L3,,144900,Paris,122,"statistics, dbt, powerbi, aws",Active
+1260,Sales,L2,04/07/2017,111900,Berlin,29,-,Left
+1261,Support,L4,2021-01-01,62800,Dubai,1606,spark,Active
+1262,Marketing,L2,2020/12/14,"80,200",Paris,1560,aws | sql | spark,Active
+1263,data science,L5,30/03/2023,"104,200",London,629,"dbt,nlp,r,aws,pytorch",Active
+1264,Data Science,L3,2025-01-01,87900,London,1699,,Left
+1265,data science,L2,2020-05-23,"171,400",Dubai,151,,Active
+1266,Consulting,L1,2023/06/07,73500,Dubai,NA,,Active
+1267,Product,L2,17 Nov 2020,130000,Remote,1057,tensorflow,ACTIVE
+1268,data science,Manager,20161116,47400,London,940,airflow,Active
+1269,HR,L5,01 Jun 2020,"50,400",New York,1340,"azure, dbt, pytorch, airflow, sql",Active
+1270,Consulting,Director,2022-11-25,NA,Berlin,410,dbt | aws,Active
+1271,Engineering,L4,2025-03-14,68000,Berlin,861,,Active
+1272,Consulting,Manager,2013-06-30,50700,Dubai,414,statistics/spark,Active
+1273,Marketing,L2,2016-12-11,79300,Berlin,1105,"aws, gcp, pytorch",Active
+1274,Sales,L3,21 Nov 2013,134000,Remote,750,,Active
+1275,Marketing,L2,2014-07-11,"59,600",Remote,752,"aws, dbt, spark",active
+1276,Support,Manager,2015-04-30,"79,500",Algiers,1343,r,Active
+1277,Data Engineering,VP,2025/04/22,38500,Remote,1465,,active
+1278,product,L4,23 Nov 2017,"67,000",Dubai,0,dbt,Left
+1279,Consulting,L5,2025-07-22,"120,400",London,1411,sql/statistics/airflow,Active
+1280,DE,Manager,2019-07-14,"59,100",London,321,,left
+1281,Consulting,L1,2012-04-12,48600,London,1296,azure | sql | powerbi | python | r,Left
+1282,Product,L3,13/11/2017,59300,London,1276,pytorch,Active
+1283,Finance,L4,2022/09/19,63300,New York,36,sql | gcp | statistics | r,ACTIVE
+1284,Data Science,L3,2021-04-04,"109,700",Algiers,349,aws,Active
+1285,Product,L3,2017-06-06,94100,Paris,930,"statistics, azure, r, aws",Left
+1286,Consulting,L2,30/10/2013,101600,Remote,549,r;tensorflow,Active
+1287,DS,L2,2023-03-05,81700,London,1414,"sql, dbt, airflow, pytorch, spark",Left
+1288,Data Science,Manager,10 Sep 2019,63100,Paris,1383,gcp,Active
+1289,Data Science,L4,2016-01-07,59200,Algiers,441,airflow,Active
+1290,Support,L3,2014-04-25,"96,100",London,34,,Terminated
+1291,Data Engineering,L1,2017-05-18,152600,Berlin,467,"airflow, statistics, sql, r",Active
+1292,Data Science,L1,13/07/2015,55500,New York,1626,"sql, airflow, spark, powerbi, tensorflow",Active
+1293,Data Engineering,L2,2019-07-04,53800,Remote,1628,"nlp, airflow, gcp, pytorch, sql",active
+1294,Product,L1,2019-05-24,51300,Paris,909,dbt/nlp/gcp/r,Active
+1295,Sales,L1,12-15-2013,112700,Berlin,1516,r | gcp | aws,Terminated
+1296,Consulting,L1,2018-11-24,"79,500",Algiers,1020,airflow,Active
+1297,Finance,L2,2017-09-22,100900,Berlin,1779,"aws,gcp,airflow,python,dbt",Active
+1298,Data Science,L1,2019-08-30,66000,Berlin,277,,Terminated
+1299,Engineering,L4,2023-03-22,"103,500",Remote,896,sql,Active
+1300,DS,L3,2016-02-04,72000,Berlin,NA,,Left
+1301,DS,L3,2025-04-29,43600,New York,,"tensorflow,airflow,gcp,spark",Left
+1302,data engineering,VP,2023-04-11,116900,London,279,,Active
+1303,Data Science,L3,,79700,Paris,15,statistics | dbt | aws,Active
+1304,data science,Manager,2015-05-28,71400,London,1700,r | python | sql | gcp | aws,Active
+1305,Finance,L1,25 Jan 2021,90400,Algiers,1272,"sql,r,spark,statistics,tableau",Active
+1306,Consulting,L2,02-14-2023,"45,400",New York,898,,Active
+1307,Data Science,L2,2025-03-04,96000,Paris,1471,python/tensorflow/nlp,Active
+1308,Support,VP,2014-11-13,"63,700",London,1021,sql,active
+1309,support,Manager,21/09/2015,75900,Berlin,771,,Active
+1310,Engineering,L2,2026-01-11,127500,Remote,873,,Active
+1311,Data Science,Manager,2020-05-08,"104,500",Paris,767,airflow,Active
+1312,Product,L2,2014-04-08,75300,Dubai,730,"airflow, tableau",active
+1313,Support,L3,2014-11-06,77600,Algiers,1513,,active
+1314,Sales,L1,2026-09-30,"29,000",Algiers,1748,,active
+1315,data engineering,L3,2025-04-04,58200,London,335,"azure,aws",Terminated
+1316,Consulting,L2,2015-05-18,"86,400",Algiers,,powerbi/r/airflow/spark/pytorch,Active
+1317,Data Science,L3,2020-02-24,59500,Paris,115,dbt | azure | statistics,Left
+1318,Support,L2,06-22-2022,47500,Remote,1433,airflow | spark | tensorflow,Active
+1319,support,L3,2018-07-31,97900,Remote,1739,sql/aws/tableau,Left
+1320,Data Science,L1,01/07/2016,136300,New York,1303,"r, aws",Active
+1321,DE,L3,05-01-2022,60600,Algiers,977,pytorch | python | dbt | spark,Active
+1322,Engineering,L2,2013-03-18,114700,Remote,1709,pytorch,Active
+1323,Consulting,L1,2015-01-23,"108,000",Remote,1391,"spark, dbt, powerbi",active
+1324,Sales,L3,2012-05-14,"54,700",London,1416,tensorflow,Left
+1325,Marketing,L1,2025-02-19,60400,London,1719,"spark, pytorch",Active
+1326,Data Science,L2,2014-03-04,166200,Dubai,977,,Active
+1327,Sales,L2,26/10/2024,"51,700",Dubai,1459,gcp/aws/dbt/r,Active
+1328,HR,L3,07/01/2018,63300,Dubai,1620,"pytorch, spark",Active
+1329,Data Engineering,L3,2013-07-18,177400,New York,842,tableau,Left
+1330,Data Engineering,L1,,"64,400",New York,1312,,Active
+1331,Engineering,L2,20160908,138900,Algiers,1167,"tableau,powerbi,dbt",Active
+1332,Data Science,L3,2019-01-21,"53,700",Remote,,sql;dbt,Active
+1333,Data Science,Manager,06-06-2026,"85,400",New York,1139,spark/sql,Terminated
+1334,Consulting,L1,2021-04-19,124800,Remote,1303,statistics/gcp,ACTIVE
+1335,HR,L1,04-05-2012,67000,Paris,1666,,Active
+1336,Consulting,L5,05-31-2013,"84,100",Dubai,20,,Active
+1337,Data Engineering,L2,2023-05-16,108900,Remote,254,sql,Active
+1338,Consulting,L2,2021-12-22,,Berlin,592,,Active
+1339,Consulting,L2,17/03/2019,198000,Berlin,,aws;sql,Active
+1340,Support,Director,2023-07-31,122400,New York,790,azure/r/gcp/airflow/pytorch,Active
+1341,Product,L3,27/05/2015,70100,Dubai,1554,"gcp, dbt, pytorch, airflow",Active
+1342,data engineering,L1,2017/12/31,73600,New York,141,aws,Active
+1343,Customer Support,L2,2023-09-06,173600,London,647,azure | r | tensorflow | statistics,Active
+1344,Support,L2,2026-06-28,"70,100",New York,265,statistics | python | r | spark | pytorch,Active
+1345,Finance,L1,08/09/2015,66900,Remote,1275,r,Left
+1346,Sales,Director,11/02/2021,127800,Algiers,487,,Active
+1347,Data Science,L2,2018-07-20,46200,Remote,450,tensorflow | spark,Active
+1348,Support,L4,2024-12-28,78300,Remote,1097,"aws,powerbi",Active
+1349,Sales,Manager,19/11/2023,83600,London,159,,Left
+1350,Sales,L2,2014-07-19,61000,New York,1672,aws | python | nlp,Left
+1351,Data Engineering,L1,2022-02-19,43200,Berlin,46,"aws, azure, gcp",Active
+1352,Data Science,L2,2012-04-02,"83,100",Algiers,619,"spark, python, tableau, azure, powerbi",Active
+1353,Data Science,L4,06 Jun 2019,106400,Dubai,954,,Active
+1354,Data Science,L2,2015/12/09,61600,New York,17,r | pytorch | tableau | python,Active
+1355,Data Science,L3,06-14-2017,50400,Remote,94,nlp;azure,Active
+1356,Data Engineering,L1,13 Nov 2016,133600,Paris,1765,dbt | python | airflow,Active
+1357, Data Science,L1,2020-04-24,99800,Dubai,1067,,Active
+1358,Data Engineering,L2,07-07-2024,69900,Remote,56,gcp,Active
+1359,Marketing,L1,10-08-2024,116800,Paris,676,spark/nlp,Active
+1360,Consulting,L5,04-30-2026,89000,London,600,gcp,Active
+1361,DE,Director,15 Apr 2015,165300,Remote,13,"powerbi, spark, nlp, sql",Active
+1362,Support,Manager,2024-03-08,105400,Remote,1028,dbt | tableau | sql | tensorflow,left
+1363,Consulting,L3,2015-03-15,46400,New York,408,"spark, pytorch, statistics, aws, tensorflow",Active
+1364,DS,L2,19 Sep 2013,"62,100",Remote,1166,"statistics,dbt,airflow",Active
+1365,Consulting,L3,2015-01-29,"63,300",Dubai,1330,,Left
+1366,Data Engineering,L1,2018-01-30,91500,Paris,751,azure,Active
+1367,Sales,Director,,71600,New York,682,airflow | spark | dbt | gcp | nlp,Active
+1368,Data Science,L4,,51500,Berlin,1146,"statistics,nlp,dbt",Active
+1369,Consulting,L2,2020-10-19,102300,Algiers,1306,,Active
+1370,Data Science,L4,2022-05-27,"120,600",Berlin,713,"gcp,azure",Active
+1371,Data Eng,L2,2025-06-12,77600,Remote,1467,,Active
+1372,Support,L4,2014-08-13,87900,Berlin,517,python,Active
+1373,Data Eng,L2,2024-04-02,"54,900",London,1435,pytorch/sql/nlp/airflow,Active
+1374,Consulting,Manager,2012-10-16,"65,600",Remote,668,,Active
+1375,Data Science,VP,16 Apr 2021,66700,London,1208,r;pytorch;gcp,Active
+1376,Support,L2,2015-10-22,"101,100",Berlin,1796,statistics;powerbi;tensorflow;pytorch,Active
+1377,Consulting,L3,2012-12-29,89500,Dubai,1344,dbt,Active
+1378,Product,L2,19/01/2022,70800,Remote,575,tensorflow/statistics/spark/sql/tableau,Active
+1379,Consulting,L5,2012-11-14,"69,700",New York,1026,,Active
+1380,Marketing,L3,2014/08/15,36800,New York,362,nlp | pytorch,Active
+1381, Data Engineering,VP,2022-02-13,"153,600",Dubai,837,,left
+1382,Finance,Manager,2013-03-26,35100,Paris,,gcp,Active
+1383,Consulting,L2,2023-02-22,95700,Dubai,112,gcp;spark;nlp,On Leave
+1384,Consulting,L1,2012-05-23,"82,000",Paris,720,"nlp, powerbi",Active
+1385, Finance,L3,2016-07-30,72700,Algiers,1756,azure,Active
+1386,Marketing,L2,20151013,80600,New York,1792,"sql,pytorch",Active
+1387,Finance,L2,2014/05/22,62000,Paris,1513,r/airflow/sql/azure,Active
+1388,Data Engineering,L3,20150330,104900,New York,1288,spark/python,Active
+1389,Consulting,L3,22/03/2014,"47,800",Dubai,1210,spark,Active
+1390,data science,L3,2017-10-13,92100,Berlin,957,,Active
+1391,Sales,L2,,61600,London,1160,,Left
+1392,Consulting,L1,04-26-2021,68100,Paris,432,"nlp, tensorflow, statistics, dbt, python",Active
+1393,Data Engineering ,L1,2013-04-04,68900,Paris,1039,r;statistics;tableau;aws,Active
+1394,Data Science,L4,10-08-2014,75600,London,1002,airflow/r,Active
+1395,Engineering,L3,27/09/2012,98800,Berlin,170,tensorflow/nlp/airflow/r,Active
+1396,DS,L3,02/09/2023,"79,700",Algiers,508,"dbt, nlp, python, sql",Active
+1397,Data Engineering ,Director,31 Mar 2020,"117,400",Remote,575,"azure,sql",Active
+1398,Data Science,Manager,??,122800,Algiers,1234,pytorch;statistics;nlp;tensorflow,Active
+1399,Consulting ,L1,10 Dec 2023,91400,Berlin,612,,Active
+1400,DS,L5,2025/08/17,"106,200",Dubai,384,,ACTIVE
+1401,Finance,L2,25/05/2015,"181,700",New York,1429,"tableau, statistics",Active
+1402,Data Engineering,L4,2014-06-03,45900,London,912,,Active
+1403,Data Sci.,L1,08/04/2023,124300,Dubai,1089,aws | dbt | tableau | statistics | gcp,active
+1404,Data Science,L1,14/07/2025,149900,Dubai,612,r,Left
+1405,Data Engineering,Director,2014-08-02,"96,100",Remote,717,,Active
+1406,support,L3,27/05/2022,173100,Dubai,1042,,Active
+1407,Data Science,L2,2020-06-22,164300,London,591,python/aws/airflow,Active
+1408, Customer Support,Manager,2025-01-31,70600,New York,1718,,Left
+1409,CONSULTING,L2,11-04-2014,"72,800",Remote,1537,,ACTIVE
+1410,Data Science,L1,2017/02/11,99900,London,1740,,ACTIVE
+1411,Data Engineering ,L2,2021-02-27,63000,Berlin,1415,tableau | sql | spark,ACTIVE
+1412,Consulting,L4,26 Sep 2024,,New York,155,"aws,sql",Active
+1413,Consulting,L4,2024-03-03,110800,Algiers,1464,,Left
+1414,Consulting,L3,12/01/2019,,New York,444,airflow | azure | pytorch,Left
+1415,PRODUCT,L3,17 Jun 2017,46000,Paris,712,-,Active
+1416,Data Science,L3,20141018,"89,400",New York,754,airflow,Active
+1417,Consulting,L2,2017-12-03,50300,Dubai,863,gcp/sql/r/dbt/statistics,left
+1418,Consulting,L1,12 Sep 2026,109500,London,1443,aws/tensorflow/statistics/sql,Active
+1419,Data Engineering,L1,2015/05/10,"29,700",Remote,1032,,Left
+1420,Consulting,L4,2025-12-25,140600,New York,961,spark/aws/airflow/nlp,Active
+1421,Sales,L5,2016-02-14,"68,200",London,346,python;nlp;powerbi;gcp;r,Active
+1422,Sales,L2,11-03-2013,41100,London,1439,tableau/sql/powerbi,On Leave
+1423,Support,L2,2022-07-31,80300,New York,653,,Active
+1424,Data Science,L3,23/09/2018,"81,400",Berlin,1201,r/airflow/python/sql/pytorch,Active
+1425,Consulting,L1,2022-10-16,78800,Algiers,885,"gcp,airflow,tableau,python",Active
+1426,Finance,L3,2026-07-18,140300,Berlin,1174,,Active
+1427,Consulting,L3,2014-03-08,94100,Algiers,1207,"aws,dbt,python,r",Active
+1428,Customer Support,L2,2020-02-02,111100,Dubai,1000,aws | dbt | powerbi | python,Active
+1429,Sales,L1,2015-12-05,73200,London,810,"spark, powerbi, aws",ACTIVE
+1430,Consulting,Director,2019/05/01,95900,New York,1285,nan,Left
+1431,Data Science,L1,13/10/2015,,London,279,r;statistics;azure,Active
+1432,support,L1,2014-11-18,89600,Dubai,1749,"azure,powerbi,gcp",Active
+1433,Consulting,L2,08-28-2019,59700,London,766,,On Leave
+1434,Data Science,L5,2018-03-09,137000,Dubai,1768,"tensorflow, nlp, sql",Active
+1435,data science,L4,2023-04-23,83300,Paris,957,"spark,statistics,azure,pytorch",Active
+1436,data science,L3,2019-05-07,"105,400",Paris,234,tableau;airflow,Active
+1437,Sales,L3,2020-11-25,,Paris,1172,"nlp,python,tensorflow",Terminated
+1438,Data Science,L3,2022-07-13,166500,Algiers,933,dbt/aws/nlp/spark/statistics,Left
+1439,Product,L1,10-21-2012,"43,300",Paris,1537,dbt,Left
+1440,Engineering,L2,20180821,77200,Remote,1505,,Active
+1441,marketing,L2,2019-09-27,,Algiers,419,"aws, azure",Active
+1442,Data Engineering,L3,2021-05-13,"35,600",Paris,1382,,Active
+1443,Consulting,L4,03/08/2012,"53,600",London,1008,"r,airflow,gcp",Active
+1444,Engineering,VP,30 Jun 2013,129200,Dubai,824,dbt;aws,left
+1445,Customer Support,L3,2024-07-09,"79,900",Paris,752,"powerbi,gcp,python,nlp",Active
+1446,Data Engineering,L4,07 Apr 2023,74000,Dubai,1219,"r,gcp,azure,powerbi",Active
+1447,Product,Director,,110100,London,1237,azure/airflow/sql,Active
+1448,SALES,L2,2012-01-18,"84,600",London,1578,powerbi/pytorch/airflow,Active
+1449,Customer Support,L3,2015-10-27,103300,Remote,1574,statistics/powerbi/pytorch/gcp/aws,Active
+1450,Marketing,L4,06-21-2021,92000,New York,439,spark,Active
+1451,Marketing,L3,2022-01-13,100400,Dubai,859,airflow | sql,Left
+1452,Consulting,Manager,2024-03-09,"67,500",Remote,1782,airflow;r,Active
+1453,Data Science,L3,23 Feb 2020,"122,900",Remote,1520,"spark,dbt,airflow,powerbi,gcp",Active
+1454, Sales,Manager,23/04/2023,49800,New York,808,"pytorch, spark, airflow, aws, dbt",Active
+1455,support,L1,25/06/2015,"78,100",Algiers,4,spark,ACTIVE
+1456,Sales,L5,04/03/2014,125300,Berlin,415,"python,dbt,powerbi,sql,nlp",Active
+1457,Consulting,L2,2016-12-12,"76,000",New York,1643,aws/sql/dbt/gcp,Active
+1458,Sales,L1,06-13-2024,68000,Paris,1271,azure/pytorch/dbt,Active
+1459,Consulting,L1,2025/01/27,201900,Berlin,1420,nlp,Active
+1460,Engineering,L3,02 Mar 2013,-1,London,1395,spark,Active
+1461,Product,L2,2014-11-21,85500,Berlin,241,r,Active
+1462,Consulting,L1,12-23-2012,"54,800",Remote,,powerbi;tensorflow;sql;gcp,Active
+1463,Sales,L3,04-07-2023,35800,Dubai,1216,statistics/tensorflow/gcp/python/dbt,Active
+1464,Sales,L3,2025-09-03,107300,New York,172,python | statistics | tableau | dbt | nlp,Left
+1465,Consulting,L2,2014-09-10,134100,Algiers,926,"airflow, spark, tableau",Active
+1466,Data Science,L3,2019-08-27,,New York,483,"aws,spark,dbt,tableau,tensorflow",Active
+1467,Support,Manager,2018-08-05,40800,New York,1748,spark/dbt/pytorch,Left
+1468,Finance,L4,2026-05-28,"86,200",New York,454,tensorflow;spark,Active
+1469,Consulting,L3,2025-10-24,66500,Dubai,548,,left
+1470,Engineering,L5,2024-05-05,"86,200",Remote,1597,dbt,Active
+1471,Marketing,Manager,2015-01-30,175800,Berlin,1097,"tableau,dbt,sql,tensorflow,powerbi",Active
+1472,Product,L2,03/12/2016,"110,800",Berlin,1702,"powerbi, gcp, azure",Active
+1473,Engineering,L1,07/07/2023,"101,800",London,942,dbt | pytorch | python | nlp | azure,Active
+1474,Consulting,L1,23/12/2020,79400,Paris,339,tensorflow;spark;sql;azure;tableau,Active
+1475,Engineering,L3,08-14-2020,"95,400",London,399,,Active
+1476,Engineering,Director,2013-02-10,60500,Berlin,302,,ACTIVE
+1477,Sales,L1,25 Dec 2017,100900,Remote,1465,r;azure;python;statistics;dbt,Active
+1478,Data Science,L3,05-20-2026,74800,London,44,,Active
+1479,DS,L1,10-09-2018,"58,200",Algiers,1338,"tableau,spark",active
+1480,Consulting,L3,01-10-2025,112000,New York,793,tableau,active
+1481,Finance,Manager,2018-01-19,33100,Dubai,980,powerbi | azure,Left
+1482,Consulting,L5,01/07/2024,65000,Berlin,1491,r;nlp;dbt;spark;tableau,On Leave
+1483,HR ,Director,03-14-2024,"103,300",Berlin,1700,gcp,active
+1484,Finance,L3,2021-03-04,131900,Remote,514,r/powerbi,Active
+1485,Data Science,L4,2024-01-02,97600,London,1668,"spark,sql,azure,nlp",active
+1486,Data Science,Manager,2012-09-15,"61,800",Berlin,1640,"tensorflow,sql,pytorch",active
+1487,Support,L4,2017-07-04,"79,200",Remote,1473,,Active
+1488,Data Engineering,Director,20130424,90800,Berlin,224,tensorflow,Left
+1489,Engineering,L2,04-14-2022,"150,900",Paris,275,tensorflow/statistics/spark/powerbi,Left
+1490,Product,L1,2016-04-23,116800,London,61,r;sql,Active
+1491,Consulting,L1,2019-11-05,117100,Remote,1610,python;pytorch,active
+1492,Sales,Manager,06-05-2024,83000,Paris,1717,dbt;aws;r;gcp;sql,ACTIVE
+1493,Product,L1,13/01/2023,52700,Berlin,551,"azure, dbt, pytorch",Active
+1494,Product,L5,2021-10-30,46100,Berlin,947,"r, tensorflow, spark",Active
+1495,Sales,L3,2012-09-26,"71,600",Remote,1027,n/a,Active
+1496,Marketing,L4,20210201,106900,London,705,,Active
+1497,Consulting,L4,2016-12-15,66100,Remote,1755,"python,tableau",Active
+1498,DS,L2,2026-08-06,101600,Berlin,1697,,ACTIVE
+1499,Sales,L1,2016-12-13,58800,London,416,,active
+1500,HR,L3,20 Jan 2023,62600,Algiers,990,,ACTIVE
+1501,Marketing,Director,12/12/2016,"141,900",London,360,python,ACTIVE
+1502,Data Sci.,L1,2015-01-23,"109,800",Algiers,157,sql;pytorch;airflow;azure;tensorflow,Active
+1503,Consulting,L2,2015-10-31,"71,500",New York,1534,aws | spark | tensorflow | tableau | sql,Active
+1504,Sales,Manager,N/A,"58,000",Paris,1560,nlp | tableau | powerbi | dbt | r,Active
+1505,Engineering,L1,2025-01-24,118100,Paris,24,airflow | tableau | tensorflow | sql | spark,Active
+1506,Support,L1,2026-06-14,"114,800",New York,979,nlp;powerbi,Active
+1507,Data Engineering,Manager,2016-08-21,104400,Berlin,314,spark;sql,left
+1508,Product,L4,2012-08-22,"75,300",Algiers,1014,sql;statistics;r,active
+1509,Support,L2,20150403,52200,Dubai,590,gcp/tensorflow/tableau/nlp,Left
+1510,Engineering,Director,2019-06-05,80300,Paris,962,azure | tableau,Left
+1511,Product,L4,2017-12-03,141900,Remote,1329,statistics;azure;aws;pytorch,active
+1512,Data Sci. ,L1,2014-01-14,56200,Algiers,153,sql,left
+1513,Marketing,L3,2014-07-21,82400,Remote,865,"statistics, tensorflow, powerbi, r, pytorch",Active
+1514,Consulting,Manager,2020-08-03,155500,New York,617,,Active
+1515,Marketing,L4,20151207,71600,London,708,,Active
+1516,Data Science,L3,2015-07-21,76800,London,1676,,Active
+1517,HR,L2,2017-07-22,47100,London,1654,"r, nlp, tensorflow, gcp, sql",Active
+1518,Data Engineering,L2,2025-04-23,103700,Algiers,1174,,ACTIVE
+1519,Data Science,L3,20240606,60100,London,1361,tensorflow | sql,Active
+1520,Marketing,L1,20160909,43400,Algiers,695,powerbi/aws/pytorch,Active
+1521,Data Engineering,L5,,,Remote,NULL,,Active
+1522,Data Science,L2,2016-02-19,"87,800",Algiers,849,statistics/powerbi/aws,Active
+1523,Product,L1,01-23-2012,43000,Remote,613,,Active
+1524,Consulting,L1,31/05/2015,46400,London,1425,pytorch | dbt | tensorflow | nlp | azure,Active
+1525,Sales,L5,2024-04-09,101100,Remote,1546,python/airflow,Active
+1526,Marketing,L3,26/07/2013,78500,Paris,634,azure;statistics;tableau;spark,On Leave
+1527,Consulting,L2,10/11/2015,"56,100",New York,456,azure | r | aws | dbt | powerbi,Active
+1528,Data Science,L3,25/01/2026,71100,Dubai,724,,Active
+1529,Customer Support,L3,2014-12-22,"162,000",Dubai,1703,statistics;nlp,Active
+1530,Support,Manager,2019-01-25,135000,Paris,1389,,Active
+1531,Data Science,L2,14/01/2025,77400,Remote,469,powerbi | tensorflow,Active
+1532,Consulting,L1,2024-06-28,112000,Algiers,1117,"r,dbt,spark,tensorflow,powerbi",Active
+1533,Data Engineering,Manager,2016-06-27,84800,London,1477,,Active
+1534, Data Science,L3,08/09/2015,39700,Berlin,643,,Active
+1535,Data Engineering,L3,2020-08-11,37000,Berlin,1646,aws;python;gcp,Active
+1536,Engineering,L1,2016-10-04,,Remote,1683,-,active
+1537,Data Engineering,Manager,2022-11-13,43000,Remote,408,azure;airflow,Active
+1538,Data Engineering,Director,2021-12-23,90100,London,1085,"tableau,sql,powerbi,dbt",Active
+1539, Engineering,L2,2018-03-08,64900,Algiers,413,-,Active
+1540, Consulting,L1,01-16-2018,"95,800",Remote,1208,,active
+1541,Engineering,L1,29 Jun 2013,,Paris,142,,Active
+1542,Engineering,L2,2022-03-26,106500,Berlin,1154,nlp;pytorch;aws;r;powerbi,Active
+1543,Consulting,L3,08/08/2025,55700,Algiers,615,sql;powerbi;nlp;airflow,Active
+1544,Consulting,L2,2024-12-02,99300,Remote,921,powerbi/dbt/nlp/sql/pytorch,active
+1545,Data Science,L3,2021-07-20,"55,200",Algiers,901,tableau;pytorch,Left
+1546,Data Science,L2,26 Sep 2022,107400,Dubai,1790,statistics/tensorflow/r,Active
+1547,Data Engineering,L2,,131800,Berlin,155,azure,Active
+1548,Consulting,Director,2015-03-25,107900,Berlin,1048,aws;pytorch,Active
+1549,Consulting,L2,04-28-2023,"75,300",New York,264,"azure, statistics",active
+1550,Product,Director,2013-07-12,101400,London,1168,pytorch;dbt;tableau;statistics,Active
+1551,Data Engineering,L3,01 Jun 2023,43800,New York,760,dbt/powerbi,Active
+1552,Consulting,L1,25/03/2015,"40,000",Remote,299,"nlp, r, tableau, sql, dbt",Active
+1553,Data Science,L3,2020-09-12,"97,400",Berlin,325,"sql, aws, tableau",Active
+1554,Data Engineering,VP,12 Jan 2012,136400,New York,223,statistics/pytorch,active
+1555,HR,Manager,03/02/2012,49400,Algiers,,"airflow,python,tableau",Left
+1556,Support,L2,,"81,300",Paris,1644,powerbi,left
+1557,Consulting,L1,2025-01-06,96300,Berlin,581,,Left
+1558,Sales,L3,,63200,London,688,r | sql | gcp | azure | pytorch,Active
+1559,Consulting,L1,03 Apr 2024,70600,Berlin,84,,Active
+1560,Engineering,L2,2023-02-19,"103,300",Paris,302,statistics,Active
+1561,Consulting,Manager,2022-09-21,84400,Dubai,279,"sql,pytorch,r,airflow,powerbi",Active
+1562,Support,L4,20160108,84500,Remote,1706,azure | airflow,Active
+1563,DS,L5,13/12/2024,"54,600",Berlin,554,sql | spark | tensorflow | python | pytorch,Active
+1564,Consulting,L3,2020-12-26,"79,800",New York,1412,"airflow,r,sql,spark,aws",On Leave
+1565,Consulting,L1,2014-09-19,68900,New York,263,"aws, statistics",Active
+1566,Data Science,L1,2025-01-05,"70,400",New York,322,pytorch | sql | dbt | statistics,Active
+1567,Sales,L4,2016-02-27,"65,100",Paris,388,,Active
+1568,Sales,L2,2019-05-05,79900,Remote,346,"airflow, r, python, tensorflow",Active
+1569,Data Sci.,L3,26/04/2014,57100,Paris,372,pytorch | aws | nlp | gcp,Active
+1570,Marketing,L1,2017-10-01,"81,200",Dubai,520,python;r;tensorflow,Active
+1571,Data Science,L2,2021-07-15,69800,Dubai,754,,Active
+1572,engineering,L1,2025-04-02,55700,Berlin,331,"gcp,dbt",Left
+1573,Consulting,L2,2018-06-19,37100,London,,aws,Active
+1574,Data Eng,Manager,10/02/2021,118100,Paris,657,"tensorflow,airflow,pytorch",Active
+1575,Data Science,L4,2013-07-06,"108,900",Paris,1121,dbt/pytorch/azure/python/spark,Active
+1576,Support,Manager,TBD,58600,Berlin,1048,aws | tensorflow | gcp | pytorch,left
+1577,Finance,Manager,27/06/2020,106200,Remote,1637,"statistics,airflow,pytorch,powerbi,aws",Active
+1578,Support,L3,08-11-2012,53600,Dubai,1117,sql;azure,Active
+1579,Consulting,L2,2016-12-31,"71,500",Remote,1239,powerbi,Active
+1580,Data Science,L3,11-18-2012,65400,London,1508,,Terminated
+1581,HR,L1,03-27-2019,"72,300",Remote,358,"gcp,dbt",Active
+1582,Product,L5,,104700,Algiers,1571,gcp;tensorflow;dbt;r,Left
+1583,CONSULTING,L5,09/11/2015,"68,800",Paris,809,tensorflow | azure | sql,Active
+1584,Product,L3,20181023,70600,Paris,1193,dbt,ACTIVE
+1585,Support,L2,2014/05/18,"108,800",Remote,1314,"python, dbt, sql, nlp, gcp",Active
+1586,Consulting,L1,20230314,82800,New York,387,,Active
+1587,Sales,L1,25/08/2018,63800,Algiers,1000,,Active
+1588,Data Science,L2,2025-04-25,89000,Dubai,513,r/tensorflow/gcp/tableau/airflow,Active
+1589,Data Science,Director,03/05/2015,120200,Berlin,305,,Active
+1590,Support,L1,20121201,123300,Algiers,1586,r;statistics;pytorch,Active
+1591,Marketing,Director,,47600,London,1418,"airflow,azure,spark",Active
+1592,Consulting,L3,0000-00-00,48500,Dubai,334,"nlp,dbt,python",Active
+1593,Data Sci.,L2,2017-08-21,120500,Berlin,354,"sql,powerbi,tableau,pytorch,spark",Active
+1594,Data Science,L1,18 May 2023,72000,Paris,156,pytorch | nlp | powerbi | dbt | airflow,Left
+1595,Consulting,L1,2025-11-14,33500,Algiers,620,gcp;tableau;azure;powerbi;pytorch,Active
+1596,Support,L3,02/10/2018,60400,Remote,436,"gcp,pytorch,dbt",active
+1597,Data Science,L3,2014-10-03,"67,800",Paris,1321,dbt,Active
+1598,Data Science,L2,2017-09-18,71300,New York,729,"pytorch,r,azure,powerbi,sql",Active
+1599,Support,L2,2016-03-23,109800,Dubai,1745,dbt;sql;nlp;airflow;r,Active
+1600,Data Science,L1,2013-10-11,"55,700",Algiers,NULL,azure | tensorflow | python | sql | r,Active
+1601,Consulting,L2,2023-09-05,117500,Berlin,1603,sql;statistics,ACTIVE
+1602,Finance,L4,14/10/2022,"90,600",Dubai,173,"statistics,pytorch,sql",Active
+1603,Data Science,L3,2016-05-12,48300,Dubai,1746,pytorch,Active
+1604,Consulting,L1,28/02/2019,71100,Remote,586,aws/powerbi,Active
+1605,Data Science,L5,2019-01-31,98500,Berlin,715,aws | azure | r | sql,Active
+1606,DE,L1,2018-05-09,"82,100",Remote,1075,tensorflow,Left
+1607,Engineering,L5,2023-03-28,94100,Remote,-1,,Left
+1608,Support,L3,2022-04-19,63900,Dubai,567,,Left
+1609,Data Science,L4,24 Jan 2012,100900,Paris,,,Active
+1610,Data Science,L1,04-22-2015,68900,Berlin,755,powerbi,Active
+1611,Data Engineering,L4,08/02/2026,223800,Berlin,851,spark/dbt/airflow/nlp/gcp,Active
+1612,Engineering,L4,02-06-2018,47700,London,233,spark | tensorflow,Active
+1613,Finance,L1,29/10/2018,237800,London,1405,,Active
+1614,Sales,L1,24 Mar 2023,55200,Algiers,323,nlp;airflow;python;sql,Active
+1615,Data Sci.,L4,2023-03-15,"134,400",Algiers,125,powerbi,Active
+1616,Engineering,L2,2020-05-04,"112,500",Remote,579,r | tableau | azure,ACTIVE
+1617,Product,L3,2025/07/31,56200,Algiers,575,tensorflow,Active
+1618,DE,L1,2020-09-12,102700,London,539,"spark, nlp, statistics, python",Active
+1619,Consulting,L1,20241206,66300,New York,1667,tableau/airflow/r/gcp/tensorflow,Active
+1620,Consulting,L4,2018/09/15,90200,Remote,1075,,Active
+1621,Sales,L1,2015-04-02,"85,700",Algiers,329,tableau;airflow;azure;nlp,Active
+1622,Consulting,L1,0000-00-00,"70,300",Paris,933,"nlp, tableau",Active
+1623,Data Science,L1,2020-03-09,68000,London,535,airflow;tensorflow;gcp;statistics;r,Active
+1624,Support,Manager,22/02/2025,92600,Paris,1711,,Left
+1625,Support,L2,21/01/2018,56300,Algiers,1684,r,Active
+1626,Consulting,L3,19 Sep 2022,"57,200",New York,1056,"aws,airflow,dbt,sql",active
+1627,Consulting ,L3,2019-11-07,"118,400",Algiers,0,"r,nlp,spark,tensorflow,airflow",Active
+1628,data science,L2,2023-11-22,95900,Remote,241,spark/sql/dbt,Active
+1629,Consulting,L1,2023-07-01,47900,Paris,1496,airflow/spark,Active
+1630,Product,L2,2022-04-15,54100,Berlin,NULL,N/A,Left
+1631,Sales,L1,2017-03-24,"34,400",Remote,517,nlp/tensorflow/python/statistics/pytorch,Left
+1632,Engineering,Manager,2018-01-27,"116,300",Remote,986,"tensorflow, gcp, python, powerbi, spark",active
+1633,Support,L4,14/01/2019,"106,400",Dubai,463,,Active
+1634,HR,L5,2024-02-15,-999,Dubai,1307,python | aws,Active
+1635,Consulting,L5,2020-12-19,104800,Algiers,337,dbt;powerbi;airflow;aws;python,Active
+1636,Data Sci.,L1,2014-07-12,178800,Dubai,1535,r;tableau,Terminated
+1637,Engineering,L4,2015/12/28,43700,New York,113,gcp/powerbi,Active
+1638,Support,L3,08-05-2016,"63,200",Dubai,601,python/sql/dbt,Left
+1639,Engineering,L5,2020-12-11,"43,300",London,748,sql/tensorflow/azure/spark/tableau,Active
+1640,Sales,Director,2023-04-16,-999,London,1774,powerbi,Active
+1641,Consulting,L2,2014-03-13,"77,800",Paris,1285,powerbi,ACTIVE
+1642,DS,L3,2022-08-30,68900,Remote,1782,azure | aws | powerbi,ACTIVE
+1643,Consulting,L2,02 Mar 2021,"88,500",Dubai,910,python | nlp,Active
+1644,Sales,Manager,2015-01-18,"64,700",New York,0,"tableau, dbt, tensorflow, aws",Active
+1645,Engineering,L2,2014-02-10,68800,Paris,734,aws | r,Active
+1646,Product ,L2,02/03/2014,90200,New York,51,"gcp,python,pytorch,tensorflow,aws",Active
+1647,Consulting,Manager,10 Jun 2023,"63,300",Remote,368,tableau,Active
+1648,Consulting,L1,2015-06-22,"67,000",Remote,676,,Active
+1649,data science,L3,11/11/2014,"75,900",Paris,1231,airflow | python,active
+1650,data engineering,L3,20180228,"83,800",Paris,379,gcp,Left
+1651,Marketing,L3,2021/07/12,102800,London,456,powerbi/r,Active
+1652,Finance,L1,2018-07-11,,Remote,1178,"sql, aws",Active
+1653,Consulting,L1,2020-07-27,"44,400",Remote,58,spark;tensorflow,Active
+1654,Product,L2,28/05/2017,141900,New York,1591,statistics/r/dbt/nlp/pytorch,Active
+1655,Data Science,L3,20180410,"82,800",New York,1737,,Active
+1656,Marketing,Director,16/08/2020,70800,New York,1456,statistics | powerbi,Active
+1657,Support,L4,,,Paris,1697,pytorch | powerbi | spark,Active
+1658,Data Science,L3,16/11/2022,"179,100",Dubai,295,azure | r | aws | python | nlp,ACTIVE
+1659,Support,L2,2024-06-26,207700,Algiers,387,"gcp, statistics, tableau, azure, aws",Left
+1660,Data Science,Manager,2016-11-06,"170,500",Berlin,1561,,Active
+1661,Support,L1,20131009,"84,800",Remote,430,"gcp,powerbi,aws,statistics,spark",Left
+1662,Data Engineering,Director,2013-05-15,92700,Dubai,1267,powerbi | r | python,Left
+1663,DS,Director,22/12/2021,146700,Remote,1045,,Active
+1664,Sales,Director,2018-05-09,73400,New York,535,"sql, spark",Active
+1665,Consulting,L2,2018-01-18,"100,400",Algiers,770,"airflow, tableau",Active
+1666,Data Sci.,L1,27/10/2022,88500,Remote,805,tensorflow | airflow,ACTIVE
+1667,Product,L3,2021-12-09,174100,Paris,1599,r;aws,Active
+1668,Data Engineering,L2,20250626,"143,600",Berlin,967,python/azure/aws/gcp/spark,active
+1669,Sales,L2,2024-11-26,,Algiers,769,gcp | python,Active
+1670,Sales,L3,01-21-2023,148700,Algiers,1207,nlp/python/gcp,Left
+1671,Data Science,L4,2021-08-17,80700,London,,sql;python,Active
+1672,Marketing,L2,2025-03-25,65000,Berlin,578,gcp;nlp;statistics,Active
+1673,Consulting,L2,2014-05-10,"72,100",Algiers,984,tableau | aws,ACTIVE
+1674,data sci.,L3,2026-02-02,85700,Paris,1112,azure/tableau/statistics/tensorflow,active
+1675,Consulting,L1,19/02/2018,59000,Berlin,204,statistics,Left
+1676,Sales,L4,2015-08-30,65700,Dubai,,aws | gcp | azure | pytorch,ACTIVE
+1677,Data Science,L5,2020-02-07,45400,London,805,,Active
+1678,Data Engineering,Manager,2025/03/08,58200,Paris,6,,Active
+1679,Consulting,L4,14/11/2013,88800,New York,1040,,Active
+1680,Support,L3,,,Berlin,1526,dbt;azure;python;statistics,Active
+1681,Data Engineering,Manager,29 Jun 2021,116500,Paris,1702,,Active
+1682,CONSULTING,L3,11/11/2021,96000,Berlin,1162,azure/r/dbt/sql/powerbi,ACTIVE
+1683,DE,L5,2022-07-09,43800,Algiers,529,nan,Left
+1684,DE ,L1,31/02/2023,"57,300",New York,1276,sql | dbt,Terminated
+1685,Support,L4,2023-03-31,74700,London,1169,,ACTIVE
+1686,DE,L1,2023-12-22,"118,800",Algiers,61,"tableau, gcp, tensorflow, aws",Active
+1687,DE,L1,2013-10-07,"64,700",Paris,1,gcp/azure/tensorflow,Active
+1688,Data Engineering,L3,2017-04-06,49600,Paris,1795,,ACTIVE
+1689,Sales,L1,26 May 2022,144300,Dubai,1569,aws;tableau,Active
+1690,Sales,L2,2024-02-03,"60,200",New York,728,python | statistics | nlp,Active
+1691,Consulting,L5,2017-05-26,"51,500",Berlin,571,"nlp, azure, r, powerbi",Active
+1692,support,L3,07-29-2020,88500,Remote,168,"python, gcp, powerbi, r",ACTIVE
+1693,Support,L4,11 Feb 2015,79200,Algiers,434,,Active
+1694,DS,L5,20241007,66200,New York,166,tensorflow,Active
+1695,Data Engineering,L3,25/09/2019,80800,Remote,185,"sql,azure,airflow,powerbi",Active
+1696,Data Engineering,VP,2013-05-28,55800,Paris,1542,azure/aws,Active
+1697,Product,L2,2020-06-12,"65,900",New York,1414,aws;azure,Active
+1698, Data Engineering,L1,2015-11-27,"79,700",London,1425,statistics/pytorch/aws/gcp,Left
+1699,Data Engineering,L2,2018-09-26,35800,Remote,102,airflow,Active
+1700,Consulting,L4,2017/02/12,118400,Algiers,665,tableau | statistics | spark | gcp | tensorflow,Left
+1701,Consulting,L1,26 May 2024,46700,New York,1113,airflow,Active
+1702,Product,L3,2024-06-27,55500,Paris,,"dbt,spark,gcp,powerbi,nlp",Active
+1703,Consulting,L3,2014-04-19,120600,New York,568,,Left
+1704,DE,L5,,101500,Dubai,734,aws;gcp,ACTIVE
+1705,Sales,Manager,2018-01-02,83700,New York,1281,r;airflow;spark,Active
+1706,Customer Support,L2,2024-08-09,40800,Dubai,1523,tableau | tensorflow,Active
+1707,Marketing,L2,2015-12-09,63400,Remote,1739,"spark, python, powerbi",Left
+1708,Sales,L4,2022-05-04,74100,Remote,1276,,Active
+1709,Consulting,Manager,2012-09-19,"76,300",Algiers,495,nlp,Active
+1710,Data Science,L1,12-31-2016,127600,Algiers,1634,dbt/sql/python/gcp,Left
+1711,Marketing,L4,2015-12-18,179500,London,1116,"r,nlp,python,gcp",Active
+1712,Support,L2,2022-08-04,103400,London,,aws/tableau/pytorch/powerbi/python,Active
+1713,Data Science,L1,2021-01-06,65300,Paris,667,nlp;spark;azure,Active
+1714,Consulting ,L2,2019-09-19,131400,London,1003,"azure,python,pytorch,nlp,spark",Active
+1715,Sales,L5,2025-09-22,"63,800",New York,917,spark;dbt;python,Active
+1716,data science,L4,2018-03-05,28300,Paris,1317,pytorch,Active
+1717,Finance,L3,2019-12-17,49000,London,150,tensorflow/powerbi/aws/python,Active
+1718, support,L4,2019-01-01,31300,Berlin,975,"pytorch, tableau",Left
+1719,DE,L2,0000-00-00,"69,300",London,368,gcp | statistics | powerbi,Active
+1720,Marketing,L2,2016-08-10,75300,Remote,290,aws/azure/tableau/powerbi/dbt,Active
+1721,Engineering,Manager,11-22-2020,42700,Algiers,1430,NULL,Active
+1722,data engineering,L1,20131020,57400,Algiers,973,"aws, pytorch, dbt, sql",Active
+1723,Consulting,Manager,2022-10-11,45700,London,621,powerbi;r;dbt,Active
+1724,Engineering,L5,2020-09-15,76800,Paris,,airflow,Active
+1725,Consulting,L4,2021-07-31,57400,Paris,2,,Active
+1726,Marketing,L3,2024/01/10,121100,New York,1643,N/A,Active
+1727,data science,L5,2019-02-18,86500,London,578,python | aws,Active
+1728,support,L1,2023-08-21,153600,London,211,r;spark,Active
+1729,Sales,L3,2023-01-16,"67,400",Algiers,1206,python | gcp | sql | dbt | airflow,Active
+1730,Data Eng,L2,2015-06-11,,London,1527,azure,Active
+1731,support,L3,31/12/2015,"80,900",Dubai,1749,,Active
+1732,Data Science,L4,05-28-2018,,Berlin,1356,dbt,Active
+1733,DE,L2,2013-05-28,"211,800",New York,1538,"python,spark,tensorflow,airflow",Active
+1734,Data Engineering,L1,2020-02-22,38900,Remote,565,"gcp,r,airflow,statistics",Active
+1735,Data Science,L3,16 Jun 2025,64800,Remote,1363,statistics,Active
+1736,Data Science,Director,2023/11/01,"41,500",New York,18,,Active
+1737,Data Engineering,L4,2022-09-30,38700,Algiers,1673,N/A,Active
+1738,Data Science,L3,11-24-2014,,Remote,1444,tableau;pytorch;sql;statistics,ACTIVE
+1739,Data Science,Director,2013/12/13,103400,Dubai,,"r, dbt, aws",Active
+1740,Data Sci.,L5,2018-01-26,47500,Berlin,1680,gcp | aws | nlp | statistics,Active
+1741,Product,L4,2025-09-27,"73,000",Dubai,935,N/A,Active
+1742,Data Science,L2,2023-03-21,115500,Remote,580,,Active
+1743,support,L3,2014-02-23,97300,Paris,972,"python, tableau, azure, tensorflow, aws",active
+1744,Data Science,L2,2019-09-13,95400,Paris,100,spark;r;tensorflow;aws,Active
+1745,data science,L5,03 Aug 2026,131300,Paris,1700,powerbi | r | nlp | spark,ACTIVE
+1746,Consulting,L2,2018/08/02,153900,Dubai,914,pytorch;azure,Active
+1747,Consulting,L4,31/10/2020,"49,000",New York,4,,active
+1748,Consulting,Manager,2017/08/23,98100,Paris,1087,,Active
+1749,Support,L3,1970-01-01,72500,London,929,python;airflow;tensorflow;azure,Active
+1750,Data Engineering,L1,25/08/2019,76200,London,1780,,Active
+1751,Data Science ,L1,20141014,44200,Paris,1385,"airflow, powerbi, gcp, aws, pytorch",active
+1752,Product,L4,20251125,"65,300",Algiers,493,nlp | aws | statistics,ACTIVE
+1753,Data Science,L2,2024-09-09,68200,Remote,69,,Active
+1754,HR,L1,1970-01-01,"143,200",Berlin,790,spark | pytorch | nlp | statistics,Active
+1755,Sales,L2,,"50,900",Dubai,1482,dbt,On Leave
+1756,Data Engineering,L3,2021-07-06,31100,New York,1309,,Active
+1757,DE,L3,01/12/2017,"80,600",Paris,1520,r;tensorflow;powerbi;spark,Active
+1758,Consulting,L1,2022-01-07,48900,Algiers,1496,pytorch,Active
+1759, Sales,L3,2012-09-15,"76,400",Dubai,943,,Active
+1760,Marketing,L2,31/01/2023,"105,300",Dubai,1450,tensorflow;gcp,Active
+1761,Data Engineering,L3,2012-05-01,"77,700",New York,1492,pytorch;sql;statistics;dbt;aws,active
+1762,Engineering,Manager,27/11/2014,,London,187,,Active
+1763,Data Science,L1,2022-10-05,75900,London,257,statistics;sql,Active
+1764,Data Science,L3,2017-02-15,113400,London,424,pytorch;dbt;aws;sql,Active
+1765,Consulting,L1,24/01/2015,50900,Algiers,1698,"gcp, sql, aws, azure",Active
+1766,Marketing,L1,1970-01-01,"108,200",Algiers,1544,airflow/gcp,Active
+1767,Consulting,L3,2020-11-10,54100,Algiers,88,,Active
+1768,HR,L4,2016-03-31,"102,800",Paris,1669,statistics/dbt,Active
+1769,Consulting,L3,2022-09-01,43600,Dubai,68,"r,dbt,spark",Active
+1770,Product,Manager,2013-12-20,100400,Berlin,1383,sql,Active
+1771,Product,L5,2019-04-03,77600,Berlin,944,"r,tableau,tensorflow,dbt,statistics",active
+1772,Customer Support,L1,2014-10-15,84000,Paris,1160,"r, airflow",Left
+1773,Sales,L3,06/09/2021,118600,Berlin,1324,,ACTIVE
+1774,Consulting ,L3,2016-01-06,"58,200",Berlin,1567,,Left
+1775,Marketing,L3,07-23-2015,80000,New York,1261,spark,Active
+1776,Sales,L2,2015-10-11,"91,200",Remote,976,spark/nlp/sql/dbt/airflow,Active
+1777,data engineering,Director,20240123,71700,Dubai,,,Active
+1778,Engineering,L3,2024-10-10,107700,Algiers,1740,r/nlp,active
+1779, Support,L5,2015-01-15,92200,Berlin,0,"python, pytorch, sql, aws",Active
+1780,Sales,L3,2014-04-25,64100,Algiers,1124,,Active
+1781,Support,L5,2020-09-16,133800,Paris,1094,"powerbi, tensorflow",Active
+1782,Data Engineering,L2,20210621,"101,200",Algiers,535,"azure, airflow, sql, powerbi",Active
+1783,Consulting,L1,2024-04-29,57700,Berlin,1531,"nlp,spark,azure",Active
+1784,Data Science,L3,2024-02-14,57500,Dubai,1293,statistics;gcp;nlp;tableau,Active
+1785,Product,L3,09-12-2023,"74,000",London,209,spark/nlp/aws/statistics,active
+1786,support,L1,2012-08-20,96700,New York,,"r, powerbi, gcp, statistics, python",Active
+1787,Product,L4,03/10/2012,33300,Dubai,1767,gcp/airflow,Active
+1788,Data Engineering,Manager,2014-10-02,58700,Dubai,1308,,Active
+1789,Marketing,Manager,01 Jun 2017,"64,200",Algiers,1586,"tensorflow,pytorch,powerbi,airflow,gcp",Active
+1790,Data Engineering,L2,2022/11/22,45500,Paris,1405,airflow/pytorch,ACTIVE
+1791,Data Engineering,L2,2024-07-28,"53,700",London,1612,NULL,Active
+1792,Marketing,Manager,2022-08-09,,Paris,-999,"statistics, gcp, dbt, pytorch",Left
+1793,Support,VP,07-20-2024,"66,500",Paris,655,"tableau, pytorch, tensorflow, statistics, spark",ACTIVE
+1794,Engineering,L1,29/06/2017,NULL,Berlin,842,nlp;r;dbt,Left
+1795,Sales,L1,21/05/2021,"46,600",Paris,1705,,Active
+1796,Data Engineering,L1,2014-01-02,74200,Dubai,1253,dbt/airflow/tableau/nlp/tensorflow,Terminated
+1797,Consulting,L3,2013-08-07,"44,300",Dubai,255,"r, airflow",Active
+1798,Product,L5,03-07-2024,144900,Algiers,698,,Active
+1799,consulting,L1,2017-12-17,162300,Berlin,141,python,Active
+1800,Support,L4,2022-09-21,66900,Algiers,1620,gcp,ACTIVE
+1491,Consulting,L1,2019-11-05,117100,Remote,1610,python;pytorch,active
+1161,Consulting,L3,22 Nov 2025,159400,Dubai,159,,Active
+424,CONSULTING ,L3,12/10/2015,40000,London,1780,n/a,Active
+1784,Data Science,L3,2024-02-14,57500,Dubai,1293,statistics;gcp;nlp;tableau,Active
+1213,Engineering,L3,2023-06-19,80200,New York,383,"spark, dbt, nlp",Left
+1434,DATA SCIENCE ,L5,2018-03-09,137000,Dubai,1768,"tensorflow, nlp, sql",Active
+1050, Product,L4,2013-02-03,85000,London,518,powerbi | dbt,Left
+506,Marketing,L1,2020-10-10,48500,Remote,1239,N/A,active
+311,DATA ENGINEERING ,L3,2014-05-13,"64,400",Berlin,677,"tensorflow, nlp",Active
+1256,Data Engineering,L3,2012/03/02,70900,Algiers,1462,spark,Active
+155,DATA ENGINEERING ,L1,2014-09-24,98300,New York,346,"spark, nlp, tableau, aws, r",Left
+487,Data Engineering,L5,19/04/2012,"104,000",Berlin,1396,r,active
+1405,Data Engineering,Director,2014-08-02,"96,100",Remote,717,,Active
+1694,DS ,L5,20241007,66200,New York,166,tensorflow,Active
+845,Engineering,L3,16/06/2021,50000,Paris,530,,Active
+835,Marketing,L2,2014-08-19,92700,Paris,1025,spark/statistics,Left
+214,Data Sci.,L4,2020-05-05,NA,Algiers,1391,powerbi/aws/tableau/python/sql,Active
+1535,DATA ENGINEERING ,L3,2020-08-11,37000,Berlin,1646,aws;python;gcp,Active
