@@ -1,72 +1,99 @@
 import os
 import csv
-from datetime import datetime
+from datetime import datetime, timezone
 import pandas as pd
 
-# ==========================================================
-# TODO 1: Configure your input & bronze output folders
-# ==========================================================
-RAW_INPUT_DIR = "data/raw"       # Where your original downloaded files sit
-BRONZE_DIR = "data/bronze"       # Output folder for raw Bronze files
-
-# Map logical table names to filenames (set sep=None to auto-detect , or ;)
-SOURCE_FILES = {
-    "employees":       {"file": "employees.csv",       "sep": None},
-    "projects":        {"file": "projects.csv",        "sep": None},
-    "timesheets":      {"file": "timesheets.csv",      "sep": ";"},   # Known ; delimiter
-    "invoices":        {"file": "invoices.csv",        "sep": None},
-    "support_tickets": {"file": "support_tickets.csv", "sep": None},
-    "usage_events":    {"file": "usage_events.csv",    "sep": None},
-    # "clients":       {"file": "clients.csv",         "sep": None}, # Uncomment when ready
-}
+RAW_DIR = "data-incoming"
+BRONZE_DIR = "data/bronze"
+BRONZE_USAGE_DIR = os.path.join(BRONZE_DIR, "usage_events")
 
 
 def detect_delimiter(filepath: str) -> str:
-    """Auto-detects comma, semicolon, or tab delimiter from the first line."""
-    with open(filepath, "r", encoding="utf-8", errors="replace") as f:
-        sample = f.readline()
+    """Detects whether a CSV uses ';' or ',' based on the header line."""
+    with open(filepath, "r", encoding="utf-8-sig", errors="replace") as f:
+        header = f.readline()
+
     try:
-        return csv.Sniffer().sniff(sample, delimiters=",;\t|").delimiter
+        return csv.Sniffer().sniff(header, delimiters=",;\t|").delimiter
     except csv.Error:
-        return ","
+        return ";" if header.count(";") > header.count(",") else ","
 
 
-def extract_file(table_name: str, filepath: str, sep: str | None = None) -> pd.DataFrame:
-    """Extracts a raw file into a DataFrame without altering raw values."""
-    ext = os.path.splitext(filepath)[1].lower()
+def extract_single_csv(in_path: str, out_path: str) -> tuple[int, list[str], str]:
+    """Reads a raw CSV strictly as text and writes it to Bronze with audit metadata."""
+    sep = detect_delimiter(in_path)
 
-    if ext == ".json":
-        df = pd.read_json(filepath, dtype=str)
-    elif ext in (".xlsx", ".xls"):
-        df = pd.read_excel(filepath, dtype=str)
-    else:
-        delimiter = sep if sep else detect_delimiter(filepath)
-        df = pd.read_csv(filepath, sep=delimiter, dtype=str, keep_default_na=False)
+    df = pd.read_csv(
+        in_path,
+        sep=sep,
+        dtype=str,
+        keep_default_na=False,   # Keeps 'NA', 'nan', '' as literal raw strings
+        encoding="utf-8-sig",
+        encoding_errors="replace"
+    )
 
-    # Add Bronze audit metadata
-    df["_ingested_at"] = datetime.utcnow().isoformat()
-    df["_source_file"] = os.path.basename(filepath)
-    return df
+    df["_ingested_at"] = datetime.now(timezone.utc).isoformat()
+    df["_source_file"] = os.path.basename(in_path)
+
+    os.makedirs(os.path.dirname(out_path), exist_ok=True)
+    # Standardize output CSV delimiter to comma while keeping raw cell values intact
+    df.to_csv(out_path, index=False, encoding="utf-8")
+
+    return len(df), list(df.columns), sep
 
 
-def run_bronze_extract():
+def run_bronze_extraction():
+    if not os.path.exists(RAW_DIR):
+        raise FileNotFoundError(f"Input folder not found: {RAW_DIR}")
+
     os.makedirs(BRONZE_DIR, exist_ok=True)
-    print("=== BRONZE EXTRACT STARTED ===")
+    os.makedirs(BRONZE_USAGE_DIR, exist_ok=True)
 
-    for table_name, cfg in SOURCE_FILES.items():
-        in_path = os.path.join(RAW_INPUT_DIR, cfg["file"])
-        if not os.path.exists(in_path):
-            print(f"[SKIP] File not found: {in_path}")
+    print("=== BRONZE EXTRACTION STARTED ===")
+    total_files = 0
+    total_rows = 0
+    usage_schemas = {}
+
+    for fname in sorted(os.listdir(RAW_DIR)):
+        in_path = os.path.join(RAW_DIR, fname)
+
+        # Safely skip directories (e.g. 'place'), non-CSV files, or empty 0-byte files
+        if not os.path.isfile(in_path):
+            print(f"[SKIP] Not a file: {fname}")
+            continue
+        if not fname.lower().endswith(".csv"):
+            print(f"[SKIP] Non-CSV file: {fname}")
+            continue
+        if os.path.getsize(in_path) == 0:
+            print(f"[SKIP] Empty file (0 bytes): {fname}")
             continue
 
-        df = extract_file(table_name, in_path, cfg.get("sep"))
-        out_path = os.path.join(BRONZE_DIR, f"{table_name}.csv")
-        df.to_csv(out_path, index=False)
+        # Route monthly usage_events files into data/bronze/usage_events/
+        if fname.startswith("usage_events_"):
+            out_path = os.path.join(BRONZE_USAGE_DIR, fname)
+        else:
+            out_path = os.path.join(BRONZE_DIR, fname)
 
-        print(f"[OK] {table_name}: {len(df)} rows | {len(df.columns)} cols -> {out_path}")
+        row_count, cols, sep = extract_single_csv(in_path, out_path)
+        total_files += 1
+        total_rows += row_count
 
-    print("=== BRONZE EXTRACT COMPLETE ===")
+        if fname.startswith("usage_events_"):
+            usage_schemas.setdefault(tuple(cols[:-2]), []).append(fname)
+
+        print(f"[OK] {fname:<28} | sep='{sep}' | rows={row_count:>8,} | cols={len(cols)}")
+
+    print("\n=== EXTRACTION SUMMARY ===")
+    print(f"Files extracted : {total_files}")
+    print(f"Total rows      : {total_rows:,}")
+
+    if len(usage_schemas) > 1:
+        print("\n[INFO] Multiple schemas detected in usage_events (kept raw in Bronze):")
+        for idx, (schema_cols, fnames) in enumerate(usage_schemas.items(), start=1):
+            print(f"  Schema {idx} ({len(fnames)} files, e.g. {fnames[0]}): {list(schema_cols)}")
+
+    print("=== BRONZE EXTRACTION COMPLETE ===")
 
 
 if __name__ == "__main__":
-    run_bronze_extract()
+    run_bronze_extraction()
