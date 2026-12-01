@@ -3,9 +3,9 @@ import csv
 from datetime import datetime, timezone
 import pandas as pd
 
-RAW_DIR = "data-incoming"
-BRONZE_DIR = "data/bronze"
-BRONZE_USAGE_DIR = os.path.join(BRONZE_DIR, "usage_events")
+INCOMING_DIR = "data-incoming"
+RAW_STAGE_DIR = "data/raw"
+RAW_USAGE_DIR = os.path.join(RAW_STAGE_DIR, "usage_events")
 
 
 def detect_delimiter(filepath: str) -> str:
@@ -20,7 +20,7 @@ def detect_delimiter(filepath: str) -> str:
 
 
 def extract_single_csv(in_path: str, out_path: str) -> tuple[int, list[str], str]:
-    """Reads a raw CSV strictly as text and writes it to Bronze with audit metadata."""
+    """Reads a raw CSV strictly as text and writes it to the raw staging folder with audit metadata."""
     sep = detect_delimiter(in_path)
 
     df = pd.read_csv(
@@ -42,20 +42,20 @@ def extract_single_csv(in_path: str, out_path: str) -> tuple[int, list[str], str
     return len(df), list(df.columns), sep
 
 
-def run_bronze_extraction():
-    if not os.path.exists(RAW_DIR):
-        raise FileNotFoundError(f"Input folder not found: {RAW_DIR}")
+def run_extraction():
+    if not os.path.exists(INCOMING_DIR):
+        raise FileNotFoundError(f"Input folder not found: {INCOMING_DIR}")
 
-    os.makedirs(BRONZE_DIR, exist_ok=True)
-    os.makedirs(BRONZE_USAGE_DIR, exist_ok=True)
+    os.makedirs(RAW_STAGE_DIR, exist_ok=True)
+    os.makedirs(RAW_USAGE_DIR, exist_ok=True)
 
-    print("=== BRONZE EXTRACTION STARTED ===")
+    print("=== DATA EXTRACTION STARTED ===")
     total_files = 0
     total_rows = 0
     usage_schemas = {}
 
-    for fname in sorted(os.listdir(RAW_DIR)):
-        in_path = os.path.join(RAW_DIR, fname)
+    for fname in sorted(os.listdir(INCOMING_DIR)):
+        in_path = os.path.join(INCOMING_DIR, fname)
 
         # Safely skip directories (e.g. 'place'), non-CSV files, or empty 0-byte files
         if not os.path.isfile(in_path):
@@ -68,11 +68,11 @@ def run_bronze_extraction():
             print(f"[SKIP] Empty file (0 bytes): {fname}")
             continue
 
-        # Route monthly usage_events files into data/bronze/usage_events/
+        # Route monthly usage_events files into data/raw/usage_events/
         if fname.startswith("usage_events_"):
-            out_path = os.path.join(BRONZE_USAGE_DIR, fname)
+            out_path = os.path.join(RAW_USAGE_DIR, fname)
         else:
-            out_path = os.path.join(BRONZE_DIR, fname)
+            out_path = os.path.join(RAW_STAGE_DIR, fname)
 
         row_count, cols, sep = extract_single_csv(in_path, out_path)
         total_files += 1
@@ -88,12 +88,12 @@ def run_bronze_extraction():
     print(f"Total rows      : {total_rows:,}")
 
     if len(usage_schemas) > 1:
-        print("\n[INFO] Multiple schemas detected in usage_events (kept raw in Bronze):")
+        print("\n[INFO] Multiple schemas detected in usage_events (kept raw in staging):")
         for idx, (schema_cols, fnames) in enumerate(usage_schemas.items(), start=1):
             print(f"  Schema {idx} ({len(fnames)} files, e.g. {fnames[0]}): {list(schema_cols)}")
 
-    print("=== BRONZE EXTRACTION COMPLETE ===")
+    print("=== DATA EXTRACTION COMPLETE ===")
 
 
 if __name__ == "__main__":
-    run_bronze_extraction()
+    run_extraction()

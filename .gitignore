@@ -1,0 +1,15 @@
+# Generated ETL data folders (regenerate locally with extraction.py & trasformation.py)
+data/raw/
+data/transformed/
+data/rejected/
+data/bronze/
+data/silver/
+data/quarantine/
+
+# Secrets & Python cache
+.env
+__pycache__/
+*.pyc
+*.rar
+*.7z
+data/*.zip
