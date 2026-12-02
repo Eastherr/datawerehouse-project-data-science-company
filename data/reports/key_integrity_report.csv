@@ -1,0 +1,11 @@
+table_name,fk_column,total_rows,missing_fk_count,orphan_fk_count,action
+employees,manager_id,1800,63,20,Map to Unknown member (-1) in Oracle DW
+projects,lead_employee_id,180000,5409,3565,Map to Unknown member (-1) in Oracle DW
+timesheets,employee_id,250000,0,0,Map to Unknown member (-1) in Oracle DW
+timesheets,project_id,250000,4946,6638,Map to Unknown member (-1) in Oracle DW
+invoices,project_id,600000,335444,7242,Map to Unknown member (-1) in Oracle DW
+support_tickets,agent_id,140000,4195,1373,Map to Unknown member (-1) in Oracle DW
+projects,client_id,180000,1810,0,Map missing to Unknown client (-1)
+invoices,client_id,600000,5991,0,Map missing to Unknown client (-1)
+support_tickets,client_id,140000,1375,0,Map missing to Unknown client (-1)
+usage_events,client_id,1899989,9656,0,Map missing to Unknown client (-1)
