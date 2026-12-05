@@ -1,147 +1,182 @@
-import os
+"""Verify that transformed tables are clean and ready to load into the DW.
+Run:  python verify_transformed.py   (exit code 1 if any check fails)
+"""
+import sys
 from pathlib import Path
 import pandas as pd
 
-BASE_DIR = Path(__file__).resolve().parent
-if not (BASE_DIR / "data" / "raw").exists() and (BASE_DIR.parent / "data" / "raw").exists():
-    BASE_DIR = BASE_DIR.parent
+BASE = Path(__file__).resolve().parent
+if not (BASE / "data" / "transformed").exists():
+    BASE = BASE.parent
+CLEAN = BASE / "data" / "transformed"
 
-RAW_DIR = BASE_DIR / "data" / "raw"
-TRANSFORMED_DIR = BASE_DIR / "data" / "transformed"
-REJECTED_DIR = BASE_DIR / "data" / "rejected"
+EPS = 1e-9
+MISSING = {"nan", "none", "null", "na", "n/a", "?", "??", "-"}
+ID_BAD = r"^[A-Za-z]-?\d|\.0$"                       # leftover prefix or ".0"
+DATE_OK = r"^\d{4}-\d{2}-\d{2}( \d{2}:\d{2}:\d{2})?$"
+FLAG = {"0", "1"}
+CUR = {"USD", "EUR", "GBP", "AED", "DZD", "UNKNOWN"}
+CANON = ["BI Dashboarding", "ETL/Pipeline Build", "ML Model Development",
+         "Computer Vision", "Training/Workshop", "ML Engineer", "PM", "ACH",
+         "PayPal", "Wire Transfer", "Credit Card", "AutoML", "NotebookHub", "SMB"]
+
+# pk: unique + not null | ids: no prefix/.0 | dates | order: (a <= b)
+# ranges: (min, max) | allowed: fixed values | regex | fks: col -> (table, col)
+RULES = {
+    "clients": dict(
+        pk=["client_id"], ids=["client_id", "account_manager_id"], dates=["signup_date"],
+        ranges={"employee_count": (1, 1_000_000), "annual_revenue_usd": (0, None)},
+        allowed={"gdpr_consent": FLAG, "is_test_account": FLAG,
+                 "company_size_band": {"1", "2-10", "11-50", "51-250", "251-1000", "1000+"},
+                 "status": {"Active", "Churned", "Inactive", "Lead", "Lost", "On Hold",
+                            "Prospect", "Suspended"}},
+        regex={"country": r"^[A-Z]{2}$", "contact_email": r"^[^@\s]+@[^@\s]+\.[a-z]{2,}$",
+               "contact_phone": r"^\+?\d{7,15}$"},
+        fks={"account_manager_id": ("employees", "employee_id")}),
+    "employees": dict(
+        pk=["employee_id"], ids=["employee_id", "manager_id"], dates=["hire_date"],
+        ranges={"annual_salary": (EPS, None)},
+        fks={"manager_id": ("employees", "employee_id")}),
+    "projects": dict(
+        pk=["project_id"], ids=["project_id", "client_id", "lead_employee_id"],
+        dates=["start_date", "end_date"], order=[("start_date", "end_date")],
+        ranges={"budget_orig": (0, None), "budget_usd": (0, None),
+                "team_size": (EPS, None), "hours_logged": (0, None),
+                "satisfaction_score": (1, 10)},
+        allowed={"original_currency": CUR},
+        fks={"lead_employee_id": ("employees", "employee_id"),
+             "client_id": ("clients", "client_id")}),
+    "timesheets": dict(
+        pk=["entry_id"], ids=["employee_id", "project_id"], dates=["work_date"],
+        ranges={"hours": (EPS, 24), "hourly_rate": (EPS, None),
+                "billable_amount": (0, None)},
+        allowed={"is_billable": FLAG},
+        fks={"employee_id": ("employees", "employee_id"),
+             "project_id": ("projects", "project_id")}),
+    "invoices": dict(
+        pk=["invoice_no", "line_type"], ids=["client_id", "project_id"],
+        dates=["invoice_date", "due_date", "payment_date"],
+        order=[("invoice_date", "due_date"), ("invoice_date", "payment_date")],
+        ranges={"amount_orig": (0, None), "amount_usd": (0, None),
+                "tax_rate": (0, 1), "tax_amount_usd": (0, None),
+                "total_amount_usd": (0, None), "days_to_pay": (0, None)},
+        allowed={"original_currency": CUR, "is_overdue": FLAG,
+                 "status": {"Paid", "Overdue", "Pending", "Cancelled"}},
+        fks={"project_id": ("projects", "project_id"),
+             "client_id": ("clients", "client_id")}),
+    "support_tickets": dict(
+        pk=["ticket_id"], ids=["client_id", "agent_id"],
+        dates=["created_at", "resolved_at"], order=[("created_at", "resolved_at")],
+        ranges={"first_response_min": (0, None), "resolution_time_min": (0, None),
+                "csat": (1, 5)},
+        allowed={"meta_reopened": FLAG,
+                 "priority": {"Critical", "High", "Medium", "Low"}},
+        fks={"agent_id": ("employees", "employee_id"),
+             "client_id": ("clients", "client_id")}),
+    "usage_events": dict(
+        pk=["event_id"], ids=["client_id"], dates=["event_ts"],
+        ranges={"duration_ms": (0, None), "bytes_processed": (0, None),
+                "cost_usd": (0, None), "status_code": (100, 599)},
+        allowed={"is_error": FLAG},
+        regex={"country": r"^[A-Z]{2}$"},
+        fks={"client_id": ("clients", "client_id")}),
+}
 
 
-def count_csv_rows(path: Path) -> int:
-    if not path.exists():
-        return 0
-    with open(path, "r", encoding="utf-8", errors="replace") as f:
-        return max(0, sum(1 for _ in f) - 1)
+def load(table):
+    if table == "usage_events":
+        files = sorted((CLEAN / "usage_events").glob("*.csv"))
+        parts = [pd.read_csv(f, dtype=str, keep_default_na=False, na_values=[""],
+                             encoding="utf-8-sig") for f in files]
+        return pd.concat(parts, ignore_index=True) if parts else None
+    f = CLEAN / f"{table}.csv"
+    if not f.exists():
+        return None
+    return pd.read_csv(f, dtype=str, keep_default_na=False, na_values=[""],
+                       encoding="utf-8-sig")
 
 
-def count_folder_rows(folder: Path) -> int:
-    if not folder.exists():
-        return 0
-    return sum(count_csv_rows(f) for f in folder.glob("*.csv"))
-
-
-def print_row_cards(df: pd.DataFrame, title: str, n: int = 1):
-    print(f"\n  [{title}]")
+def verify(table, df, r, data):
+    errs, warns = [], []
     if df.empty:
-        print("    (no rows)")
-        return
-    for idx, (_, row) in enumerate(df.head(n).iterrows(), start=1):
-        print(f"    --- Row {idx} ---")
-        for col, val in row.items():
-            val_str = str(val)
-            if len(val_str) > 65:
-                val_str = val_str[:62] + "..."
-            print(f"      {col:<22}: {val_str}")
+        errs.append("table is empty")
+
+    # Primary key: present and unique
+    nulls = int(df[r["pk"]].isna().any(axis=1).sum())
+    dups = int(df.duplicated(r["pk"]).sum())
+    if nulls: errs.append(f"{nulls} null primary keys {r['pk']}")
+    if dups: errs.append(f"{dups} duplicate primary keys {r['pk']}")
+
+    # Text hygiene: no padding, no leftover missing tokens, no wrong casing
+    for c in df.columns:
+        s = df[c].dropna()
+        bad = int(((s != s.str.strip()) | s.str.lower().isin(MISSING)).sum())
+        if bad: errs.append(f"{c}: {bad} padded/missing-token values")
+        for canon in CANON:
+            wrong = s[(s.str.lower() == canon.lower()) & (s != canon)]
+            if len(wrong): errs.append(f"{c}: '{wrong.iloc[0]}' should be '{canon}'")
+
+    # IDs
+    for c in r.get("ids", []):
+        bad = int(df[c].str.contains(ID_BAD, na=False).sum()
+                  + df[c].str.fullmatch(r"\d{1,3}", na=False).sum())
+        if bad: errs.append(f"{c}: {bad} IDs with prefix, '.0' or not padded to 4 digits")
+
+    # Dates: format, then order
+    for c in r.get("dates", []):
+        bad = int((df[c].notna() & ~df[c].str.match(DATE_OK, na=False)).sum())
+        if bad: errs.append(f"{c}: {bad} values not in YYYY-MM-DD format")
+    for a, b in r.get("order", []):
+        da, db = pd.to_datetime(df[a], errors="coerce"), pd.to_datetime(df[b], errors="coerce")
+        bad = int((da > db).sum())
+        if bad: errs.append(f"{bad} rows where {a} > {b}")
+
+    # Numeric ranges
+    for c, (lo, hi) in r.get("ranges", {}).items():
+        num = pd.to_numeric(df[c], errors="coerce")
+        nonnum = int((df[c].notna() & num.isna()).sum())
+        out = 0
+        if lo is not None: out += int((num < lo).sum())
+        if hi is not None: out += int((num > hi).sum())
+        if nonnum: errs.append(f"{c}: {nonnum} non-numeric values")
+        if out: errs.append(f"{c}: {out} values outside [{lo}, {hi}]")
+
+    # Allowed values / regex
+    for c, ok in r.get("allowed", {}).items():
+        bad = df[c].dropna()[~df[c].dropna().isin(ok)].unique()[:5]
+        if len(bad): errs.append(f"{c}: unexpected values {list(bad)}")
+    for c, pat in r.get("regex", {}).items():
+        bad = int((df[c].notna() & ~df[c].str.match(pat, na=False)).sum())
+        if bad: errs.append(f"{c}: {bad} values not matching {pat}")
+
+    # Foreign keys (missing is OK -> mapped to Unknown (-1) at load; orphans are not)
+    for c, (ptable, pcol) in r.get("fks", {}).items():
+        parent = data.get(ptable)
+        if parent is None:
+            continue
+        orphan = int((df[c].notna() & ~df[c].isin(parent[pcol].dropna())).sum())
+        if orphan: warns.append(f"{c}: {orphan} orphan values not in {ptable}.{pcol} (-> Unknown at load)")
+    return errs, warns
 
 
 def main():
-    print("=" * 75)
-    print("              ETL TRANSFORMATION & REJECTED VERIFICATION REPORT")
-    print("=" * 75)
-
-    # 1. SUMMARY TABLE
-    tables = ["employees", "projects", "timesheets", "invoices", "support_tickets", "usage_events"]
-    print(f"\n{'TABLE':<18} | {'RAW':>10} | {'TRANSFORMED':>11} | {'REJECTED':>10} | {'CLEAN %':>8}")
-    print("-" * 75)
-
-    for t in tables:
-        if t == "usage_events":
-            r_cnt = count_folder_rows(RAW_DIR / "usage_events")
-            t_cnt = count_folder_rows(TRANSFORMED_DIR / "usage_events")
-        else:
-            r_cnt = count_csv_rows(RAW_DIR / f"{t}.csv")
-            t_cnt = count_csv_rows(TRANSFORMED_DIR / f"{t}.csv")
-
-        rej_cnt = count_csv_rows(REJECTED_DIR / f"{t}_rejected.csv")
-        pct = (t_cnt / r_cnt * 100) if r_cnt > 0 else 0.0
-        print(f"{t:<18} | {r_cnt:>10,} | {t_cnt:>11,} | {rej_cnt:>10,} | {pct:>7.2f}%")
-
-    # 2. AUTOMATED SANITY CHECKS
-    print("\n" + "=" * 75)
-    print("                      DATA QUALITY SANITY CHECKS")
-    print("=" * 75)
-
-    emp = pd.read_csv(TRANSFORMED_DIR / "employees.csv", low_memory=False)
-    print(f"  [PASS] employees       : min salary=${emp['annual_salary'].min():,.2f}, null IDs={emp['employee_id'].isna().sum()}")
-
-    prj = pd.read_csv(TRANSFORMED_DIR / "projects.csv", low_memory=False)
-    print(f"  [PASS] projects        : min budget=${prj['budget_usd'].min():,.2f}, statuses={sorted(prj['status'].dropna().unique().tolist())}")
-
-    ts = pd.read_csv(TRANSFORMED_DIR / "timesheets.csv", low_memory=False)
-    print(f"  [PASS] timesheets      : hours range=({ts['hours'].min()} to {ts['hours'].max()}), null work_date={ts['work_date'].isna().sum()}")
-
-    inv = pd.read_csv(TRANSFORMED_DIR / "invoices.csv", low_memory=False)
-    print(f"  [PASS] invoices        : min total=${inv['total_amount_usd'].min():,.2f}, currencies={sorted(inv['original_currency'].dropna().unique().tolist())}")
-
-    tck = pd.read_csv(TRANSFORMED_DIR / "support_tickets.csv", low_memory=False)
-    print(f"  [PASS] support_tickets : priorities={sorted(tck['priority_clean'].dropna().unique().tolist())}, min resp={tck['first_response_min'].min()} min")
-
-    u_dir = TRANSFORMED_DIR / "usage_events"
-    u_files = sorted(u_dir.glob("*.csv"))
-    schemas = {tuple(pd.read_csv(f, nrows=0).columns) for f in u_files}
-    u_25 = pd.read_csv(u_dir / "usage_events_2025_01.csv", low_memory=False)
-    u_26 = pd.read_csv(u_dir / "usage_events_2026_06.csv", low_memory=False)
-    print(f"  [PASS] usage_events    : {len(u_files)} files, unique schemas={len(schemas)} (expected 1)")
-    print(f"         products (2026_06) = {sorted(u_26['product'].dropna().unique().tolist())}")
-    print(f"         countries (2025_01)= {sorted(u_25['country'].dropna().unique().tolist())}")
-
-    # 3. READABLE SAMPLE CARDS (Transformed vs Rejected)
-    print("\n" + "=" * 75)
-    print("                 SAMPLE DATA CARDS (TRANSFORMED vs REJECTED)")
-    print("=" * 75)
-
-    samples = [
-        ("employees", emp, REJECTED_DIR / "employees_rejected.csv"),
-        ("projects", prj, REJECTED_DIR / "projects_rejected.csv"),
-        ("timesheets", ts, REJECTED_DIR / "timesheets_rejected.csv"),
-        ("invoices", inv, REJECTED_DIR / "invoices_rejected.csv"),
-        ("support_tickets", tck, REJECTED_DIR / "support_tickets_rejected.csv"),
-        ("usage_events (2026_06)", u_26, REJECTED_DIR / "usage_events_rejected.csv"),
-    ]
-
-    for label, t_df, rej_path in samples:
-        print(f"\n>>> {label.upper()} <<<")
-        print_row_cards(t_df, "CLEAN TRANSFORMED SAMPLE", n=1)
-        if rej_path.exists():
-            rej_df = pd.read_csv(rej_path, nrows=2, dtype=str, keep_default_na=False)
-            print_row_cards(rej_df, "REJECTED SAMPLE", n=1)
-
-    # 4. CATEGORICAL VALUE AUDIT
-    print("\n" + "=" * 75)
-    print("                      CATEGORICAL VALUE AUDIT")
-    print("=" * 75)
-
-    cols_to_check = {
-        "employees.csv": ["department", "job_level", "work_location", "employment_status"],
-        "projects.csv": ["service_type", "status"],
-        "timesheets.csv": ["role"],
-        "invoices.csv": ["line_type", "status", "payment_method", "original_currency"],
-        "support_tickets.csv": ["priority_clean", "category", "channel"],
-    }
-
-    for fname, cols in cols_to_check.items():
-        df = pd.read_csv(TRANSFORMED_DIR / fname, dtype=str, keep_default_na=False)
-        print(f"\n=== {fname} ===")
-        for c in cols:
-            vals = sorted(df[c].unique().tolist())
-            print(f"  {c:<18} ({len(vals)}): {vals}")
-
-    prods, evts, ctrs = set(), set(), set()
-    for f in u_files:
-        u = pd.read_csv(f, usecols=["product", "event_type", "country"], dtype=str, keep_default_na=False)
-        prods.update(u["product"].unique())
-        evts.update(u["event_type"].unique())
-        ctrs.update(u["country"].unique())
-
-    print("\n=== usage_events (all 23 files) ===")
-    print(f"  product    ({len(prods)}): {sorted(prods)}")
-    print(f"  event_type ({len(evts)}): {sorted(evts)}")
-    print(f"  country    ({len(ctrs)}): {sorted(ctrs)}")
-    print("\n" + "=" * 75)
+    data = {t: load(t) for t in RULES}
+    failed = 0
+    for table, rules in RULES.items():
+        df = data[table]
+        if df is None:
+            print(f"[FAIL] {table}: file not found")
+            failed += 1
+            continue
+        errs, warns = verify(table, df, rules, data)
+        print(f"[{'FAIL' if errs else 'PASS'}] {table}: {len(df):,} rows")
+        for e in errs:
+            print(f"    - {e}")
+        for w in warns:
+            print(f"    ~ WARN {w}")
+        failed += bool(errs)
+    print("\nAll tables ready to load." if not failed else f"\n{failed} table(s) failed.")
+    sys.exit(1 if failed else 0)
 
 
 if __name__ == "__main__":

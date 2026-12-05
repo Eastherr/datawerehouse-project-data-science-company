@@ -155,28 +155,38 @@ def read_raw_csv(filepath: Path) -> pd.DataFrame:
     except csv.Error:
         sep = ";" if header.count(";") > header.count(",") else ","
 
-    return pd.read_csv(
-        filepath,
-        sep=sep,
-        dtype=str,
-        keep_default_na=False,
-        encoding="utf-8-sig",
-        encoding_errors="replace",
-    )
+    try:
+        return pd.read_csv(filepath, sep=sep, dtype=str, keep_default_na=False, encoding="utf-8-sig")
+    except UnicodeDecodeError:
+        return pd.read_csv(filepath, sep=sep, dtype=str, keep_default_na=False, encoding="cp1252", encoding_errors="replace")
 
 
-def clean_id(series: pd.Series, strip_prefix_c: bool = False) -> pd.Series:
+def clean_id(series: pd.Series, strip_prefix: bool = False, zfill_width: int = 0) -> pd.Series:
+    """Cleans whitespace, '.0', optional letter prefix ('C107021', 'E1417', 'P500'), and zero-pads if needed."""
     s = series.astype(str).str.strip()
     s = s.where(~s.isin({"nan", "NaN", "None", "NA", "N/A", "NULL", ""}), "")
     s = s.str.replace(r"\.0$", "", regex=True)
-    if strip_prefix_c:
-        s = s.str.replace(r"^C(?=\d+)", "", regex=True)
+    if strip_prefix:
+        s = s.str.replace(r"^[CEP]-?(?=\d+)", "", regex=True)
+    if zfill_width > 0:
+        mask_num = s.str.fullmatch(r"\d+")
+        s = s.where(~mask_num, s.str.zfill(zfill_width))
     return s.replace("", np.nan)
 
 
 def clean_text(series: pd.Series) -> pd.Series:
     s = series.astype(str).str.strip()
     return s.where(~s.str.lower().isin({"", "nan", "none", "null", "na", "n/a", "??", "-"}), np.nan)
+
+
+def fix_mojibake_notes(series: pd.Series) -> pd.Series:
+    """Fixes broken UTF-8 replacement characters in French notes (e.g. evaluation modele, reunion client)."""
+    s = clean_text(series)
+    s = s.str.replace("\ufffdvaluation mod\ufffdle", "évaluation modèle", regex=False)
+    s = s.str.replace("r\ufffdunion client", "réunion client", regex=False)
+    s = s.str.replace("ï¿½valuation modï¿½le", "évaluation modèle", regex=False)
+    s = s.str.replace("rï¿½union client", "réunion client", regex=False)
+    return s
 
 
 def map_clean(series: pd.Series, mapping: dict, default_case: str = "title") -> pd.Series:
@@ -234,7 +244,6 @@ def parse_smart_number(series: pd.Series) -> pd.Series:
 
 
 def parse_mixed_datetime(series: pd.Series, min_valid_year: int = 2000) -> pd.Series:
-    """Parses mixed date/epoch strings and converts sentinel dates like 1970-01-01 (epoch 0) to NaT."""
     s = series.astype(str).str.strip()
     s = s.replace({"0000-00-00": None, "": None, "NA": None, "N/A": None, "nan": None, "None": None, "??": None, "0": None})
 
@@ -267,7 +276,6 @@ def parse_mixed_datetime(series: pd.Series, min_valid_year: int = 2000) -> pd.Se
             )
 
     dt_naive = result.dt.tz_localize(None)
-    # Remove Unix epoch 0 (1970-01-01) and unrealistic sentinel dates
     dt_naive = dt_naive.where(dt_naive >= pd.Timestamp(f"{min_valid_year}-01-01"), pd.NaT)
     return dt_naive
 
@@ -296,7 +304,6 @@ def parse_dict_series(series: pd.Series) -> list[dict]:
 
 
 def reject_missing_pk(df: pd.DataFrame, pk_col: str, table_name: str) -> pd.DataFrame:
-    """Only isolates rows that have no Primary Key; never deletes rows just for having NAs."""
     bad_mask = df[pk_col].isna()
     bad_rows = df[bad_mask].copy()
     if not bad_rows.empty:
@@ -304,7 +311,7 @@ def reject_missing_pk(df: pd.DataFrame, pk_col: str, table_name: str) -> pd.Data
         bad_rows["_error_reason"] = f"Missing primary key: {pk_col}"
         r_path = REJECTED_FOLDER / f"{table_name}_rejected.csv"
         write_header = not r_path.exists()
-        bad_rows.to_csv(r_path, mode="a", header=write_header, index=False)
+        bad_rows.to_csv(r_path, mode="a", header=write_header, index=False, encoding="utf-8-sig")
     return df[~bad_mask].copy()
 
 
@@ -321,14 +328,14 @@ def normalize_currency(currency_series: pd.Series, raw_amount_series: pd.Series 
 
 
 # ==========================================================
-# 4. PER-TABLE TRANSFORMATIONS (Clean Columns Only)
+# 4. PER-TABLE TRANSFORMATIONS
 # ==========================================================
 def transform_employees(df: pd.DataFrame) -> pd.DataFrame:
-    df["employee_id"] = clean_id(df["employee_id"])
+    df["employee_id"] = clean_id(df["employee_id"], strip_prefix=True, zfill_width=4)
     df = reject_missing_pk(df, "employee_id", "employees")
     df = df.drop_duplicates(subset=["employee_id"], keep="first").copy()
 
-    df["manager_id"] = clean_id(df["manager_id"])
+    df["manager_id"] = clean_id(df["manager_id"], strip_prefix=True, zfill_width=4)
     df["department"] = map_clean(df["department"], DEPARTMENT_MAP)
     df["job_level"] = clean_text(df["job_level"]).str.upper()
     df["work_location"] = clean_text(df["work_location"]).str.title()
@@ -336,7 +343,7 @@ def transform_employees(df: pd.DataFrame) -> pd.DataFrame:
 
     df["hire_date"] = parse_mixed_datetime(df["hire_date"], min_valid_year=1990).dt.date
     sal = parse_smart_number(df["annual_salary"])
-    df["annual_salary"] = sal.where(sal > 0, np.nan)  # Turn -999 into NA, keep row!
+    df["annual_salary"] = sal.where(sal > 0, np.nan)
 
     skills_clean = (
         df["skills"].astype(str)
@@ -345,7 +352,8 @@ def transform_employees(df: pd.DataFrame) -> pd.DataFrame:
         .replace("", np.nan)
     )
     df["skills"] = skills_clean
-    df["primary_skill"] = skills_clean.str.split(",").str[0].str.strip()
+    # Use "Unknown" member for primary_skill when skills is NA (Rule #5)
+    df["primary_skill"] = skills_clean.str.split(",").str[0].str.strip().fillna("Unknown")
 
     clean_cols = [
         "employee_id", "department", "job_level", "hire_date", "annual_salary",
@@ -355,18 +363,17 @@ def transform_employees(df: pd.DataFrame) -> pd.DataFrame:
 
 
 def transform_projects(df: pd.DataFrame) -> pd.DataFrame:
-    df["project_id"] = clean_id(df["project_id"])
+    df["project_id"] = clean_id(df["project_id"], strip_prefix=True)
     df = reject_missing_pk(df, "project_id", "projects")
     df = df.drop_duplicates(subset=["project_id"], keep="first").copy()
 
-    df["client_id"] = clean_id(df["client_id"], strip_prefix_c=True)
-    df["lead_employee_id"] = clean_id(df["lead_employee_id"])
+    df["client_id"] = clean_id(df["client_id"], strip_prefix=True)
+    df["lead_employee_id"] = clean_id(df["lead_employee_id"], strip_prefix=True, zfill_width=4)
     df["service_type"] = map_clean(df["service_type"], SERVICE_TYPE_MAP)
     df["status"] = map_clean(df["status"], PROJECT_STATUS_MAP)
 
     sd = parse_mixed_datetime(df["start_date"], min_valid_year=2005)
     ed = parse_mixed_datetime(df["end_date"], min_valid_year=2005)
-    # Nullify end_date when corrupted (end_date < start_date)
     ed = ed.where(sd.isna() | ed.isna() | (ed >= sd), pd.NaT)
     df["start_date"] = sd.dt.date
     df["end_date"] = ed.dt.date
@@ -384,7 +391,7 @@ def transform_projects(df: pd.DataFrame) -> pd.DataFrame:
     df["hours_logged"] = hl.where(hl >= 0, np.nan)
 
     sat = parse_smart_number(df["satisfaction_score"])
-    df["satisfaction_score"] = sat.where((sat >= 1) & (sat <= 10), np.nan)  # Removes -999 and 99
+    df["satisfaction_score"] = sat.where((sat >= 1) & (sat <= 10), np.nan)
 
     clean_cols = [
         "project_id", "client_id", "lead_employee_id", "service_type",
@@ -399,8 +406,8 @@ def transform_timesheets(df: pd.DataFrame) -> pd.DataFrame:
     df = reject_missing_pk(df, "entry_id", "timesheets")
     df = df.drop_duplicates(subset=["entry_id"], keep="first").copy()
 
-    df["employee_id"] = clean_id(df["employee_id"])
-    df["project_id"] = clean_id(df["project_id"])
+    df["employee_id"] = clean_id(df["employee_id"], strip_prefix=True, zfill_width=4)
+    df["project_id"] = clean_id(df["project_id"], strip_prefix=True)
     df["role"] = map_clean(df["role"], ROLE_MAP)
     df["work_date"] = parse_mixed_datetime(df["work_date"], min_valid_year=2005).dt.date
 
@@ -408,7 +415,7 @@ def transform_timesheets(df: pd.DataFrame) -> pd.DataFrame:
     df["hours"] = hrs.where((hrs > 0) & (hrs <= 24), np.nan)
 
     rate = parse_smart_number(df["hourly_rate"])
-    df["hourly_rate"] = rate.where(rate > 0, np.nan)  # Removes -1.0 and 0.0 sentinel rates
+    df["hourly_rate"] = rate.where(rate > 0, np.nan)
 
     b_raw = df["billable"].astype(str).str.strip().str.upper()
     is_bill = pd.Series(pd.NA, index=df.index, dtype="Int64")
@@ -416,14 +423,13 @@ def transform_timesheets(df: pd.DataFrame) -> pd.DataFrame:
     is_bill = is_bill.mask(b_raw.isin(["N", "NO", "FALSE", "0"]), 0)
     df["is_billable"] = is_bill
 
-    # Never replace NAs with 0: only non-billable (0) is $0.00; missing rate/hours stay NA
     bill_amt = pd.Series(np.nan, index=df.index, dtype=float)
     bill_amt = bill_amt.mask(is_bill == 0, 0.0)
     mask_calc = (is_bill == 1) & df["hours"].notna() & df["hourly_rate"].notna()
     bill_amt.loc[mask_calc] = (df.loc[mask_calc, "hours"] * df.loc[mask_calc, "hourly_rate"]).round(2)
     df["billable_amount"] = bill_amt
 
-    df["notes"] = clean_text(df["notes"])
+    df["notes"] = fix_mojibake_notes(df["notes"])
 
     clean_cols = [
         "entry_id", "employee_id", "project_id", "work_date",
@@ -438,8 +444,8 @@ def transform_invoices(df: pd.DataFrame) -> pd.DataFrame:
     df["line_type"] = map_clean(df["line_type"], INVOICE_LINE_MAP)
     df = df.drop_duplicates(subset=["invoice_no", "line_type"], keep="first").copy()
 
-    df["client_id"] = clean_id(df["client_id"], strip_prefix_c=True)
-    df["project_id"] = clean_id(df["project_id"])
+    df["client_id"] = clean_id(df["client_id"], strip_prefix=True)
+    df["project_id"] = clean_id(df["project_id"], strip_prefix=True)
     df["status"] = map_clean(df["status"], INVOICE_STATUS_MAP)
     df["payment_method"] = map_clean(df["payment_method"], PAYMENT_METHOD_MAP)
 
@@ -456,7 +462,6 @@ def transform_invoices(df: pd.DataFrame) -> pd.DataFrame:
     df["amount_orig"] = amt_orig
     df["amount_usd"] = (amt_orig * df["original_currency"].map(FX_TO_USD).fillna(1.0)).round(2)
 
-    # Keep missing tax_rate as NA (never replace NA with 0); nullify corrupted negative/huge tax rates
     tr = parse_smart_number(df["tax_rate"])
     df["tax_rate"] = tr.where((tr >= 0) & (tr <= 1), np.nan)
 
@@ -489,8 +494,8 @@ def transform_support_tickets(df: pd.DataFrame) -> pd.DataFrame:
     df = reject_missing_pk(df, "ticket_id", "support_tickets")
     df = df.drop_duplicates(subset=["ticket_id"], keep="first").copy()
 
-    df["client_id"] = clean_id(df["client_id"], strip_prefix_c=True)
-    df["agent_id"] = clean_id(df["agent_id"])
+    df["client_id"] = clean_id(df["client_id"], strip_prefix=True)
+    df["agent_id"] = clean_id(df["agent_id"], strip_prefix=True, zfill_width=4)
     df["priority"] = map_clean(df["priority"], PRIORITY_MAP)
     df["category"] = clean_text(df["category"]).str.title()
     df["channel"] = clean_text(df["channel"]).str.lower()
@@ -506,7 +511,7 @@ def transform_support_tickets(df: pd.DataFrame) -> pd.DataFrame:
     df["first_response_min"] = fr.where(fr >= 0, np.nan)
 
     csat = parse_smart_number(df["csat"])
-    df["csat"] = csat.where((csat >= 1) & (csat <= 5), np.nan)  # Removes -999 and 0
+    df["csat"] = csat.where((csat >= 1) & (csat <= 5), np.nan)
 
     df["resolution_time_min"] = ((r_at - c_at).dt.total_seconds() / 60.0).round(2)
 
@@ -540,7 +545,7 @@ def transform_usage_events_file(df: pd.DataFrame, seen_ids: set[str]) -> pd.Data
         df = df[~df["event_id"].isin(seen_ids)].copy()
     seen_ids.update(df["event_id"].tolist())
 
-    df["client_id"] = clean_id(df["client_id"], strip_prefix_c=True)
+    df["client_id"] = clean_id(df["client_id"], strip_prefix=True)
     df["user_id"] = clean_id(df["user_id"])
     df["event_ts"] = parse_mixed_datetime(df["event_ts"], min_valid_year=2005)
     df["duration_ms"] = dur.where(dur >= 0, np.nan)
@@ -604,7 +609,7 @@ def run_transformation():
         for f in REJECTED_FOLDER.glob("*_rejected.csv"):
             f.unlink()
 
-    print("Starting data transformation (NA-preserving & sentinel-cleaning)...")
+    print("Starting data transformation...")
 
     missing_report = []
     key_report = []
@@ -625,29 +630,26 @@ def run_transformation():
             continue
         raw_df = read_raw_csv(matches[0])
         clean_df = fn(raw_df)
-        clean_df.to_csv(TRANSFORMED_FOLDER / f"{name}.csv", index=False)
+        clean_df.to_csv(TRANSFORMED_FOLDER / f"{name}.csv", index=False, encoding="utf-8-sig")
         loaded_dfs[name] = clean_df
         collect_missing_stats(clean_df, name, missing_report)
-        print(f"Transformed {name:<16} -> {len(clean_df):>8,} rows (clean columns only)")
+        print(f"Transformed {name:<16} -> {len(clean_df):>8,} rows")
 
-    # Usage events (23 files)
     usage_files = sorted(RAW_FOLDER.rglob("usage_events_*.csv"))
     usage_total = 0
     usage_na_counts = {}
     usage_missing_client = 0
-    usage_client_ids = set()
 
     if usage_files:
         seen_event_ids = set()
         for path_obj in usage_files:
             raw_df = read_raw_csv(path_obj)
             clean_df = transform_usage_events_file(raw_df, seen_event_ids)
-            clean_df.to_csv(TRANSFORMED_USAGE_FOLDER / path_obj.name, index=False)
+            clean_df.to_csv(TRANSFORMED_USAGE_FOLDER / path_obj.name, index=False, encoding="utf-8-sig")
             usage_total += len(clean_df)
             for col in clean_df.columns:
                 usage_na_counts[col] = usage_na_counts.get(col, 0) + int(clean_df[col].isna().sum())
             usage_missing_client += int(clean_df["client_id"].isna().sum())
-            usage_client_ids.update(clean_df["client_id"].dropna().unique())
 
         for col, na_cnt in usage_na_counts.items():
             missing_report.append({
@@ -659,7 +661,6 @@ def run_transformation():
             })
         print(f"Transformed usage_events ({len(usage_files)} files) -> {usage_total:,} rows")
 
-    # Key Integrity Investigation (Rule #4)
     emp_ids = set(loaded_dfs["employees"]["employee_id"].dropna()) if "employees" in loaded_dfs else set()
     prj_ids = set(loaded_dfs["projects"]["project_id"].dropna()) if "projects" in loaded_dfs else set()
 
@@ -696,12 +697,9 @@ def run_transformation():
         "orphan_fk_count": 0, "action": "Map missing to Unknown client (-1)"
     })
 
-    pd.DataFrame(missing_report).to_csv(REPORTS_FOLDER / "missing_values_report.csv", index=False)
-    pd.DataFrame(key_report).to_csv(REPORTS_FOLDER / "key_integrity_report.csv", index=False)
+    pd.DataFrame(missing_report).to_csv(REPORTS_FOLDER / "missing_values_report.csv", index=False, encoding="utf-8-sig")
+    pd.DataFrame(key_report).to_csv(REPORTS_FOLDER / "key_integrity_report.csv", index=False, encoding="utf-8-sig")
 
-    print("\n========== DATA QUALITY REPORTS GENERATED ==========")
-    print("  1)", REPORTS_FOLDER / "missing_values_report.csv")
-    print("  2)", REPORTS_FOLDER / "key_integrity_report.csv")
     print("\n--- Key Integrity Summary ---")
     print(pd.DataFrame(key_report).to_string(index=False))
     print(f"\nTransformation completed in {round(time.time() - start_time, 2)}s!")
