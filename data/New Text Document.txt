@@ -1,0 +1,10 @@
+Why -1 is in employees.csv
+That is the "Unknown" member row we added intentionally in UNKNOWN_ROWS:
+In your data, 83 employees have a missing/invalid manager_id (plus 1,227 clients, 7,160 projects, and 5,568 support tickets have missing/invalid employee references).
+enforce_keys() replaces missing or unmatched foreign keys with "-1" instead of NULL (standard Data Warehouse practice so joins don't drop rows).
+For a SQL FOREIGN KEY constraint to accept "-1" in child tables, employees.csv itself must contain a parent row with employee_id = -1 (department = Unknown, manager_id = -1, etc.).
+That's why employees has 1,801 rows (1,800 real employees + 1 Unknown row) and manager_id reports 84 -1 values (the 83 original ones + the -1 row pointing to itself).
+
+
+
+Transformed CSV	Replace missing foreign keys with -1
